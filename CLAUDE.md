@@ -1061,3 +1061,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - skip（朝に確認）: ファン.ゴルフ.スクール（公式が JS 描画で本文を取得できない）／ラビットヒル18（料金表が画像のみ・住所は地図だけ・所在は金山）／横浜ゴルフスクール中島（月会費の記載なし・営業時間がページで食い違う）。空欄のまま（チェーン A/B・朝に確認）: エースゴルフクラブ西神田・ゴルヴィズ川口・ドリームゴルフ池袋・神戸元町駅前ゴルフスクール・地名ゴルフスクール語。
 - facilities.json は build-facilities.py で再生成し generated_at は 2026-10-31 に戻した。施設 1182→1187。`/brand/rizapgolf/*/` の並び替えだけの4頁（chiba・kobe・hiroshima・kyoto）と 404 は deploy の版を out に戻した（umeda・tennoji・hakata・yokohama は新規施設が表に入るので新しい版）。sitemap 1332→1337、lastmod は deploy の値を元にテキストの変わった 401＋新規 5 だけ 11-29。公開前チェック ✅ 1337・heading-lint 0・trust-audit（新規5頁の check_page）指摘0・計測リンク 7頁→7頁。
 - ソース 6cc9652 ／ deploy dcba5ef62a。本番 5頁とも 200・h1 一致・sitemap 1337。
+
+### 11/29 朝ルーチン（開業日到来の3店を営業中に・鶴舞は未掲載のまま・kwexp 要確認3語）
+- **営業中化（11/29 公式確認）**: DOOR TO GOLF 青葉台（お知らせ「【青葉台店】11月25日OPEN🎊」・/shop-list/ カード「オープン：2026/11/25」）／上小田井（お知らせ 11/28「【上小田井店】11/28本日OPEN🎉」。アクセスを店舗ページの「上小田井駅から車で5分」に訂正〔旧「徒歩8分、車で4分」〕）／SMART GOLF 尾頭橋交差点前（店舗ページ「2026年11月25日 GRAND OPEN!」）。住所・24時間・駐車場・料金（DOOR 5プラン税込・尾頭橋 10プラン税込）は掲載値どおり → doortogolf/smartgolf/facilities.json の open=true・fetched_at 11-29（build-facilities.py で再生成・generated_at 10-31 に戻した）。「開業準備中」の施設頁 20→14（筑後・甲府・川越駅前・竹ノ塚・藤が丘・越谷・文京東大前）。
+- 報告のみ: SMART GOLF 鶴舞駅前大須通（未掲載）は「2026年11月30日 PRE OPEN!」のまま・GRAND OPEN 日の記載なし。**文京東大前も「2026年12月14日 GRAND OPEN」→「2026年11月30日 PRE OPEN!」に変わった**（準備中のまま・日付は非表示）。sitemap-0 /shop/ 221→223（新店 石神井台ANNEX 2027/1/23 PRE・すすきの豊平川36号線沿い 2026/12/26 PRE＝未掲載）。DOOR TO GOLF 十日市場の店舗ページの料金プランは今日も掲載あり（触らず）。
+- テキストの変わったページ 514（件数・近くの施設カード・ブランド店舗数の連動）。`/brand/rizapgolf/*/` の並び替えだけの頁と 404 は deploy の版を out に戻した（nagoya・yokohama は新しい営業中店が入るので新しい版）。sitemap lastmod は deploy の値を元に 514 だけ 11-29。公開前チェック ✅ 1337・heading-lint 0・計測リンク 35/7頁→35/7頁。
+- ソース aa7c1f9 ／ deploy 3d21d021fd（約1分で反映）。Indexing は枠切れ（0/55）→ sitemap 再送信。
