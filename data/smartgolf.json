@@ -4382,11 +4382,11 @@
    "parking": "店舗前に専用駐車場がございます（2台分）。",
    "monthly_fee": "ブロンズプラン 16,500円／シルバープラン 19,800円／ゴールドプラン 22,000円／プラチナプラン 25,000円／ルビープラン 35,000円／デイプラン 11,880円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 25,000円（税込）",
    "equipment": null,
-   "open": false,
+   "open": true,
    "note": "2026年11月25日 GRAND OPEN",
    "official": "https://sma-gol.com/shop/otobashi/",
    "source_url": "https://sma-gol.com/shop/otobashi/",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-11-29",
    "field_sources": {
     "parking": "店舗ページ「アクセス・営業時間」欄の駐車場"
    }

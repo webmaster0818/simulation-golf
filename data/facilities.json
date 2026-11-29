@@ -12239,10 +12239,10 @@
    "parking": "駐車場 1台",
    "monthly_fee": "ライト会員（4回枠/月） 月額12,000円(税抜)・税込13,200円／スタンダード会員（8回枠/月） 月額18,000円(税抜)・税込19,800円／アドバンス会員（12回枠/月） 月額24,000円(税抜)・税込26,400円／ナイト（４）会員（4回枠/月） 月額8,000円(税抜)・税込8,800円／ナイト（８）会員（8回枠/月） 月額12,000円(税抜)・税込13,200円",
    "equipment": "Trackman iO（トラックマンiO）",
-   "open": false,
+   "open": true,
    "official": "https://doortogolf.com/shop-post-newplan/aobadai/",
    "source_url": "https://doortogolf.com/shop-post-newplan/aobadai/",
-   "fetched_at": "2026-11-23",
+   "fetched_at": "2026-11-29",
    "store_name": "青葉台店"
   },
   {
@@ -12254,7 +12254,7 @@
    "pref": "愛知県",
    "zip": null,
    "address": "愛知県名古屋市西区南川町230",
-   "access": "上小田井駅から徒歩8分、車で4分",
+   "access": "上小田井駅から車で5分",
    "tel": "050-3174-5136（DOOR TO GOLF お問い合わせ窓口・受付 平日9:00～20:00／土日祝9:00～18:00）",
    "hours": "24時間",
    "open_24h": true,
@@ -12265,10 +12265,10 @@
    "parking": "駐車場 2台",
    "monthly_fee": "ライト会員（4回枠/月） 月額12,000円(税抜)・税込13,200円／スタンダード会員（8回枠/月） 月額18,000円(税抜)・税込19,800円／アドバンス会員（12回枠/月） 月額24,000円(税抜)・税込26,400円／ナイト（４）会員（4回枠/月） 月額8,000円(税抜)・税込8,800円／ナイト（８）会員（8回枠/月） 月額12,000円(税抜)・税込13,200円",
    "equipment": "Trackman iO（トラックマンiO）",
-   "open": false,
+   "open": true,
    "official": "https://doortogolf.com/shop-post-newplan/kamiotai/",
    "source_url": "https://doortogolf.com/shop-post-newplan/kamiotai/",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-11-29",
    "store_name": "上小田井店"
   },
   {
@@ -24389,10 +24389,10 @@
    "parking": "店舗前に専用駐車場がございます（2台分）。",
    "monthly_fee": "ブロンズプラン 16,500円／シルバープラン 19,800円／ゴールドプラン 22,000円／プラチナプラン 25,000円／ルビープラン 35,000円／デイプラン 11,880円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 25,000円（税込）",
    "equipment": null,
-   "open": false,
+   "open": true,
    "official": "https://sma-gol.com/shop/otobashi/",
    "source_url": "https://sma-gol.com/shop/otobashi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-11-29"
   },
   {
    "segment": "indoor",
