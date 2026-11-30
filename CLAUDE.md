@@ -1089,3 +1089,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - skip（朝に確認）: SHIRAIゴルフ知了院（公式 jimdo が 403＝回避しない）／ふたごるふアカデミー大宮（公式が JS 描画）／Chujo Golf Academy（プロ個人のスクール・会場は GOLF STUDIO IRiE の間借り）。空欄のまま（チェーン A/B 判断待ち）: GODAI GOLF RANGE 武蔵浦和・わたしのゴルフ各店・つるやゴルフスクール大丸心斎橋・アーチ ゴルフスクール（スポーツクラブNAS）。ガイド型（ゴルフレッスン 料金相場・頻度）・地名ゴルフスクール語も空欄のまま。
 - facilities.json は build-facilities.py で再生成し generated_at は 2026-10-31 に戻した。施設 1197→1202。`/brand/rizapgolf/*/` の並び替えだけの4頁（chiba・hiroshima・kobe・kyoto）と 404 は deploy の版を out に戻した（kawasaki・mita・roppongi・tennoji・umeda は新規施設が表に入るので新しい版）。sitemap 1347→1352、lastmod は deploy の値を元にテキストの変わった 809＋新規 5 だけ 11-30。公開前チェック ✅ 1352・heading-lint 0・trust-audit（新規5頁の check_page）指摘0。
 - ソース 9673190 ／ deploy 6580d13331。本番 5頁とも 200・h1 一致・sitemap 1352。
+
+### 11/30 朝ルーチン（DOOR TO GOLF 十日市場店を掲載・既定案）
+- **十日市場店を開業準備中で掲載**（11/25 質問・11/29 宣言・回答なし＝既定案）。値は公式店舗ページ /shop-post-newplan/tokaichiba/ を 11/30 に取得して `collect_doortogolf.py` の rows/plans/parking/simulators で読んだものだけ: 緑区十日市場町837・十日市場駅から徒歩6分・24時間・Trackman iO・駐車場（アイコンのみ＝台数の記載なし）・5プラン（弁天町と同額・税抜/税込）。店舗ページは開業日なし・お知らせ「まだありません」。/shop-list/ のカードは「オープン：2026/12/15」→ open=false、note に記録（ページには出さない）。collector は偽UAを付けるので全体は走らせず、/tmp で1ページだけ UA なしで取得（200）。
+- テキストの変わったページは /data/・/area/kanagawa/・/brand/doortogolf/＋新規1。`/brand/rizapgolf/`（chiba・hiroshima・kobe・kyoto）と 404 は deploy の版を out に戻した。sitemap 1352→1353、lastmod はこの4本だけ 11-30。公開前チェック ✅・heading-lint 0・計測リンク 35/7頁→35/7頁。施設 1202→1203。
+- 報告のみ: SMART GOLF 鶴舞駅前大須通（未掲載）は「2026年11月30日 PRE OPEN!」・プレ 11/30〜12/13・GRAND OPEN 日の記載なし・sitemap-0 /shop/ 223。front9目白は /price の本文に月会費の金額なし（入会金 11,000円のみ・プランは画像）→作らない。
+- 既知の小さなずれ（未修正）: 準備中の施設ページの「全 N 店舗を見る」は自店を足すので、ブランドの掲載件数（営業中のみ）より1多い（十日市場 41／ブランド 40）。
+- ソース 15cf3b5 ／ deploy 64fb89a9ac（約2.5分で反映）。Indexing 枠切れ（0/55）→ sitemap 再送信。
