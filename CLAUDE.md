@@ -1103,3 +1103,7 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - skip: ライザップゴルフ 大阪（/brand/rizapgolf/umeda/・tennoji/ と重複）／ルームゴルフ（公式なし）／セントラル柏・セントラル24 新大阪駅前・マイゴルフスタイル江戸川橋（総合スポーツクラブ）。skip（要確認）: プラス スイング（「本店」表記＋FC募集）・女子プロつくば（固定スタジオ不明）・駅前ゴルフアカデミー三郷（「レッスン会場」・施設使用料込＝自前か不明）・TRUE1（JS 描画）・inGOLF 北池袋（会員料金表が画像のみ）。空欄のまま（チェーン A/B 判断待ち）: ファーストゴルフ葛西（葛西・十条）・二子玉deゴルフ・幕張/川崎ゴルフ上達センター（departuregolf）・R.Bゴルフ倶楽部 高輪（田町と2店）・ZENGOLF LOUNGE 六本木・PRGR 名古屋・ゴルフ5・ゴルフラボ長堀橋・ワイズワン・わたしのゴルフ各店。地名ゴルフスクール語も空欄のまま。
 - facilities.json は build-facilities.py で再生成し generated_at は 2026-10-31 に戻した。施設 1203→1208。`/brand/rizapgolf/*/` の並び替えだけの4頁（chiba・hiroshima・kobe・kyoto）と 404 は deploy の版を out に戻した（iidabashi・tennoji・umeda は新規施設が表に入るので新しい版）。sitemap 1353→1358、lastmod は deploy の値を元にテキストの変わった 585＋新規 5 だけ 11-30。公開前チェック ✅ 1358・trust-audit（新規5頁の check_page）指摘0。
 - ソース f872854 ／ deploy 5ad1ee06ab。本番 5頁とも 200・h1 一致・sitemap 1358。
+
+### 2026-12-01（深夜02時 kwexp：作成0本・作れる単独施設の語が尽きた）
+- queue 空欄 198 のうち、過去の回で「判断待ち・朝に確認」になっていない施設語は4語だけで、どれも作れなかった: エールゴルフスタジオ＝公式が見つからない（WebSearch 2回）→ skip／NERD GOLF 流山＝LINE 公式アカウントのみ（料金・設備の記載なし・「流山店」表記）→ skip（朝に確認）／DOOR TO GOLF 大井町＝公式店舗ページ /shop-post-newplan/oimachi/ が shinagawa-golf-center.jp へ 301（10月は本文が空で未掲載）→ skip（朝に確認）／池袋ゴルフアカデミー西口＝西口・東口・東ANNEX の複数校＝チェーン A/B 判断待ちで空欄のまま。
+- 残りの空欄 195 はチェーン店語（A/B 判断待ち）・地名ゴルフスクール語・ガイド型（ゴルフレッスン 意味ない・選び方・料金相場・頻度・女性・初心者向けゴルフスクール）。夜間の回で作れる語は無い＝チェーン A/B と地名語・ガイド型の扱いが決まるまで深夜の回は 0 本になる。ビルド・deploy なし。
