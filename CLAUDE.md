@@ -1112,3 +1112,18 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **SMART GOLF（報告のみ・掲載は判断待ちで触らず）12/1 取得**: 鶴舞駅前大須通 /shop/tsurumai-osu/ は「2026年11月30日 PRE OPEN!」・プレ 11/30〜12/13・GRAND OPEN 日の記載なし（中区千代田3-11-3 はな屋ビル 2F・鶴舞駅 徒歩1分・24時間）。**千種今池 /shop/chikusa-imaike/・日暮里中央通り /shop/nippori-chuo/ は「2026年12月23日 GRAND OPEN」→「2026年12月9日 PRE OPEN!」（プレ 12/9〜12/22）に、多摩川田園調布通り /shop/tamagawa-denenchofu/（SMART GOLF PREMIUM）は「2026年12月13日 PRE OPEN!」（プレ 12/13〜12/26）に変わり、3店とも GRAND OPEN 日の表記が消えた**。sitemap-0 /shop/ 221（未掲載7＝上記4＋石神井台ANNEX・すすきの・スマゴル鎌ヶ谷）。**スマゴル清瀬 /shop/kiyose/ は 404・sitemap から消えた**（当サイトは 10/12 から除外済み＝影響なし）。
 - **CLUB19 新宿店（fetched_at 10-07＝全施設で最古）**: 公式 /shinzyuku-yamabuki/・/menu/・/access/ を 12/1 に取得 → 住所〒162-0801 山吹町130-16 エスポワール21ビル1階・江戸川橋駅徒歩5分/神楽坂駅徒歩6分・6:00〜24:00（最終受付23:00）・年中無休・打席3（No.1/2 Sky-Trak・No.3 GOLFZON VISION）・月額 9,980円・120名限定 → 全項目一致。club19.json の新宿店だけ fetched_at 12-01（collector は偽UAのため走らせず手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した。
 - 共有ビルドロックを peatbid が 09:21〜12:13 保持（60分超でいったんソースのみ push）→ 12:13 にロック取得してビルド。テキストの変わったページは施設1頁のみ（10/7→12/1 時点）。`/brand/rizapgolf/*/` の並び替えだけの4頁（chiba・kobe・hiroshima・kyoto）と 404 は deploy の版を out に戻した。sitemap 1358（URL 集合の変化0）・lastmod はこの1本だけ 12-01。公開前チェック ✅ 1358・heading-lint 0・計測リンク 35=35。deploy e3afb4287d（12:15 push・12:20 本番反映）
+
+### 12/2 朝ルーチン（11/28 分 既定案＋SMART GOLF 開業前4店を準備中で掲載・GOLF NEXT 24 仙台錦ケ丘の郵便番号）
+- **既定案（11/28 分・12/1 宣言）Mixa Wellness Studio・GOLF TRAIL TSUKUBA は載せない**: data/・本番 sitemap・deploy の HTML に両施設とも 0 件を確認。kwexp queue（workspace/kw-expansion/golf-simulate/queue.csv）の2語の status を「skip:見送り（12/2 既定案・11/28 分 12/1 宣言＝載せない）」に（queue は CRLF なのでバイト単位で置換）。
+- **SMART GOLF 開業前4店を「開業準備中」で掲載**（10/12・10/13 の従来ルール＝公式の店舗ページがあり値が読める開業前の店は準備中で載せる。10/28 はその日の指示で見送り→判断待ちだった）。公式 /shop/<slug>/ を 12/2 に UA なしで取得（200）し `collect_smartgolf.py` の parse で読んだ値だけ:
+  - 千種今池 /shop/chikusa-imaike/（千種区内山2-8 Grace cygnet1F・今池駅 徒歩3分・2ルーム）「2026年12月9日 PRE OPEN!」プレ 12/9〜12/22
+  - 日暮里中央通り /shop/nippori-chuo/（荒川区東日暮里5-3-11・日暮里駅 徒歩8分・24時間365日・1ルーム）「2026年12月9日 PRE OPEN!」プレ 12/9〜12/22
+  - SMART GOLF PREMIUM 多摩川田園調布通り /shop/tamagawa-denenchofu/（大田区田園調布1-27-3 WIN田園調布 1F・多摩川駅 徒歩8分・1ルーム）「2026年12月13日 PRE OPEN!」プレ 12/13〜12/26
+  - 鶴舞駅前大須通 /shop/tsurumai-osu/（中区千代田3-11-3 はな屋ビル 2F・鶴舞駅 徒歩1分・2ルーム）「2026年11月30日 PRE OPEN!」プレ 11/30〜12/13
+  - 4店とも GRAND OPEN 日の表記なし。文京東大前（掲載済み・準備中）も同じ形「2026年11月30日 PRE OPEN!」プレ 11/30〜12/13 で値は 10/16 と一致 → fetched_at だけ 12-02。
+  - ⚠️ **collector の不具合を修正**: `collect_smartgolf.py` は「GRAND OPEN」の日付だけで準備中を判定していたため、PRE OPEN だけの店（上記5店）を**営業中**と判定していた（全件取り直しで文京東大前が営業中になるところだった）。見出しの「YYYY年M月D日 PRE OPEN」＋「M/D~M/D プレオープン期間」の最終日が今日以降なら準備中にした（GRAND OPEN 前＝準備中の従来ルール）。プレ期間の終わった翌日からは営業中になる（鶴舞・東大前は 12/14〜、千種今池・日暮里 12/23〜、多摩川 12/27〜。その日以降の朝に公式を見て営業中へ）。
+  - sitemap-0 /shop/ 221・未掲載は残り3（石神井台ANNEX 2027/1/23 PRE・すすきの 2026/12/26 PRE・スマゴル鎌ヶ谷＝別ブランド）。
+- **GOLF NEXT 24 仙台錦ケ丘の郵便番号を載せない**: 公式の一覧 /stores/・店舗ページ /sendainishikigaoka の表示は今日も「〒486-0818」（zipcloud＝愛知県春日井市東野町西）。同じ店舗ページの構造化データ（LocalBusiness・name は北千住店のコピー）は「〒989-3123 宮城県仙台市青葉区錦ケ丘１丁目２−５０」（zipcloud＝仙台市青葉区錦ケ丘）。誤りと分かっている番号は出さず zip=null（住所・電話・営業時間・個室数・駐車場は公式どおり）。989-3123 を載せるかは判断待ち（A/B）。
+  - ⚠️ この店の URL は郵便番号由来（slug-romaji.json の golf-next-24-4860818）だったので、zip を消すと slug が `golf-next-24-2` に変わる。brand-golf-next-24.json に `"slug": "sendai-nishikigaoka"` を入れて URL を維持。`collect_golfnext24.py` にも同じ処理（486-0818＋錦ケ丘なら zip=None・slug 明示）。
+- facilities.json は build-facilities.py で再生成し generated_at 10-31 に戻した。施設 1208→1212（SMART GOLF 214→218・営業中は不変）。テキストの変わったページは /area/aichi/・/area/tokyo/・/brand/smartgolf/・/data/・錦ケ丘・東大前＋新規4。`/brand/rizapgolf/*/`（chiba・hiroshima・kobe・kyoto）と 404 は deploy の版を out に戻した。sitemap 1358→1362、lastmod はこの10本だけ 12-02。公開前チェック ✅ 1362・計測リンク 35=35。
+- ソース 3030ab6 ／ deploy 139d50c82c（09:30 push）。
