@@ -1,0 +1,30 @@
+{
+ "brand": "東京インドアゴルフ",
+ "fetched_at": "2026-12-02",
+ "stores": [
+  {
+   "brand": "東京インドアゴルフ",
+   "brand_slug": "tokyo-indoor-golf",
+   "slug": "futakotamagawa",
+   "name": "東京インドアゴルフ 二子玉川校（二子玉 de ゴルフ）",
+   "pref": "東京都",
+   "zip": "1580094",
+   "address": "東京都世田谷区玉川3-6-12 第7明友ビル B1F",
+   "access": "二子玉川駅から徒歩約1分",
+   "tel": "03-5716-3211／0120-971-128",
+   "hours": null,
+   "open_24h": false,
+   "closed": null,
+   "bays": null,
+   "bays_num": null,
+   "private_room": null,
+   "parking": null,
+   "monthly_fee": "受け放題会員 フルタイム 税込22,000円・平日昼 税込19,800円（キャンペーン特別価格。通常は税抜24,000円・税抜22,000円）／1ヶ月8回まで会員 フルタイム 税込19,800円・平日昼 税込17,600円／1ヶ月4回会員 フルタイム 税込16,500円・平日昼 税込14,300円（キャンペーン特別価格。通常は税抜16,000円・税抜14,000円）／1ヶ月2回会員 フルタイム 税込9,900円（入会金 5,000円〔通常10,000円〕別途）",
+   "equipment": null,
+   "open": true,
+   "official": "https://tokyo-indoorgolf.com/",
+   "source_url": "https://tokyo-indoorgolf.com/access/",
+   "fetched_at": "2026-12-02"
+  }
+ ]
+}

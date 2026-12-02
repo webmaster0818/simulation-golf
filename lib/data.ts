@@ -60,6 +60,8 @@ export type OfficialCheck = {
   description?: string
   /** 2026-11-05 ブランド一覧・同じ地域の店など、冒頭に置く導線。ある施設だけ */
   jumps?: { lead: string; links: { href: string; label: string }[] }[]
+  /** 2026-12-02 公式のお知らせで案内されている受付状況など（新規入会の一時停止 等）。ある施設だけ冒頭に出す */
+  notice?: string
 }
 
 // 2026-11-03 GDO 由来の練習場（トップトレーサー）は営業時間・料金が null で、電話番号の誤りもあった（加藤農園）。

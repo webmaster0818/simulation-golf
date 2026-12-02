@@ -96,6 +96,8 @@ BRAND_ALIASES = {
     "マイゴル": ("マイゴル", "MYGOL"),
     "チキンゴルフ": ("チキンゴルフ",),
     "サンクチュアリゴルフ": ("サンクチュアリ",),
+    "東京インドアゴルフ": ("東京インドアゴルフ", "TOKYO INDOOR GOLF", "二子玉 de ゴルフ"),
+    "ZERO FUSION": ("ZERO FUSION", "ゼロフュージョン"),
 }
 PREFIX = {"GOLFEED24": "ゴルフィード24"}
 # 公式の店名の頭に業態名だけが付いている（「インドアゴルフ札幌北42条店」）ものは、それを外してブランド名に置き換える
@@ -184,7 +186,10 @@ def main() -> None:
                        ("hyperion.json", "indoor"), ("yourgolfspace.json", "indoor"),
                        ("ganttgolf.json", "lesson"), ("chickengolf.json", "lesson"),
                        ("golftec.json", "lesson"), ("sanctuarygolf.json", "lesson"),
-                       ("jingolf.json", "lesson")):
+                       ("jingolf.json", "lesson"),
+                       # 2026-12-02 ASP 承認案件の受け皿（東京インドアゴルフ afb 13588・コモ もしも 2511・ZERO FUSION felmat 3816）
+                       ("tokyoindoorgolf.json", "lesson"), ("comogolf.json", "lesson"),
+                       ("zerofusion.json", "lesson")):
         fp = DATA / fname
         if not fp.exists():
             continue

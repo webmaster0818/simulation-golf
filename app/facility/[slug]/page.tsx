@@ -152,6 +152,16 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
         </div>
       )}
 
+      {f.official_check?.notice && (
+        <div className="verdict">
+          <span className="tag">Notice</span>
+          <p style={{ marginBottom: 0 }}>
+            {f.official_check.notice}
+            （<a href={f.official_check.url} target="_blank" rel="noopener noreferrer">出典</a>）
+          </p>
+        </div>
+      )}
+
       {f.official_check?.jumps?.map((j) => (
         <p className="g-brand-jump" key={j.lead}>
           {j.lead}

@@ -25,6 +25,14 @@ export const AFFILIATES: Record<string, Affiliate> = {
     pixel: 'https://t.felmat.net/fmimp/M11588F.E159586D.B142071C',
     asp: 'felmat',
   },
+  // ZERO FUSIONゴルフスクール（felmat 3816・サイト 142071・2026-12-02 設置）。felmat 管理画面のテキストリンク原稿のまま（文言・URL・計測画像とも改変なし）。
+  // 取得記録 ~/.openclaw/workspace/asp-felmat/approved-codes-20261202/felmat-golf-3816-zero-fusion.json
+  'zero-fusion': {
+    href: 'https://t.felmat.net/fmcl?ak=G3816M.1.L72664C.B142071C',
+    label: 'ゼロフュージョンゴルフスクール無料体験受付中『大好評！初心者育成プログラムあります』',
+    pixel: 'https://t.felmat.net/fmimp/G3816M.L72664C.B142071C',
+    asp: 'felmat',
+  },
 }
 
 export const affiliateFor = (brandSlug?: string | null): Affiliate | undefined =>
