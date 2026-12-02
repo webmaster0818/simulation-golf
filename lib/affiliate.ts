@@ -1,5 +1,5 @@
 // アフィリエイト（2026-11-27〜）。ASP 提供のコードのまま使う（クリックURLと計測画像は対で使う・文言は変えない）。
-// レントラックス（サイト 393472）の承認案件だけ。ほかのブランドは公式サイトへの通常リンクのまま。
+// レントラックス（サイト 393472）・felmat（サイト 142071）の承認案件だけ。ほかのブランドは公式サイトへの通常リンクのまま。
 export type Affiliate = { href: string; label: string; pixel: string; asp: string }
 
 export const AFFILIATES: Record<string, Affiliate> = {
@@ -16,6 +16,14 @@ export const AFFILIATES: Record<string, Affiliate> = {
     label: 'Your Golf Space（ユアゴルフスペース）',
     pixel: 'https://www.rentracks.jp/adx/p.gifx?idx=0.72174.393472.11487.16375&dna=183677',
     asp: 'rentracks',
+  },
+  // FiT24インドアゴルフ（felmat 11588「【FiT24】・【FiT24インドアゴルフ】」・2026-12-02 設置）。href・計測画像は felmat 提供コードのまま。
+  // 文言は felmat 規約13条に従い <a> の中身だけ短縮（原稿「【日本全国に店舗あり】24時間トレーニングOKのフィットネスジム【FiT24】・【FiT24インドアゴルフ】」）。
+  'fit24-indoor-golf': {
+    href: 'https://t.felmat.net/fmcl?ak=M11588F.1.E159586D.B142071C',
+    label: '【FiT24】・【FiT24インドアゴルフ】',
+    pixel: 'https://t.felmat.net/fmimp/M11588F.E159586D.B142071C',
+    asp: 'felmat',
   },
 }
 
