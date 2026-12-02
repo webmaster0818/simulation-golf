@@ -2,7 +2,7 @@
  "brand": "SMART GOLF",
  "source_url": "https://sma-gol.com/sitemap-0.xml",
  "fetched_at": "2026-10-16",
- "count": 214,
+ "count": 218,
  "stores": [
   {
    "brand": "SMART GOLF",
@@ -289,6 +289,34 @@
    "official": "https://sma-gol.com/shop/chiba-chuo/",
    "source_url": "https://sma-gol.com/shop/chiba-chuo/",
    "fetched_at": "2026-10-27",
+   "field_sources": {
+    "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
+   }
+  },
+  {
+   "brand": "SMART GOLF",
+   "brand_slug": "smartgolf",
+   "slug": "chikusa-imaike",
+   "name": "SMART GOLF 千種今池店",
+   "pref": "愛知県",
+   "zip": null,
+   "address": "愛知県名古屋市千種区内山2-8 Grace cygnet1F",
+   "access": "今池駅 徒歩3分",
+   "tel": "03-6826-2087（受付時間 9:00 - 21:00）",
+   "hours": "24時間",
+   "open_24h": true,
+   "closed": null,
+   "bays": "2ルーム／2シミュレーター2台設置",
+   "bays_num": 2,
+   "private_room": null,
+   "parking": "提携駐車場のご用意はございません。お近くのパーキングをご利用ください。",
+   "monthly_fee": "ブロンズプラン 16,500円／シルバープラン 19,800円／ゴールドプラン 22,000円／プラチナプラン 25,000円／ルビープラン 35,000円／デイプラン 11,880円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 25,000円（税込）",
+   "equipment": null,
+   "open": false,
+   "note": "2026年12月9日 PRE OPEN（プレオープン 12/9~12/22）",
+   "official": "https://sma-gol.com/shop/chikusa-imaike/",
+   "source_url": "https://sma-gol.com/shop/chikusa-imaike/",
+   "fetched_at": "2026-12-02",
    "field_sources": {
     "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
    }
@@ -3788,6 +3816,35 @@
   {
    "brand": "SMART GOLF",
    "brand_slug": "smartgolf",
+   "slug": "nippori-chuo",
+   "name": "SMART GOLF 日暮里中央通り店",
+   "pref": "東京都",
+   "zip": null,
+   "address": "東京都荒川区東日暮里5-3-11 日暮里ダイヤモンドマンション 1F",
+   "access": "日暮里駅 徒歩8分",
+   "tel": "03-6826-2087（受付時間 9:00 - 21:00）",
+   "hours": "24時間365日",
+   "open_24h": true,
+   "closed": "年中無休（365日営業）",
+   "bays": "1ルーム／1シミュレーター1台設置",
+   "bays_num": 1,
+   "private_room": null,
+   "parking": "提携駐車場のご用意はございません。お近くのパーキングをご利用ください。",
+   "monthly_fee": "シルバープラン 22,000円／ゴールドプラン 29,700円／プラチナプラン 33,000円／ルビープラン 44,000円／シニアプラン 15,000円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 29,700円（税込）",
+   "equipment": null,
+   "open": false,
+   "note": "2026年12月9日 PRE OPEN（プレオープン 12/9~12/22）",
+   "official": "https://sma-gol.com/shop/nippori-chuo/",
+   "source_url": "https://sma-gol.com/shop/nippori-chuo/",
+   "fetched_at": "2026-12-02",
+   "field_sources": {
+    "closed": "店舗ページの営業時間「24時間365日」",
+    "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
+   }
+  },
+  {
+   "brand": "SMART GOLF",
+   "brand_slug": "smartgolf",
    "slug": "nishiazabu",
    "name": "SMART GOLF PREMIUM 西麻布店",
    "pref": "東京都",
@@ -5549,6 +5606,34 @@
   {
    "brand": "SMART GOLF",
    "brand_slug": "smartgolf",
+   "slug": "tamagawa-denenchofu",
+   "name": "SMART GOLF PREMIUM 多摩川田園調布通り店",
+   "pref": "東京都",
+   "zip": null,
+   "address": "東京都大田区田園調布1-27-3 WIN田園調布 1F",
+   "access": "多摩川駅 徒歩8分",
+   "tel": "03-6826-2087（受付時間 9:00 - 21:00）",
+   "hours": "24時間",
+   "open_24h": true,
+   "closed": null,
+   "bays": "1ルーム／1シミュレーター1台設置",
+   "bays_num": 1,
+   "private_room": null,
+   "parking": "提携駐車場のご用意はございません。お近くのパーキングをご利用ください。",
+   "monthly_fee": "プラチナプラン 33,000円／ルビープラン 44,000円／ダイヤモンドプラン 55,000円／ファミリープラン 42,900円／回数プラン月3回 16,500円／回数プラン月2回 13,200円／回数プラン月1回 8,800円（税込）",
+   "equipment": null,
+   "open": false,
+   "note": "2026年12月13日 PRE OPEN（プレオープン 12/13~12/26）",
+   "official": "https://sma-gol.com/shop/tamagawa-denenchofu/",
+   "source_url": "https://sma-gol.com/shop/tamagawa-denenchofu/",
+   "fetched_at": "2026-12-02",
+   "field_sources": {
+    "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
+   }
+  },
+  {
+   "brand": "SMART GOLF",
+   "brand_slug": "smartgolf",
    "slug": "tamagawagakuen",
    "name": "SMART GOLF 玉川学園前店",
    "pref": "東京都",
@@ -5652,10 +5737,10 @@
    "monthly_fee": "シルバープラン 22,000円／ゴールドプラン 29,700円／プラチナプラン 33,000円／ルビープラン 44,000円／シニアプラン 15,000円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 29,700円（税込）",
    "equipment": null,
    "open": false,
-   "note": "2026年12月14日 GRAND OPEN",
+   "note": "2026年11月30日 PRE OPEN（プレオープン 11/30~12/13）",
    "official": "https://sma-gol.com/shop/todaimae/",
    "source_url": "https://sma-gol.com/shop/todaimae/",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-02",
    "field_sources": {
     "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
    }
@@ -5918,6 +6003,34 @@
    "fetched_at": "2026-10-16",
    "field_sources": {
     "closed": "店舗ページの営業時間「24時間365日」",
+    "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
+   }
+  },
+  {
+   "brand": "SMART GOLF",
+   "brand_slug": "smartgolf",
+   "slug": "tsurumai-osu",
+   "name": "SMART GOLF 鶴舞駅前大須通店",
+   "pref": "愛知県",
+   "zip": null,
+   "address": "愛知県名古屋市中区千代田3-11-3 はな屋ビル 2F",
+   "access": "鶴舞駅 徒歩1分",
+   "tel": "03-6826-2087（受付時間 9:00 - 21:00）",
+   "hours": "24時間",
+   "open_24h": true,
+   "closed": null,
+   "bays": "2ルーム／2シミュレーター2台設置",
+   "bays_num": 2,
+   "private_room": null,
+   "parking": "提携駐車場のご用意はございません。お近くのパーキングをご利用ください。",
+   "monthly_fee": "ブロンズプラン 16,500円／シルバープラン 19,800円／ゴールドプラン 22,000円／プラチナプラン 25,000円／ルビープラン 35,000円／デイプラン 11,880円／回数プラン月3回 13,200円／回数プラン月2回 8,800円／回数プラン月1回 4,400円／ファミリープラン 25,000円（税込）",
+   "equipment": null,
+   "open": false,
+   "note": "2026年11月30日 PRE OPEN（プレオープン 11/30~12/13）",
+   "official": "https://sma-gol.com/shop/tsurumai-osu/",
+   "source_url": "https://sma-gol.com/shop/tsurumai-osu/",
+   "fetched_at": "2026-12-02",
+   "field_sources": {
     "parking": "店舗ページの よくあるご質問「駐車場はありますか？」"
    }
   },

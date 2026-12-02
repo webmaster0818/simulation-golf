@@ -170,6 +170,13 @@ def main() -> None:
         addr = re.sub(r"\s+", "", field(ls, i, "住所", ("Google MAP",)) or "")
         zm = re.match(r"〒?(\d{3}-?\d{4})(.*)", addr)
         zipc, addr = (zm.group(1), zm.group(2)) if zm else (None, addr)
+        # ⚠️ 2026-12-02: 仙台錦ケ丘店は一覧・店舗ページの表示が「〒486-0818」（日本郵便で愛知県春日井市東野町西）。
+        #    同じ店舗ページの構造化データは「〒989-3123 …錦ケ丘１丁目２−５０」（日本郵便で仙台市青葉区錦ケ丘）。
+        #    公式の表示どおりに載せると誤った郵便番号になるので、表示が直るまで載せない。
+        #    URL は郵便番号から作っていた（slug-romaji.json の golf-next-24-4860818）ので、slug を明示して維持する。
+        own_slug = None
+        if zipc and zipc.replace("-", "") == "4860818" and "錦ケ丘" in addr:
+            zipc, own_slug = None, "sendai-nishikigaoka"
         pm = re.search(f"({PREF})", addr)
         rooms = field(ls, i, "個室数", ()) or ""
         hours = field(ls, i, "営業時間", ()) or ""
@@ -194,6 +201,7 @@ def main() -> None:
             "brand": "GOLF NEXT 24",
             "brand_slug": "golf-next-24",
             "name": re.sub(r"\s*（[^）]*）\s*$", "", name).strip(),
+            **({"slug": own_slug} if own_slug else {}),
             "zip": zipc,
             "address": addr,
             "pref": pm.group(1) if pm else None,

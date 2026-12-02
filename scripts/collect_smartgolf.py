@@ -137,6 +137,21 @@ def parse(slug: str, html: str, today: str) -> dict | None:
         gd = date(int(grand.group(1)), int(grand.group(2)), int(grand.group(3)))
         if gd.isoformat() > today:
             pre = grand
+    # ⚠️ 2026-11-30〜: 開業前の店の見出しが「2026年11月30日 PRE OPEN!」＋「11/30~12/13 プレオープン期間限定！」に変わり、
+    #    GRAND OPEN の日付がページから消えた（鶴舞駅前大須通・文京東大前・千種今池・日暮里中央通り・多摩川田園調布通り）。
+    #    GRAND OPEN だけ見ると営業中と誤判定する。プレオープン期間の最終日が今日以降なら準備中にする（GRAND OPEN 前＝準備中の従来ルール）。
+    if not grand and pre is None:
+        pm_ = next((m4 for x in hero if (m4 := re.match(r"(\d{4})年(\d{1,2})月(\d{1,2})日\s*PRE OPEN", x, re.I))), None)
+        pp_ = next((m5 for x in hero if (m5 := re.match(
+            r"(\d{1,2})/(\d{1,2})\s*[~〜～]\s*(\d{1,2})/(\d{1,2})\s*プレオープン", x))), None)
+        if pm_:
+            y, sm_ = int(pm_.group(1)), int(pm_.group(2))
+            end = None
+            if pp_:
+                em, ed = int(pp_.group(3)), int(pp_.group(4))
+                end = date(y + (1 if em < sm_ else 0), em, ed)
+            if end is None or end.isoformat() >= today:
+                pre = re.match(r".*", pm_.group(0) + (f"（プレオープン {pp_.group(0).split('プレ')[0].strip()}）" if pp_ else ""))
     pref = PREF.match(address or "")
     if address:
         address = address.replace("‐", "-").replace("−", "-")
