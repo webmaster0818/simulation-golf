@@ -1131,3 +1131,12 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 ### 2026-12-02 提携済み・未設置リンクの設置（MediaXAI 指示①・PLACE-BRIEF）
 - felmat 11588（【FiT24】・【FiT24インドアゴルフ】・サイト 142071）を `lib/affiliate.ts` の `fit24-indoor-golf` に追加 → `/brand/fit24-indoor-golf/` と FiT24インドアゴルフ 27施設に AffiliateCta（PR表記・rel="sponsored nofollow noopener"・1x1）。文言は規約13条どおり <a> の中身だけ短縮。FiT24ゴルフスタジオ（別ブランド扱い・1施設）には付けていない。
 - 計測リンク（script 除外の HTML）7頁/7本 → 35頁/35本（rentracks 7 は不変）。sitemap・rizapgolf 7頁・404 は deploy の版のまま。ソース 37a421b ／ deploy 7cf38fbad4。本番 ?cb= で brand・chofu に M11588F を確認。Indexing 未送信（リンク追加のみ）。
+
+### 2026-12-02 夜 ASP 申請案件の受け皿（page-proposals/golf-simulate.com.md）✅本番反映済み
+- **新規（lesson・公式 12/2 確認）**: `data/tokyoindoorgolf.json`（/brand/tokyo-indoor-golf/・/facility/tokyo-indoor-golf-futakotamagawa/。打席・計測機器・営業時間は公式に記載なし＝シミュレーターの記載が無いスクール。入会金は 10,000円 取消線→5,000円・「価格は全て税別」）／`data/comogolf.json`（/brand/como-golfers-academy/・/facility/como-golfers-academy-kamimeguro/＝URL 規約 {brand}-{地名} のため提案の /facility/como-golfers-academy/ ではない。駐車場は交通案内30台／施設案内50台の食い違いを両方表示）／`data/zerofusion.json`（/brand/zero-fusion/＋kakuozan・hoshigaoka・tempaku。天白はトラックマン→/equipment/trackman/ 67→68。電話は携帯番号のため番号を載せず「公式サイトに掲載」）。build-facilities.py に3ファイル追加・BRAND_ALIASES に2件。
+- **BRAND_FACTS**: golf-next-24（answer 表＝料金・税表記・80分・同伴・レッスン〔橋本・狭山はレッスンなし〕・初心者応援プラン・防犯・体験デイは記載なし・新規入会停止4店。月会費に税込表記が無いので title は不変・noStoreJump）＋新3ブランド（titleWord 料金・）。
+- **official-checks.json に `notice`（新設・施設頁冒頭の Notice）**: GOLF NEXT 24 DCM新琴似・新百合ヶ丘・中川・本牧＝2026-01-05 お知らせの新規入会一時停止（再開告知なし）。新5施設に title・description・quick。
+- **アフィリエイト**: felmat 3816（ZERO FUSION・サイト 142071）を fcode2.js で取得した原稿のまま `lib/affiliate.ts` の `zero-fusion` に（取得記録 workspace/asp-felmat/approved-codes-20261202/felmat-golf-3816-zero-fusion.json）。A8 s00000024192001（GOLF NEXT 24）・afb 13588（東京インドアゴルフ）・もしも 2511（コモ）は申請中＝通常リンクのみ。計測リンク 35頁/70→39頁/78。
+- /lesson/beginner/ の比較表（「9ブランド」「シミュレーターを備えた」固定文）は触っていない。
+- `/brand/rizapgolf/*/` 並び替えだけの6頁（hakata・kawasaki・omiya・tennoji・umeda・yokohama）と 404 は deploy の版に戻した（nagoya は ZERO FUSION が入るので新版）。sitemap 1362→1370、lastmod は新規8＋実質変更19だけ 12-02（フッターのブランド名だけ変わった頁は deploy の値）。公開前チェック ✅ 1370・heading-lint 0。
+- ソース 63b84a3 ／ deploy 613a3ca414。本番 ?cb=: 新規8頁 200・ZERO FUSION 4頁に G3816M・GOLF NEXT 24 ブランド/本牧に追記・sitemap 1370。
