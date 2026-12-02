@@ -1127,3 +1127,7 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
   - ⚠️ この店の URL は郵便番号由来（slug-romaji.json の golf-next-24-4860818）だったので、zip を消すと slug が `golf-next-24-2` に変わる。brand-golf-next-24.json に `"slug": "sendai-nishikigaoka"` を入れて URL を維持。`collect_golfnext24.py` にも同じ処理（486-0818＋錦ケ丘なら zip=None・slug 明示）。
 - facilities.json は build-facilities.py で再生成し generated_at 10-31 に戻した。施設 1208→1212（SMART GOLF 214→218・営業中は不変）。テキストの変わったページは /area/aichi/・/area/tokyo/・/brand/smartgolf/・/data/・錦ケ丘・東大前＋新規4。`/brand/rizapgolf/*/`（chiba・hiroshima・kobe・kyoto）と 404 は deploy の版を out に戻した。sitemap 1358→1362、lastmod はこの10本だけ 12-02。公開前チェック ✅ 1362・計測リンク 35=35。
 - ソース 3030ab6 ／ deploy 139d50c82c（09:30 push）。⚠️ Cloudflare Pages が 20分以上「Build in progress」のまま（GitHub check-run で確認）→ 空コミット b4147e09a7 で再トリガー → 10:08 completed success。本番 ?cb=: 新規4頁 200・「開業準備中」表示・錦ケ丘の 486-0818 0件・sitemap 1362。
+
+### 2026-12-02 提携済み・未設置リンクの設置（MediaXAI 指示①・PLACE-BRIEF）
+- felmat 11588（【FiT24】・【FiT24インドアゴルフ】・サイト 142071）を `lib/affiliate.ts` の `fit24-indoor-golf` に追加 → `/brand/fit24-indoor-golf/` と FiT24インドアゴルフ 27施設に AffiliateCta（PR表記・rel="sponsored nofollow noopener"・1x1）。文言は規約13条どおり <a> の中身だけ短縮。FiT24ゴルフスタジオ（別ブランド扱い・1施設）には付けていない。
+- 計測リンク（script 除外の HTML）7頁/7本 → 35頁/35本（rentracks 7 は不変）。sitemap・rizapgolf 7頁・404 は deploy の版のまま。ソース 37a421b ／ deploy 7cf38fbad4。本番 ?cb= で brand・chofu に M11588F を確認。Indexing 未送信（リンク追加のみ）。
