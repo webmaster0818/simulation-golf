@@ -1140,3 +1140,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - /lesson/beginner/ の比較表（「9ブランド」「シミュレーターを備えた」固定文）は触っていない。
 - `/brand/rizapgolf/*/` 並び替えだけの6頁（hakata・kawasaki・omiya・tennoji・umeda・yokohama）と 404 は deploy の版に戻した（nagoya は ZERO FUSION が入るので新版）。sitemap 1362→1370、lastmod は新規8＋実質変更19だけ 12-02（フッターのブランド名だけ変わった頁は deploy の値）。公開前チェック ✅ 1370・heading-lint 0。
 - ソース 63b84a3 ／ deploy 613a3ca414。本番 ?cb=: 新規8頁 200・ZERO FUSION 4頁に G3816M・GOLF NEXT 24 ブランド/本牧に追記・sitemap 1370。
+
+### 12/3 朝ルーチン（12/2 宣言の既定案＋SMART GOLF 開業準備中5店の確認）サイト不変
+- **既定案（11/29 分・12/2 宣言・回答なし）kwexp 3語は作らない**: workspace/kw-expansion/golf-simulate/queue.csv のファン.ゴルフ.スクール・ラビットヒル18・横浜ゴルフスクール中島の status に「作らない（12/2 宣言・12/3 既定案（回答なし））」を前置（既に skip・CRLF 維持）。workspace eb2bb92
+- **SMART GOLF 開業準備中5店**: 公式 sma-gol.com/shop/<slug>/ を 12/3 09:20 に UA なしで取得（全て 200）→ 鶴舞駅前大須通・文京東大前「2026年11月30日 PRE OPEN! 11/30~12/13」、千種今池・日暮里中央通り「2026年12月9日 PRE OPEN! 12/9~12/22」、多摩川田園調布通り「2026年12月13日 PRE OPEN! 12/13~12/26」＝12/2 と同じ。GRAND OPEN 表記なし → 全店 準備中のまま（営業中への切替は鶴舞・東大前 12/14〜）。sitemap-0 /shop/ の未掲載は今日も3（kamagaya・shakujiidai-annex・susukino）
+- 変更なしのため ビルド・deploy なし（fetched_at も据え置き＝確認日はこの記録）
