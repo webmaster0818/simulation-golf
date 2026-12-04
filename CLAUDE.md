@@ -1154,3 +1154,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **page-official-tables brand/lahagolf24** を 12-04 に・「2026年12月の入会キャンペーン」群を追加（次月会費0円 10店〔先着人数・27年2月末在籍条件〕／入会金0円＋割引 6店〔横浜東口・津港町・草加・浦和・町田旭町・茅ヶ崎南口 1/31まで〕／武蔵新城 50%OFF・相模原千代田 入会金無料＋ロッカー4か月無料）。岡崎上里・福知山は11月末までの表記なので載せていない。⚠️ 期限つき: 12/31（茅ヶ崎南口は 2027/1/31）を過ぎたら更新。
 - テキストの変わったページは2（ブランド頁・鶴間店頁）。`/brand/rizapgolf/*/` 11頁と 404 は deploy の版に戻した。sitemap 1370（集合変化0）・lastmod はこの2本だけ 12-04。公開前チェック ✅ 1370。計測リンク 66頁/105→66頁/105。trust-audit 12/4 の golf 指摘0。
 - ソース 0b3fe8b ／ deploy 04e4ff1506（12:21 push・12:22 本番反映・?cb= で title「店舗一覧21件」・早見表・営業終了の節・鶴間頁の注記・sitemap 1370 を確認）。
+
+### 2026-12-04 ASP 承認済み・未設置の設置（tomomi-2・MediaXAI 12/4 指示）
+- もしも（サイト 701965）3件を `lib/affiliate.ts` に追加: **7769 サンクチュアリゴルフ**（体験レッスン申込 5,384円）・**4006 GANTT GOLF**（診断レッスン受講/見学予約 5,000円）・**2511 コモゴルファーズアカデミー**（体験申込 1,353円）。自由テキスト原稿の href・impression のまま、文言は自由テキスト枠に記入。
+- サンクチュアリは広告主の規定「横浜店と大宮店は掲載不可」→ `NO_AFFILIATE_FACILITIES`（sanctuarygolf-yokohama-sakuragicho・sanctuarygolf-omiya）で施設頁に出さない（facility/[slug]/page.tsx で判定）。ブランド頁には CTA あり。
+- 計測リンク（script 除外の HTML href）78→105（+27＝サンクチュアリ 21施設＋ブランド、GANTT 2＋ブランド、コモ 1＋ブランド）。`/brand/rizapgolf/*/` 6頁・404・sitemap は deploy の版のまま（URL 集合不変）。rsync は `--filter='P _next/'` で旧ビルドの _next を残した。公開前チェック ✅ 1370。
+- ソース 4f288c2 ／ deploy b1c4eee282。本番 ?cb=: サンクチュアリ ブランド・池袋、GANTT 江坂、コモ 上目黒に p_id を確認／大宮は 0 件。Indexing 未送信（リンク追加のみ）。計測URLは開いていない。
