@@ -15,6 +15,16 @@ import { BRAND_FACTS, brandLabel, feeRange, yen } from '../../../lib/brand-facts
 
 type Params = { slug: string }
 
+/** 2026-12-04 公式で営業終了が案内された店舗（BRAND_FACTS.closedStores）をブランドページの件数・一覧から外す */
+function closedSlugs(slug: string): Set<string> {
+  return new Set((BRAND_FACTS[slug]?.closedStores ?? []).map((c) => c.slug))
+}
+function openOf(slug: string) {
+  const cs = closedSlugs(slug)
+  const fs = byBrand(slug).filter((f) => !cs.has(f.slug))
+  return { fs, count: fs.length, prefs: [...new Set(fs.map((f) => f.pref).filter(Boolean) as string[])] }
+}
+
 export function generateStaticParams(): Params[] {
   return brands().map((b) => ({ slug: b.slug }))
 }
@@ -23,18 +33,19 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { slug } = await params
   const b = brands().find((x) => x.slug === slug)
   if (!b) return {}
+  const oc = openOf(slug)
   // 2026-11-02 表記ゆれ（カナ／英字）と料金で検索されるブランドは、title に両表記と月会費の下限を出す
   const fact = BRAND_FACTS[slug]
-  const fr = fact ? feeRange(slug, byBrand(slug)) : null
+  const fr = fact ? feeRange(slug, oc.fs) : null
   if (fact && fr) {
     const label = brandLabel(slug, b.name)
     const fMin = fact.answer?.feeMin ?? fr.min
     const fMax = fact.answer?.feeMax ?? fr.max
     return {
-      title: `${label}の${fact.titleWord ?? ''}店舗一覧${b.count}件｜月会費 税込${yen(fMin)}〜`,
+      title: `${label}の${fact.titleWord ?? ''}店舗一覧${oc.count}件｜月会費 税込${yen(fMin)}〜`,
       description:
-        `${label}の全${b.count}店舗の月会費・営業時間・アクセスを公式サイトの掲載どおりに一覧で掲載。` +
-        `月会費は店舗・プランにより税込${yen(fMin)}〜${yen(fMax)}。${fact.feeNote ?? ''}${b.prefs.length}都道府県に展開。` +
+        `${label}の全${oc.count}店舗の月会費・営業時間・アクセスを公式サイトの掲載どおりに一覧で掲載。` +
+        `月会費は店舗・プランにより税込${yen(fMin)}〜${yen(fMax)}。${fact.feeNote ?? ''}${oc.prefs.length}都道府県に展開。` +
         (fact.trial ? '公式の体験の案内も掲載しています。' : ''),
       ...(fact.description ? { description: fact.description } : {}),
       ...pageUrlMeta(`/brand/${slug}/`),
@@ -43,8 +54,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   // 2026-11-27 公式に月会費の金額が無いブランド（チキンゴルフ）も、両表記と料金の答えを title に出す
   if (fact && fact.titleTail) {
     return {
-      title: `${brandLabel(slug, b.name)}の${fact.titleWord ?? ''}店舗一覧${b.count}件｜${fact.titleTail}`,
-      description: fact.description ?? `${brandLabel(slug, b.name)}の店舗${b.count}件を、公式サイトの情報をもとに掲載しています。`,
+      title: `${brandLabel(slug, b.name)}の${fact.titleWord ?? ''}店舗一覧${oc.count}件｜${fact.titleTail}`,
+      description: fact.description ?? `${brandLabel(slug, b.name)}の店舗${oc.count}件を、公式サイトの情報をもとに掲載しています。`,
       ...pageUrlMeta(`/brand/${slug}/`),
     }
   }
@@ -71,9 +82,14 @@ function taxMixed(fs: { monthly_fee: string | null }[]): boolean {
 
 export default async function BrandPage({ params }: { params: Promise<Params> }) {
   const { slug } = await params
-  const b = brands().find((x) => x.slug === slug)
-  if (!b) return null
-  const fs = byBrand(slug)
+  const b0 = brands().find((x) => x.slug === slug)
+  if (!b0) return null
+  const oc = openOf(slug)
+  const fs = oc.fs
+  const b = { ...b0, count: oc.count, prefs: oc.prefs }
+  const closedList = (BRAND_FACTS[slug]?.closedStores ?? [])
+    .map((c) => ({ c, f: FACILITIES.find((x) => x.slug === c.slug) }))
+    .filter((x) => x.f)
   // 営業前の店舗もページは存在するので、ブランド側からも繋いでおく（営業中とは分ける）
   const soon = FACILITIES.filter((f) => !f.open && f.brand_slug === slug)
   const n24 = fs.filter((f) => f.open_24h).length
@@ -288,6 +304,20 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
         ))}
       </div>
       <p className="source">{asOf(GENERATED_AT)}の公式サイトの掲載内容にもとづいています。</p>
+      {closedList.length > 0 && (
+        <>
+          <h2>営業を終了した店舗（{closedList.length}件）</h2>
+          <p>公式サイトのお知らせで営業終了が案内された店舗です。上記の掲載件数・月会費の表には含めていません。</p>
+          <ul>
+            {closedList.map(({ c, f }) => (
+              <li key={c.slug}>
+                <Link href={`/facility/${c.slug}/`}>{f!.name}</Link>
+                {f!.pref && <>（{f!.pref}）</>}：{c.text}（<a href={c.url} target="_blank" rel="noopener noreferrer">出典</a>）
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       {soon.length > 0 && (
         <>
           <h2>開業準備中の店舗（{soon.length}件）</h2>
