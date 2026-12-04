@@ -1,3 +1,5 @@
+import AffiliateCta from '../../../../components/AffiliateCta'
+import { affiliateFor } from '../../../../lib/affiliate'
 import { pageUrlMeta } from '../../../../lib/meta'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -79,6 +81,7 @@ export default async function RizapAreaPage({ params }: { params: Promise<Params
           </p>
         )}
       </section>
+      <AffiliateCta a={affiliateFor('rizapgolf')!} name="ライザップゴルフ" />
 
       {ss.map((s) => (
         <section key={s.id}>

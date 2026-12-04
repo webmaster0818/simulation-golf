@@ -1,3 +1,5 @@
+import AffiliateCta from '../../../components/AffiliateCta'
+import { affiliateFor } from '../../../lib/affiliate'
 import { pageUrlMeta } from '../../../lib/meta'
 import type { Metadata } from 'next'
 import Link from 'next/link'
@@ -65,6 +67,7 @@ export default function RizapGolfPage() {
           金額は{checked}に公式サイトの料金ページと全{R.stores.length}店舗の店舗ページで確認したもので、店舗による違いはありませんでした。
         </p>
       </section>
+      <AffiliateCta a={affiliateFor('rizapgolf')!} name="ライザップゴルフ" />
 
       <h2>コース料金と1回あたりの金額</h2>
       <div className="tablewrap">

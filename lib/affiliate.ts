@@ -55,6 +55,21 @@ export const AFFILIATES: Record<string, Affiliate> = {
     pixel: 'https://i.moshimo.com/af/i/impression?a_id=5939268&p_id=2511&pc_id=5550&pl_id=32479',
     asp: 'moshimo',
   },
+  // A8.net（サイト 043「SIM GOLF SEARCH」・2026-12-04 設置）。A8 管理画面のテキストリンク原稿のまま（文言・URL・計測画像とも改変なし）。計測URLは開いていない。
+  // ライザップゴルフ（A8 s00000001671069・新規来店）。施設データベースに無いため /brand/rizapgolf/ と地域別ページに出す。
+  rizapgolf: {
+    href: 'https://px.a8.net/svt/ejp?a8mat=4BIH3G+C38SEA+CW6+BF23HE',
+    label: 'RIZAP GOLF',
+    pixel: 'https://www11.a8.net/0.gif?a8mat=4BIH3G+C38SEA+CW6+BF23HE',
+    asp: 'a8',
+  },
+  // GOLF NEXT 24（A8 s00000024192001・新規入会）
+  'golf-next-24': {
+    href: 'https://px.a8.net/svt/ejp?a8mat=4BIH3G+C4FNLU+56O0+60H7M',
+    label: '【室内で友人や家族とラウンドGOLFNEXT24】',
+    pixel: 'https://www17.a8.net/0.gif?a8mat=4BIH3G+C4FNLU+56O0+60H7M',
+    asp: 'a8',
+  },
 }
 
 // 広告主の規定で広告リンクを出さない施設（施設 slug）。サンクチュアリゴルフ（もしも 7769）は横浜店・大宮店が掲載不可。
