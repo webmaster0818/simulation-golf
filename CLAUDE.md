@@ -1160,3 +1160,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - サンクチュアリは広告主の規定「横浜店と大宮店は掲載不可」→ `NO_AFFILIATE_FACILITIES`（sanctuarygolf-yokohama-sakuragicho・sanctuarygolf-omiya）で施設頁に出さない（facility/[slug]/page.tsx で判定）。ブランド頁には CTA あり。
 - 計測リンク（script 除外の HTML href）78→105（+27＝サンクチュアリ 21施設＋ブランド、GANTT 2＋ブランド、コモ 1＋ブランド）。`/brand/rizapgolf/*/` 6頁・404・sitemap は deploy の版のまま（URL 集合不変）。rsync は `--filter='P _next/'` で旧ビルドの _next を残した。公開前チェック ✅ 1370。
 - ソース 4f288c2 ／ deploy b1c4eee282。本番 ?cb=: サンクチュアリ ブランド・池袋、GANTT 江坂、コモ 上目黒に p_id を確認／大宮は 0 件。Indexing 未送信（リンク追加のみ）。計測URLは開いていない。
+
+## 2026-12-04 A8 設置（ライザップゴルフ・GOLF NEXT 24）
+- A8 再ログイン後の承認再取得（12/4・138件）で 12/2 承認の2件を設置。サイト 043「SIM GOLF SEARCH」の create-link テキスト原稿のまま（文言・URL・0.gif 改変なし）。計測URLは開いていない。他ASPに同ブランド無し。
+- `lib/affiliate.ts` に `rizapgolf`（s00000001671069・新規来店20,000円・原稿「RIZAP GOLF」）と `golf-next-24`（s00000024192001・新規入会・原稿「【室内で友人や家族とラウンドGOLFNEXT24】」）。
+- ライザップゴルフは施設DB外のため `/brand/rizapgolf/` と地域別17頁の hero 直下に AffiliateCta を明示追加（計18頁）。GOLF NEXT 24 はブランド頁＋施設29頁に自動表示（計30頁）。
+- 404・sitemap は deploy の版のまま。rsync `--filter='P _next/'`。公開前チェック ✅ 1370。src 0e8efcb / deploy eaaee36bc3。
