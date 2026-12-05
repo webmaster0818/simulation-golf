@@ -1166,3 +1166,11 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - `lib/affiliate.ts` に `rizapgolf`（s00000001671069・新規来店20,000円・原稿「RIZAP GOLF」）と `golf-next-24`（s00000024192001・新規入会・原稿「【室内で友人や家族とラウンドGOLFNEXT24】」）。
 - ライザップゴルフは施設DB外のため `/brand/rizapgolf/` と地域別17頁の hero 直下に AffiliateCta を明示追加（計18頁）。GOLF NEXT 24 はブランド頁＋施設29頁に自動表示（計30頁）。
 - 404・sitemap は deploy の版のまま。rsync `--filter='P _next/'`。公開前チェック ✅ 1370。src 0e8efcb / deploy eaaee36bc3。
+
+### 12/5 朝ルーチン（SMART GOLF 鶴舞の本番表示確認＋確認日の最古 CLUB19 練馬店の照合）
+- **SMART GOLF 鶴舞駅前大須通（12/2 準備中で掲載）**: 本番 /facility/smartgolf-tsurumai-osu/?cb= 200・「開業準備中」Notice・住所/2ルーム/電話/プラン料金を表示。公式 sma-gol.com/shop/tsurumai-osu/ を 12/5 に UA なしで取得し `collect_smartgolf.py` の parse で比較 → fetched_at 以外の差分0（「2026年11月30日 PRE OPEN! 11/30~12/13」・GRAND OPEN 表記なし）→ 準備中のまま・データ据え置き（営業中への切替は 12/14〜）
+- **CLUB19 練馬店（fetched_at 10-07＝全施設で最古。同日の板橋・山形宮町が次）**: 公式 /nerima-toyotama/・/menu-nerima/・/access-nerima/ を 12/5 に取得（⚠️ /nerima-toyotama/menu/・/access/ は新宿山吹町店のページが出る＝使わない）→ 〒176-0014 練馬区豊玉南1-21-10 KTY練馬ビル B1・練馬駅から自転車で5分ほか・24時間営業・月額¥9,980-（24時間通い放題・打ち放題）・打席No.1 Xswing／No.2 GTRAK・90名限定の完全会員制 → 全項目一致。club19.json の練馬店だけ fetched_at 12-05（手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した
+  - 注: 公式トップの Point 2 は「Joy Golf Rangeを設置」（料金ページの機種 Xswing/GTRAK と食い違い・テンプレートの可能性）→ 機種は料金ページの記載のまま、変更なし
+- テキストの変わったページは施設1頁のみ。`/brand/rizapgolf/*/` 11頁と 404.html・sitemap は deploy の版に戻し、sitemap は練馬店だけ lastmod 12-05（1370 URL・集合変化0）。公開前チェック ✅ 1370。rsync `--filter='P _next/'`・functions 除外
+- 仙台錦ケ丘〒・ラハゴルフ24 鶴間店は判断待ちのため触っていない。trust-audit 12/5 の golf 指摘0
+- ソース fcd3860 ／ deploy d660701c96（09:24 push）
