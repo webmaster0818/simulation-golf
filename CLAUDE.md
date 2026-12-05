@@ -1175,3 +1175,14 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 仙台錦ケ丘〒・ラハゴルフ24 鶴間店は判断待ちのため触っていない。trust-audit 12/5 の golf 指摘0
 - ソース fcd3860 ／ deploy d660701c96（09:24 push）
 - 本番確認: d660701c96 は Cloudflare で 36分 Build in progress のまま → 10:01 空コミット 444b987cf3 で再トリガー → 10:21 反映。?cb= で練馬店「2026年12月5日時点」・sitemap 1370・lastmod 12-05 は1件・鶴舞「開業準備中」✅
+
+### 2026-12-05 12:00 成長ルーチン（/brand/ganttgolf/：もしも 4006 の受け皿・早見表・title）✅本番反映済み
+- 背景: 12/4 にもしも 4006 を設置したが BRAND_FACTS が無く、title は汎用「GANTT GOLFの店舗一覧2件｜料金・営業時間・個室の有無」・h1 直下の答えなし。GSC 直近28日で「GANTT GOLF／ガントゴルフ」系は表示0。
+- **BRAND_FACTS.ganttgolf 新設**（checked 12-05・titleWord 料金・・titleTail・noStoreJump・countNoteOff・description）。title「GANTT GOLF（ガントゴルフ）の料金・店舗一覧2件｜月会費 税込10,978円〜・体験 税込3,300円〜」。monthly_fee が「…円（税込）」形式で feeRange が読めないため titleTail で出した（施設頁・/guide・/lesson は不変）。
+- 早見表（公式 ganttgolf.com を 12/5 に取得: トップ・/company/・/esaka/〔esaka-lesson・esaka-first-lesson・esaka-self-practice・esaka-access・faq-esaka・esaka-deal〕・/senrichuo/〔oneonone・first・self-practice-field・senri-access・faq-senrichuo・senrichuo-deal〕）: 江坂 セミパーソナル 月2回 税込10,978／月4回 17,600／通い放題 27,200、セルフ ライト 13,200・デイ 5,478（レッスン会員限定）／千里中央 マンツーマン30分 月2回 16,500・月4回 30,800・回数券 7〜56回 57,750〜369,600／セルフ 16,500／初回体験 江坂 3,300・千里中央 8,800（60分）／施設見学 0円／入会金 江坂 5,500（当日0円・6カ月契約・解約手数料11,000）・千里中央 22,000（当日半額）／営業時間・打席・設備・アクセス・駐車場・レンタル・18歳以上・カード払いのみ・休会なし。運営 株式会社ダイバーシティ。
+- **公式内の食い違いは書かない**: 江坂の機種（本文 GOLFZON WAVE／ACCESS 枠 Sky Trak）・江坂の体験時間（初回体験頁 50分／セミパーソナル頁 60分）・千里中央の回数券有効期限（プラン頁 3/6/12/18ヶ月／Q&A 2/5/12/18ヶ月）。江坂 Q&A には千里中央の文面（マンツーマン30分・GCQuad）が混ざっているので使わない。⚠️ data/kwexp/lesson-trials.json の江坂「50分」は食い違いの片方（今回は触っていない）。
+- data/ganttgolf.json 2施設は `collect_ganttgolf.py` を /tmp コピーで実行して比較 → fetched_at 以外の差分0（fetched_at 10-16 据え置き）。
+- 競合（WebSearch は US 寄りで標準検索はほぼ無関係、extended で取得）: quali-golf.com/ganttgolf-esaka/（口コミ・評判／料金／支払方法／体験の流れ／特典／Q&A）・tomigaoka-hs.jp/gantt-golf-review/・weekend-golfclub.com/esaka-golfschool/ → 支払い方法・体験の流れ・当日入会特典・レンタル・入会条件を公式で裏付けて追加。口コミ・★は載せていない。
+- テキストの変わったページはブランド頁1のみ（`/brand/rizapgolf/*/`・404 は deploy の版に戻した）。sitemap 1370・lastmod はこの頁だけ 12-05。公開前チェック ✅ 1370。計測リンク 114頁/153→114頁/153。rsync `--filter='P _next/'`・functions 除外。
+- ソース 146cee9 ／ deploy cb7e066c0a（12:11 push・12:12 本番反映。?cb= で新 title・早見表・p_id=4006・sitemap lastmod 12-05、施設2頁 200）。
+- 他にブランド頁の title が汎用のままのブランド 16件（ASP 関連は golftec・hyperion・jingolf・yourgolfspace）。
