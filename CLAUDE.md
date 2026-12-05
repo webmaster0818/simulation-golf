@@ -1174,3 +1174,4 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - テキストの変わったページは施設1頁のみ。`/brand/rizapgolf/*/` 11頁と 404.html・sitemap は deploy の版に戻し、sitemap は練馬店だけ lastmod 12-05（1370 URL・集合変化0）。公開前チェック ✅ 1370。rsync `--filter='P _next/'`・functions 除外
 - 仙台錦ケ丘〒・ラハゴルフ24 鶴間店は判断待ちのため触っていない。trust-audit 12/5 の golf 指摘0
 - ソース fcd3860 ／ deploy d660701c96（09:24 push）
+- 本番確認: d660701c96 は Cloudflare で 36分 Build in progress のまま → 10:01 空コミット 444b987cf3 で再トリガー → 10:21 反映。?cb= で練馬店「2026年12月5日時点」・sitemap 1370・lastmod 12-05 は1件・鶴舞「開業準備中」✅
