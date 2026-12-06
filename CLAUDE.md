@@ -1196,3 +1196,14 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - テキストの変わったページ 30（ブランド頁28・亀戸施設頁・/lesson/beginner/）。`/brand/rizapgolf/*/`・404 は rsync から除外（deploy の版のまま）、sitemap は deploy の版で 30本だけ lastmod 12-06。公開前チェック ✅ 1370（out・deploy）。計測リンク 139→139。
 - ソース 705b8ab ／ deploy c1a2da1b78（09:33 push）
 - 本番確認: c1a2da1b78 が Cloudflare で30分 Build in progress → 10:04 空コミット b0e19337ed で再トリガー → 10:07 反映。?cb= でサンクチュアリ title「税込7,590円〜」・旧「月額4,290円〜（」0件・確認日 12月6日・11月27日 0件・コモ「受け放題（全日）税込54,560円」・GANTT「撮影）」・亀戸 税込8,690円・/lesson/beginner「7,590円〜29,590円（23店舗）」旧 0件・sitemap lastmod 12-06 30本 ✅。Indexing 3本（サンクチュアリ・コモ・亀戸）200。
+
+### 2026-12-07 0:00 受け皿強化（/brand/hyperion/・/brand/yourgolfspace/）✅本番反映済み
+- 差分メモ: growth/ukezara-serp/2026-12-04/golf.md（10日ルール明け 12/7）。結果は growth/ukezara-serp/2026-12-07/golf.md
+- **BRAND_FACTS.hyperion 新設**（checked 12-07・titleWord 料金・・titleTail・noStoreJump・countNoteOff・description・answer 13行）。monthly_fee が「月額49,500円（税込・…」形式で feeRange が読めないため titleTail。title「HYPERION GOLF STUDIO（ヒューペリオン）の料金・店舗一覧4件｜ゴールド月額44,550円（キャンペーン）・ビジター1回7,700円」。早見表: ゴールド/ビジター（50分・1日1回・同伴＋1名）/プラチナ（オーダーメイド制 ASK）/レッスン60分（ビジター16,500・ゴールド1回8,800「※3か月無料」・5回34,000）/税込表記/1回単価（当サイト計算）/40名会員制・当日30分前予約/設備/レンタルサイズ/カードのみ・翌月分を当月20日前払い/変更・休会・退会は10日締め/駐車場なし/運営 株式会社Anything。OFFICIAL_TABLES['brand/hyperion'] に4店舗の最寄駅・設備（店舗ページのアイコン一覧）
+- ⚠️ 公式トップ・各店舗ページの「無料レッスン体験 予約受付中 9/30まで」は 12/7 も残存（期限切れ表示）→ 期限は現行情報として書かず、「表示が残っているため受付状況は LINE・電話で確認」と記載。トップ HTML のコメントアウト部（スポット11,000円・プラチナ77,550円の旧表）は非表示＝使わない
+- **BRAND_FACTS.yourgolfspace 新設**（answer なし・料金表は OFFICIAL_TABLES のまま）。title「Your Golf Space（ユアゴルフスペース）の料金・店舗一覧1件｜月額 税込13,000円〜48,000円・ビジター1回6,500円」（alt は rentracks 原稿の表記）。OFFICIAL_TABLES['brand/yourgolfspace'] の確認日を 11-04→12-07、現行 LP に1回単価・無料体験フォーム・「入会金/ライト/法人は現行 LP に記載なし」、旧ページ群に入会金11,000円→1周年無料・レギュラー通常37,000円・ライトプラン・追加チケット3,000円・法人プラン・複数名可・体験の流れ・飲食・未成年不可・支払/退会・運営 RPN合同会社
+- ⚠️ YGS の規約内の食い違い: 退会締め（利用規約 15日／特商法 10日）・支払時期（規約「前月15日まで」／特商法「毎月20日請求」）→ 両方を併記し確認を促す
+- 確認した公式（12/7・2.5秒間隔）: hyperion-golf.com（トップ・/terms/・/company/・/laws/・studio 4頁）／yourgolfspace.jp（ヘッドレス Chrome・--use-mock-keychain）・yourgolfspace.studio.site（トップ・/company・/law・/terms）。料金・店舗・営業時間は自頁と一致（訂正なし）
+- テキストの変わったページは2のみ（`/brand/rizapgolf/*/` 11頁・404・sitemap は rsync 除外＝deploy の版）。sitemap は2本だけ lastmod 12-07（1370 URL）。公開前チェック ✅ 1370（out・deploy）・heading-lint 0。計測リンク 114頁/153→114頁/153
+- ソース 16d176e ／ deploy f6758a4f6e（00:10 push・00:11 反映。?cb= で新 title・確認日 12月7日・rentracks idx 各頁変化なし・sitemap lastmod 12-07 ×2）
+- 未対応（テンプレ）: ブランド頁末尾「2026年10月31日時点の公式サイトの掲載内容にもとづいています」は全頁共通の GENERATED_AT。FAQ セクション・FAQPage は brand テンプレに無い
