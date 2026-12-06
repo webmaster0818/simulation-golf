@@ -21,6 +21,12 @@ export type BrandFact = {
   feeFixed?: { min: number; minSlug: string; minName: string; minPlan: string; max: number; maxSlug: string; maxName: string; n: number }
   /** 月会費のほかにかかる費用の注記（title の「月会費」だけで安く見えないように） */
   feeNote?: string
+  /**
+   * ブランドページ「要点」の月会費で、最も低い額・最も高い額のプラン名（任意・2026-12-06 コモ）。
+   * 1店舗のブランドで minPlan が料金表全体の一節になり、最高額のプラン名が出ない（文が「…の掲載）」で終わる）ときに使う。
+   * ブランドページの要点だけに出る（/guide・/lesson・施設ページは不変）
+   */
+  feePlans?: { min: string; max: string }
   /** 店舗ページ冒頭のブランド一覧への導線を出さない（ブランドページだけ変えて効果を切り分けるとき） */
   noStoreJump?: boolean
   /** 店舗数の「公式の数には、当サイトで…確認できていない店舗が含まれる場合があります」を出さない（公式の数が掲載より少ないとき） */
@@ -164,6 +170,8 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
     },
     storeList: 'https://golflesson.co.jp/access.html',
     checked: '2026-12-02',
+    // 2026-12-06 公式 pricelist.html（2025年5月改訂版・税込）で最安・最高のプランを確認して要点の文を完結させた
+    feePlans: { min: 'フリーレギュラー 1時間クラス 1回コース（月〜金のみ）税込2,970円', max: 'フリーレギュラー 2時間クラス 受け放題（全日）税込54,560円' },
     titleWord: '料金・',
     noStoreJump: true,
     countNoteOff: true,
@@ -479,6 +487,7 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
   // 公式の /schools・/fees（料金表画像）・/trial・/company と range の料金表画像（千葉中央・渋谷・大宮）を 11/27 に確認。
   // collect_sanctuarygolf.py を /tmp で実行し、料金表画像は 10/16 と同じファイル（月会費の掲載値は変わっていない）ことを確認。
   // 店舗ページは動かさない（noStoreJump）。feeNote・feeFixed は /guide・/lesson にも出るので使わない
+  // 2026-12-06 亀戸店の月会費を料金表画像（税込8,690円〜）に直し、男女別料金の店が12店に。/schools 24店（銀座新橋閉店）・トップのキャンペーン文言・/fees の 7：00-24：00・/trial 2,000円・/company・料金表画像のファイル名（全店）を再確認 → checked 12-06
   sanctuarygolf: {
     alt: 'SANCTUARY GOLF',
     officialCount: {
@@ -494,7 +503,7 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
       url: 'https://www.sanctuarygolf.jp/company/',
     },
     storeList: 'https://www.sanctuarygolf.jp/schools/',
-    checked: '2026-11-27',
+    checked: '2026-12-06',
     titleWord: '料金・',
     noStoreJump: true,
     countNoteOff: true,
@@ -502,7 +511,7 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
       'サンクチュアリゴルフ（SANCTUARY GOLF）の料金：月会費は税込7,590円〜29,590円（レンジ会員〜フルタイム会員・店舗と男女で異なる）、入会金 税込11,000円（大宮店は22,000円）、体験レッスン50分 税込2,200円。全23店舗の料金を公式どおりに掲載。',
     answer: {
       heading: 'サンクチュアリゴルフ（SANCTUARY GOLF）の答え（会員種別ごとの月会費・入会金・体験・営業時間・店舗数）',
-      checked: '2026-11-27',
+      checked: '2026-12-06',
       sources: [
         { label: '公式の店舗一覧', url: 'https://www.sanctuarygolf.jp/schools/' },
         { label: '料金について', url: 'https://www.sanctuarygolf.jp/fees/' },
@@ -511,7 +520,7 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
         { label: '公式トップ', url: 'https://www.sanctuarygolf.jp/' },
       ],
       rows: [
-        { k: '会員種別', v: 'フルタイム会員（店休日以外すべて）・デイタイム会員（平日のみ9:00〜17:00）と、練習だけのレンジ会員（デイレンジ・ナイトレンジなど。設定のない店舗もあります）。池袋駅前・六本木・銀座有楽町・新宿・渋谷青山・千葉中央など11店舗は男性と女性で料金が異なります' },
+        { k: '会員種別', v: 'フルタイム会員（店休日以外すべて）・デイタイム会員（平日のみ9:00〜17:00）と、練習だけのレンジ会員（デイレンジ・ナイトレンジなど。設定のない店舗もあります）。池袋駅前・六本木・銀座有楽町・新宿・渋谷青山・千葉中央・亀戸など12店舗は男性と女性で料金が異なります' },
         { k: 'フルタイム会員（税込）', v: '15,290円〜29,590円。最も低いのは千葉中央店（女性）・つくば店、最も高いのは渋谷青山店（男性）' },
         { k: 'デイタイム会員（税込）', v: '10,890円〜25,190円。最も低いのは千葉中央店（女性）・つくば店、最も高いのは渋谷青山店（男性）' },
         { k: 'レンジ会員（税込）', v: '7,590円〜13,090円。最も低いのは千葉中央店のナイトレンジ会員、最も高いのは戸越銀座店・立川店のレンジ会員' },

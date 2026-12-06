@@ -18,7 +18,9 @@ function feeRange(slug: string): { min: number; max: number; n: number } | null 
   let min = Infinity, max = -Infinity, n = 0
   for (const f of OPEN_FACILITIES) {
     if (f.brand_slug !== slug || !f.monthly_fee) continue
-    const vals = [...f.monthly_fee.split('別途')[0].split('入会金')[0].matchAll(/税込\s*([\d,]+)円/g)].map((m) => Number(m[1].replace(/,/g, '')))
+    // 2026-12-06 サンクチュアリ つくば店の「フィットネス会員」（ゴルフの会員ではない・税込4,290円）を範囲に入れない（ブランド頁の feeRange と同じ扱い）
+    const fee = f.monthly_fee.split('別途')[0].split('入会金')[0].split('／').filter((x) => !x.startsWith('フィットネス')).join('／')
+    const vals = [...fee.matchAll(/税込\s*([\d,]+)円/g)].map((m) => Number(m[1].replace(/,/g, '')))
     if (!vals.length) continue
     n++
     min = Math.min(min, ...vals)

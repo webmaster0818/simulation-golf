@@ -134,7 +134,7 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
           公式サイトに掲載されている{b.name}の店舗を、都道府県別に掲載しています。
           公式サイトで公開されている項目のみを掲載しているため、他のブランドと比べて掲載項目が少ない場合があります。
         </p>
-        <div className="g-brand-hero-shot"><BrandShot slug={slug} name={b.name} /></div>
+        <div className="g-brand-hero-shot"><BrandShot slug={slug} name={b.name} shotLabel /></div>
       </section>
       {affiliateFor(slug) && <AffiliateCta a={affiliateFor(slug)!} name={b.name} />}
 
@@ -185,8 +185,8 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
                 <dd>
                   店舗・プランにより{yen(fr.min)}〜{yen(fr.max)}（公式の店舗ページの掲載額。
                   最も低い額は<Link href={`/facility/${fr.minSlug}/`}>{fr.minName}</Link>
-                  {fr.minPlan && <>の「{fr.minPlan}」</>}、
-                  最も高い額は<Link href={`/facility/${fr.maxSlug}/`}>{fr.maxName}</Link>の掲載）。
+                  {fact.feePlans ? <>の「{fact.feePlans.min}」</> : fr.minPlan && <>の「{fr.minPlan}」</>}、
+                  最も高い額は<Link href={`/facility/${fr.maxSlug}/`}>{fr.maxName}</Link>{fact.feePlans ? <>の「{fact.feePlans.max}」です）。</> : 'の掲載）。'}
                   プランの利用時間帯などの条件は店舗ごとに異なります。各店舗の金額は下の「店舗ごとの月会費」をご覧ください。
                   {fact.answer?.feeMin != null && <>当サイトの一覧は各店舗の代表的なプランの掲載です。公式の料金表全体の幅は上の早見表のとおり税込{yen(fact.answer.feeMin)}〜{yen(fact.answer.feeMax ?? fr.max)}です。</>}
                   {fact.feeNote ?? ''}
