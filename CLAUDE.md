@@ -1212,3 +1212,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 公式を 12/7 に確認（UA なし curl）: /list/ 21店・鶴間なし／/list/tsuruma/ 404／/news/3980/ 200「2026.10.2 LAHAGOLF24 鶴間店 閉店のお知らせ…2026年10月31日（土）をもって営業を終了」。301 にはしていない。
 - 仕組み: `official-checks.json` に `ended`（YYYY-MM-DD）を新設 → `lib/data.ts` で `Facility.ended` に入れ、`OPEN_FACILITIES` から除外（`open` は true のまま＝開業準備中の枠には入らない）。施設頁は「大和市にあった…」・Notice（12/7 時点 21店）・「全N店舗」から自店を数えない・JSON-LD の openingHours/24時間営業を出さない。/data/ に「営業終了」行。/area/[pref]/ に「営業を終了した施設」節（precheck [14] 被リンク1本以下を解消するため）。
 - 反映: 全22→21（ブランドナビ・ラハ各店）・神奈川 147→146・24時間 674→673・掲載 1,205→1,204 等。テキスト（並びを除く）が変わったページ 265 だけ sitemap lastmod 12-07（並び替えだけの約1,100頁は lastmod 据え置き）。404・/brand/rizapgolf/* は deploy の版。計測リンク 345→345。precheck ✅ 1370・heading-lint 0。0:00 受け皿の判断待ち（ブランド末尾の共通日付・FAQ）とラハ 12月キャンペーン表は触っていない。
+
+### 2026-12-08 0:00 受け皿強化（/brand/sanctuarygolf/）✅本番反映済み
+- 差分メモ: growth/ukezara-serp/2026-12-06/diffs-golfA.md（10日ルール明け 12/8）。結果は growth/ukezara-serp/2026-12-08/golf.md
+- 🚨 **入会金の訂正**: 料金表画像の「ワンタイム費用」を全店読み直し＝税込22,000円が14店（錦糸町・渋谷青山・千葉中央・浦和・つくば・成増・神田神保町・秋葉原浅草橋・笹塚・亀戸・イオン南砂・立川・大宮・横浜桜木町）、11,000円は8店（www の6店＋葛西・戸越銀座）、アトレ川越は www 11,000／range 22,000 で併記。10/16 の転記が全店 `_E` だった。`collect_sanctuarygolf.py` に `_E2`・`_E_KAWAGOE`、facilities.json・sanctuarygolf.json の monthly_fee を直接訂正（fetched_at 12-08）、official-checks のつくば・千葉中央・横浜桜木町の早見表と横浜の description を訂正し corrections を追加。⚠️ range FAQ は「税込11,000円」のまま（公式内の食い違い→頁に「店舗で確認」）
+- BRAND_FACTS.sanctuarygolf（checked 12-08）: 最安 7,590円の範囲（つくばフィットネス・亀戸「￥4,290〜」除外）・3か月支払い例・体験の条件・レンタル（グローブは公式内で食い違い→併記）。OFFICIAL_TABLES['brand/sanctuarygolf'] 新設（契約・休会・退会・支払い／レッスン・予約・コースレッスン／共通会員・紹介割・左打席・設備）
+- テキストの変わったページ 15（ブランド頁＋施設14）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は15本だけ lastmod 12-08。precheck ✅ 1370（out・deploy）。計測 moshimo 54/felmat 160/a8 96/rentracks 35 不変
+- ソース ac98623 ／ deploy 46c945db6b（00:10 push・00:12 反映 ?cb= 確認）。Indexing ブランド頁1件 200
