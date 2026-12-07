@@ -1207,3 +1207,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - テキストの変わったページは2のみ（`/brand/rizapgolf/*/` 11頁・404・sitemap は rsync 除外＝deploy の版）。sitemap は2本だけ lastmod 12-07（1370 URL）。公開前チェック ✅ 1370（out・deploy）・heading-lint 0。計測リンク 114頁/153→114頁/153
 - ソース 16d176e ／ deploy f6758a4f6e（00:10 push・00:11 反映。?cb= で新 title・確認日 12月7日・rentracks idx 各頁変化なし・sitemap lastmod 12-07 ×2）
 - 未対応（テンプレ）: ブランド頁末尾「2026年10月31日時点の公式サイトの掲載内容にもとづいています」は全頁共通の GENERATED_AT。FAQ セクション・FAQPage は brand テンプレに無い
+
+### 12/7 朝ルーチン（ラハゴルフ24 鶴間店＝営業終了扱い・12/6 宣言の既定案A）
+- 公式を 12/7 に確認（UA なし curl）: /list/ 21店・鶴間なし／/list/tsuruma/ 404／/news/3980/ 200「2026.10.2 LAHAGOLF24 鶴間店 閉店のお知らせ…2026年10月31日（土）をもって営業を終了」。301 にはしていない。
+- 仕組み: `official-checks.json` に `ended`（YYYY-MM-DD）を新設 → `lib/data.ts` で `Facility.ended` に入れ、`OPEN_FACILITIES` から除外（`open` は true のまま＝開業準備中の枠には入らない）。施設頁は「大和市にあった…」・Notice（12/7 時点 21店）・「全N店舗」から自店を数えない・JSON-LD の openingHours/24時間営業を出さない。/data/ に「営業終了」行。/area/[pref]/ に「営業を終了した施設」節（precheck [14] 被リンク1本以下を解消するため）。
+- 反映: 全22→21（ブランドナビ・ラハ各店）・神奈川 147→146・24時間 674→673・掲載 1,205→1,204 等。テキスト（並びを除く）が変わったページ 265 だけ sitemap lastmod 12-07（並び替えだけの約1,100頁は lastmod 据え置き）。404・/brand/rizapgolf/* は deploy の版。計測リンク 345→345。precheck ✅ 1370・heading-lint 0。0:00 受け皿の判断待ち（ブランド末尾の共通日付・FAQ）とラハ 12月キャンペーン表は触っていない。
