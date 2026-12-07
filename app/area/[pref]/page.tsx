@@ -75,6 +75,8 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
   //    一覧は営業中だけなので**どこからも辿れない**状態だった（3件）。
   //    営業中と混ぜず、別枠で出して繋ぐ。
   const soon = FACILITIES.filter((f) => !f.open && f.pref === pref)
+  // 2026-12-07 公式で営業終了が案内された施設（ended）。ページは残すので、ここからも辿れるようにする
+  const ended = FACILITIES.filter((f) => f.ended && f.pref === pref)
 
   const ld = [
     breadcrumb([
@@ -200,6 +202,22 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
             {soon.map((f) => (
               <li key={f.slug}>
                 <Link href={`/facility/${f.slug}/`}>{f.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {ended.length > 0 && (
+        <>
+          <h2>{pref}で営業を終了した施設（{ended.length}件）</h2>
+          <p>
+            公式サイトで営業終了が案内されている施設です。上記の掲載件数には含めていません。
+          </p>
+          <ul className="chips">
+            {ended.map((f) => (
+              <li key={f.slug}>
+                <Link href={`/facility/${f.slug}/`}>{f.name}</Link>（{f.ended!.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}営業終了）
               </li>
             ))}
           </ul>

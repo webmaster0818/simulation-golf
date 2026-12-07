@@ -40,6 +40,9 @@ export type Facility = {
   distance_yard?: number | null
   /** false = オープン準備中。営業中の店舗と混ぜて数えない */
   open: boolean
+  /** 2026-12-07 公式で営業終了が案内された日（YYYY-MM-DD）。official-checks.json の ended から入る。
+   *  ある施設は営業中の件数・一覧（OPEN_FACILITIES）から外し、施設ページは注記つきで残す */
+  ended?: string
   official: string | null
   source_url: string
   fetched_at: string
@@ -62,6 +65,8 @@ export type OfficialCheck = {
   jumps?: { lead: string; links: { href: string; label: string }[] }[]
   /** 2026-12-02 公式のお知らせで案内されている受付状況など（新規入会の一時停止 等）。ある施設だけ冒頭に出す */
   notice?: string
+  /** 2026-12-07 公式のお知らせで案内された営業終了日（YYYY-MM-DD）。ある施設だけ */
+  ended?: string
 }
 
 // 2026-11-03 GDO 由来の練習場（トップトレーサー）は営業時間・料金が null で、電話番号の誤りもあった（加藤農園）。
@@ -70,7 +75,7 @@ const CHECKS = officialChecks as unknown as Record<string, OfficialCheck>
 export const FACILITIES: Facility[] = (raw as { facilities: Facility[] }).facilities.map((f) => {
   const c = CHECKS[f.slug]
   return c && typeof c === 'object' && 'checked' in c
-    ? { ...f, ...(c.values ?? {}), official_check: c }
+    ? { ...f, ...(c.values ?? {}), official_check: c, ...(c.ended ? { ended: c.ended } : {}) }
     : f
 })
 /** 施設に専用・提携の駐車場があるか。カードの「駐車場」と条件ページで同じ判定を使う。
@@ -140,7 +145,8 @@ export const formatZip = (zip: string | null): string | null => {
   return /^\d{7}$/.test(digits) ? `${digits.slice(0, 3)}-${digits.slice(3)}` : zip
 }
 
-export const OPEN_FACILITIES = FACILITIES.filter((f) => f.open)
+// 2026-12-07 営業終了（ended）の施設も営業中から外す（ページは残す・開業準備中とは別扱い）
+export const OPEN_FACILITIES = FACILITIES.filter((f) => f.open && !f.ended)
 
 export const byPref = (pref: string): Facility[] =>
   OPEN_FACILITIES.filter((f) => f.pref === pref)

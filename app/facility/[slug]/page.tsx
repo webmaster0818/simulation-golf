@@ -122,7 +122,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
         <h1>{f.name}</h1>
         <p className="lead">
           {f.pref}
-          {city && city !== f.pref ? city : ''}にある
+          {city && city !== f.pref ? city : ''}{f.ended ? 'にあった' : 'にある'}
           {f.segment === 'indoor'
             ? '屋内のシミュレーションゴルフ施設'
             : f.segment === 'lesson'
@@ -135,7 +135,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
 
       {f.brand_slug && f.brand && BRAND_FACTS[f.brand_slug] && !BRAND_FACTS[f.brand_slug].noStoreJump && (
         <p className="g-brand-jump">
-          {brandLabel(f.brand_slug, f.brand)}の全{sameBrand.length + (f.open ? 1 : 0)}店舗
+          {brandLabel(f.brand_slug, f.brand)}の全{sameBrand.length + (f.open && !f.ended ? 1 : 0)}店舗
           {brandFr ? `（月会費 税込${yen(brandFr.min)}〜${yen(brandFr.max)}）` : ''}を比べるなら
           {' '}<Link href={`/brand/${f.brand_slug}/`}>{f.brand}の店舗一覧・料金</Link>
         </p>
@@ -341,7 +341,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
           </div>
           <p className="source">
             <Link href={`/brand/${f.brand_slug}/`}>
-              {f.brand}の全{sameBrand.length + 1}店舗を見る
+              {f.brand}の全{sameBrand.length + (f.open && !f.ended ? 1 : 0)}店舗を見る
             </Link>
           </p>
         </>

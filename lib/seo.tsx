@@ -71,7 +71,8 @@ export function faqLd(items: { q: string; a: string }[]) {
  */
 export function facilityLd(f: Facility) {
   const amenities = [
-    f.open_24h ? '24時間営業' : null,
+    // 2026-12-07 営業終了（ended）の施設には営業時間・24時間営業を出さない
+    f.open_24h && !f.ended ? '24時間営業' : null,
     f.private_room ? '個室あり' : null,
     f.parking ? '駐車場あり' : null,
   ].filter(Boolean) as string[]
@@ -92,7 +93,7 @@ export function facilityLd(f: Facility) {
         }
       : {}),
     ...(f.tel ? { telephone: f.tel } : {}),
-    ...(f.open_24h ? { openingHours: 'Mo-Su 00:00-23:59' } : {}),
+    ...(f.open_24h && !f.ended ? { openingHours: 'Mo-Su 00:00-23:59' } : {}),
     ...(f.bays_num ? { maximumAttendeeCapacity: f.bays_num } : {}),
     ...(amenities.length
       ? {
