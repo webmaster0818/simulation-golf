@@ -1219,3 +1219,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - BRAND_FACTS.sanctuarygolf（checked 12-08）: 最安 7,590円の範囲（つくばフィットネス・亀戸「￥4,290〜」除外）・3か月支払い例・体験の条件・レンタル（グローブは公式内で食い違い→併記）。OFFICIAL_TABLES['brand/sanctuarygolf'] 新設（契約・休会・退会・支払い／レッスン・予約・コースレッスン／共通会員・紹介割・左打席・設備）
 - テキストの変わったページ 15（ブランド頁＋施設14）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は15本だけ lastmod 12-08。precheck ✅ 1370（out・deploy）。計測 moshimo 54/felmat 160/a8 96/rentracks 35 不変
 - ソース ac98623 ／ deploy 46c945db6b（00:10 push・00:12 反映 ?cb= 確認）。Indexing ブランド頁1件 200
+
+### 12/8 朝ルーチン（確認日の最古 CLUB19 板橋店の照合）✅本番反映済み
+- **CLUB19 板橋店（fetched_at 10-07＝全施設で最古。同日の山形宮町が次）**: 公式 /itabashi/・/menu-itabashi/・/access-itabashi/・/guide-itabashi/ を 12/8 に UA なし curl で取得 → 〒175-0083 板橋区徳丸1-43-4 米沢コーポ1F・東武練馬駅から徒歩11分／イオン板橋から徒歩13分・24時間営業・月額¥12,980-（24時間通い放題・打ち放題）・完全プライベート仕様の1打席・Joy Golf Range・40名限定の完全会員制 → 全項目一致。club19.json の板橋店だけ fetched_at 12-08（手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した
+- テキストの変わったページは施設1頁のみ（/brand/rizapgolf/ の並び替えだけの1頁は deploy の版に戻した。rizapgolf/*/・404・sitemap は rsync 除外）。sitemap は板橋店だけ lastmod 12-08（1370 URL）。precheck ✅ 1370（out・deploy）。計測リンク 345→345
+- サンクチュアリ早見表の全店点検・ブランド頁「出典 10月16日時点」・SMART GOLF 鶴舞/文京東大前（12/14〜）は判断待ち・日付待ちで触っていない。trust-audit 12/8 の golf 指摘0
+- ソース 6c61305 ／ deploy 9984297ac8（09:35 push・09:50 本番反映・?cb= で「2026年12月8日時点」・旧 10月7日 0件・sitemap lastmod 12-08）。Indexing は tomomi-2 枠切れ（55/55）→ sitemap 再送信
