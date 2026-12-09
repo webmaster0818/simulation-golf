@@ -1225,3 +1225,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - テキストの変わったページは施設1頁のみ（/brand/rizapgolf/ の並び替えだけの1頁は deploy の版に戻した。rizapgolf/*/・404・sitemap は rsync 除外）。sitemap は板橋店だけ lastmod 12-08（1370 URL）。precheck ✅ 1370（out・deploy）。計測リンク 345→345
 - サンクチュアリ早見表の全店点検・ブランド頁「出典 10月16日時点」・SMART GOLF 鶴舞/文京東大前（12/14〜）は判断待ち・日付待ちで触っていない。trust-audit 12/8 の golf 指摘0
 - ソース 6c61305 ／ deploy 9984297ac8（09:35 push・09:50 本番反映・?cb= で「2026年12月8日時点」・旧 10月7日 0件・sitemap lastmod 12-08）。Indexing は tomomi-2 枠切れ（55/55）→ sitemap 再送信
+
+### 12/9 朝ルーチン（確認日の最古 CLUB19 山形宮町店の照合）✅本番反映済み
+- **CLUB19 山形宮町店（fetched_at 10-07＝全施設で最古）**: 公式 /yamagata-miyamachi/・/menu-yamagata/・/access-yamagata/・/guide-yamagata/ を 12/9 に UA なし curl で取得 → 〒990-0057 山形市宮町2丁目1−17・JR北山形駅から徒歩3分・24時間営業・月額¥10,000-（24時間通い放題・打ち放題。税込/税抜の記載なし）・打席No.1〜3＋No.4（左打ち対応）＝4打席・Sky-Trak・160名限定の完全会員制・目の前に無料駐車場 → 全項目一致。club19.json の山形宮町店だけ fetched_at 12-09（手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した
+- テキストの変わったページは施設1頁のみ（rizapgolf/ 一式・404・sitemap は rsync 除外）。sitemap は山形宮町店だけ lastmod 12-09（1370 URL）。precheck ✅（out・deploy）。計測 moshimo 54/felmat 160/a8 96/rentracks 35 不変
+- ソース b8eb3e5 ／ deploy 511690e9a9（09:24 push・09:37 本番反映・?cb= で「2026年12月9日」4・旧 10月7日 0件・sitemap lastmod 12-09）。SMART GOLF 12/14〜 の準備中店は未着手。trust-audit 12/9 の golf 指摘0。CLUB19 の確認日は4店とも 12/1〜12/9 になった
