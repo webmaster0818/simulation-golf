@@ -1230,3 +1230,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **CLUB19 山形宮町店（fetched_at 10-07＝全施設で最古）**: 公式 /yamagata-miyamachi/・/menu-yamagata/・/access-yamagata/・/guide-yamagata/ を 12/9 に UA なし curl で取得 → 〒990-0057 山形市宮町2丁目1−17・JR北山形駅から徒歩3分・24時間営業・月額¥10,000-（24時間通い放題・打ち放題。税込/税抜の記載なし）・打席No.1〜3＋No.4（左打ち対応）＝4打席・Sky-Trak・160名限定の完全会員制・目の前に無料駐車場 → 全項目一致。club19.json の山形宮町店だけ fetched_at 12-09（手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した
 - テキストの変わったページは施設1頁のみ（rizapgolf/ 一式・404・sitemap は rsync 除外）。sitemap は山形宮町店だけ lastmod 12-09（1370 URL）。precheck ✅（out・deploy）。計測 moshimo 54/felmat 160/a8 96/rentracks 35 不変
 - ソース b8eb3e5 ／ deploy 511690e9a9（09:24 push・09:37 本番反映・?cb= で「2026年12月9日」4・旧 10月7日 0件・sitemap lastmod 12-09）。SMART GOLF 12/14〜 の準備中店は未着手。trust-audit 12/9 の golf 指摘0。CLUB19 の確認日は4店とも 12/1〜12/9 になった
+
+### 12/10 朝ルーチン（GOLFERS24 11店の公式照合＝全項目一致）✅本番反映済み
+- 確認日が古い（10/16）ブランドから GOLFERS24 を選択。公式 /store・店舗13頁・/questions を 12/10 に UA なし curl（2.5秒間隔）で取得し、`collect_golfers24.py` の解析部をそのまま保存HTMLに当てて現データと比較 → 掲載11店の店名・住所・アクセス・TEL・営業時間・ブース数・駐車場・月額（レギュラー/年割/VIP）・その他・定休日・機種 **全項目一致**。brand-golfers24.json の fetched_at を 12-10 に（手で更新）→ build-facilities.py 再生成・generated_at 10-31 に戻した
+- テキストの変わったページ 12（施設11＋/guide/golf-subscription/ の例示「五反田店（…時点）」）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は12本だけ lastmod 12-10。precheck ✅ 1370（out・deploy）。計測 felmat 160/a8 96/moshimo 135/rentracks 35 不変（grep -o 件数）。施設頁のキャプチャ画像の「2026年10月16日時点」は撮影日なので残す
+- ⚠️ **未掲載2店（判断待ち）**: 公式一覧に 赤坂店（〒107‑0052 港区赤坂4-1-2・郵便番号のハイフンが U+2011）と 神楽坂店（〒162-0825 新宿区神楽坂5-8・〒と住所が同じ行）があり、collector の「〒だけの行」判定から漏れて 10/16 以降ずっと 11店掲載（公式は13店）。店舗ページは2店とも 200・24時間・1ブース・月額 28,500/27,000/35,000円
+- ⚠️ collector は偽の Chrome UA を付けている（今は使わない。UA なしでも 200）
+- ソース a919909 ／ deploy 9ea12bf89a（09:30 push・09:35 本番 ?cb= で「2026年12月10日」・sitemap lastmod 12-10 ×12）。Indexing 枠切れ→sitemap 再送
