@@ -22,11 +22,11 @@
    "private_room": null,
    "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は全店共通の記載（https://i8golf.jp/simg/「i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
    "open": true,
    "official": "https://i8golf.jp/i8-golf-fitness/",
    "source_url": "https://i8golf.jp/i8-golf-fitness/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -48,11 +48,11 @@
    "private_room": null,
    "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は全店共通の記載（https://i8golf.jp/simg/「i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
    "open": true,
    "official": "https://i8golf.jp/i8golf-matsumoto/",
    "source_url": "https://i8golf.jp/i8golf-matsumoto/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -77,7 +77,7 @@
    "open": true,
    "official": "https://i8golf-yokohama.com/",
    "source_url": "https://i8golf-yokohama.com/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -102,7 +102,7 @@
    "open": true,
    "official": "https://niceshot-i8golf.com/",
    "source_url": "https://niceshot-i8golf.com/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -124,11 +124,11 @@
    "private_room": null,
    "monthly_fee": "GOLF 1年継続/月額6,500円・通常7,300円／DAY 1年継続/月額9,600円・通常10,600円／GOLF+ 1年継続/月額12,000円・通常13,000円／ROUND 1年継続/月額15,800円・通常16,800円／JUNIOR 月額6,000円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は全店共通の記載（https://i8golf.jp/simg/「i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
    "open": true,
    "official": "https://i8golf.jp/toyohashi/",
    "source_url": "https://i8golf.jp/toyohashi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -150,11 +150,11 @@
    "private_room": null,
    "monthly_fee": "NIGHT 月額4,950円(税込)／GOLF 1年継続/月額6,600円・通常7,700円(税込)／DAY 1年継続/月額8,800円・通常9,900円(税込)／GOLF通い放題 1年継続/月額12,100円・通常13,200円(税込)／ROUND 1年継続/月額14,300円・通常15,400円(税込)／JUNIOR 月額0円(税込0円)",
    "equipment": "OKONGOLF",
-   "note": "機材は全店共通の記載（https://i8golf.jp/simg/「i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
    "open": true,
    "official": "https://i8golf.jp/toyama/",
    "source_url": "https://i8golf.jp/toyama/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   },
   {
    "segment": "indoor",
@@ -176,11 +176,11 @@
    "private_room": true,
    "monthly_fee": "NIGHT 月額5,000円(税込5,500円)／DAY 月額8,000円(税込8,800円)／GOLF 月額10,000円(税込11,000円)／GOLF+ 月額15,000円(税込16,500円)",
    "equipment": "OKONGOLF",
-   "note": "機材は全店共通の記載（https://i8golf.jp/simg/「i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
    "open": true,
    "official": "https://i8golf.jp/takasaki/",
    "source_url": "https://i8golf.jp/takasaki/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-11"
   }
  ]
 }

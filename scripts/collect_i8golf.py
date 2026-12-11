@@ -20,8 +20,7 @@ from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parent.parent
 TOP = "https://i8golf.jp/"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# 偽のブラウザ UA は付けない（2026-12-11。UA なしの curl で全頁 200）
 
 PREFS = ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県",
          "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県", "新潟県", "富山県", "石川県", "福井県",
@@ -44,7 +43,7 @@ TEL = re.compile(r"(0\d{1,4}-\d{1,4}-\d{3,4})")
 
 def fetch(url, timeout=30):
     try:
-        r = subprocess.run(["curl", "-sL", "--max-time", str(timeout), "-A", UA, url],
+        r = subprocess.run(["curl", "-sL", "--max-time", str(timeout), url],
                            capture_output=True, text=True, timeout=timeout + 10)
         return r.stdout or ""
     except Exception:
@@ -80,15 +79,34 @@ def after_label(ls, label):
 #   （全店の記載）。ただし NICESHOT ライズモール戸塚の店舗ページは「高性能シミュレーターである「SDR」」
 #   と別の機種を書いている → 店舗ページを優先する。
 SIMG = "https://i8golf.jp/simg/"
-ALL_STORES_OKON = "i8GOLFでは、すべての店舗にプロも信頼する高性能シミュレーションゴルフ「OKONGOLF（オーケーオンゴルフ）」を導入しています。"
+# ⚠️ 2026-12-11: /simg/ の「すべての店舗に…OKONGOLF」の文は消え、「店舗ごとにOKONGOLF・SDR・トラックマンを
+#    導入しています。」＋機種ごとの「導入店舗 下諏訪店 松本店 …」の並びに変わった。機種ごとの導入店舗で判定する。
+#    名古屋名東店（12/18 開業予定）はトラックマン。
 
 
-def equipment_of(t, brandwide):
+def simg_stores(simg_text):
+    """{機種: [導入店舗名…]}。「導入店舗 A店 B店 … <機種>の機能を見る」を読む。"""
+    out = {}
+    for eq in ("OKONGOLF", "SDR", "TRACKMAN"):
+        i = simg_text.find(f"{eq}の機能を見る")
+        if i < 0:
+            continue
+        seg = simg_text[:i].rsplit("導入店舗", 1)[-1]   # 直前の「導入店舗」から後ろだけ
+        if "。" in seg:
+            continue
+        out[eq] = seg.split()
+    return out
+
+
+def equipment_of(t, name, simg_map):
     m = re.search(r"シミュレーター(?:である)?\s*[「『]?\s*(OKONGOLF|SDR|GOLFZON)", t)
     if m:
         return m.group(1), None
-    if brandwide:
-        return "OKONGOLF", f"機材は全店共通の記載（{SIMG}「{ALL_STORES_OKON}」）"
+    key = re.sub(r"^(?:i8\s*GOLF\S*?|NICESHOT\s*)", "", name or "").replace(" ", "")
+    for eq, stores in simg_map.items():
+        if any(s and s in key for s in stores):
+            label = "トラックマン" if eq == "TRACKMAN" else eq
+            return label, (f"機材は公式 {SIMG} の「{eq}」の導入店舗（{'・'.join(stores)}）の記載")
     return None, None
 
 
@@ -189,9 +207,8 @@ def main():
         return 1
     links = store_links(top)
     simg = fetch(SIMG)
-    brandwide = ALL_STORES_OKON in text_of(simg).replace(" ", "")  or \
-        ALL_STORES_OKON in re.sub(r"\s+", "", text_of(simg))
-    print(f"/simg/ の全店OKONGOLFの記載: {brandwide}")
+    simg_map = simg_stores(text_of(simg))
+    print(f"/simg/ の機種別 導入店舗: {simg_map}")
     print(f"店舗ページ {len(links)}件")
 
     out = []
@@ -228,7 +245,7 @@ def main():
         else:
             mp = PARK.search(t)
             park = (mp.group(1) + mp.group(2)) if mp else None
-        equip, enote = equipment_of(t, brandwide)
+        equip, enote = equipment_of(t, name, simg_map)
         rec = {
             "segment": "indoor",
             "slug": SLUG.get(u),
