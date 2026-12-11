@@ -105,8 +105,8 @@
    "brand": "GOLF NEXT 24",
    "brand_slug": "golf-next-24",
    "name": "鶴瀬店",
-   "zip": "354-0021",
-   "address": "埼玉県富士見市鶴馬3485-1",
+   "zip": "354-0026",
+   "address": "埼玉県富士見市鶴瀬西1-40-6",
    "pref": "埼玉県",
    "bays": "個室4室（左打席有:1室）",
    "bays_num": null,
@@ -123,7 +123,7 @@
    "equipment": "OK ON GOLF",
    "official": "https://golfnext24.jp/tsuruse",
    "source_url": "https://golfnext24.jp/tsuruse",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-12"
   },
   {
    "brand": "GOLF NEXT 24",
@@ -156,10 +156,10 @@
    "zip": "343-0034",
    "address": "埼玉県越谷市大字大竹37番地",
    "pref": "埼玉県",
-   "bays": "個室6室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室6室（左打席有:1室）",
    "bays_num": null,
    "private_room": true,
-   "rooms": "6室（左打席有:1室、AIルーム:1室）",
+   "rooms": "6室（左打席有:1室）",
    "rooms_num": 6,
    "hours": "24時間営業",
    "open_24h": true,
@@ -168,10 +168,10 @@
    "tel": "050-3528-3083 (24時間)",
    "closed": null,
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "official": "https://golfnext24.jp/koshigaya",
    "source_url": "https://golfnext24.jp/koshigaya",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-12"
   },
   {
    "brand": "GOLF NEXT 24",
@@ -180,10 +180,10 @@
    "zip": "359-0046",
    "address": "埼玉県所沢市北所沢町1993",
    "pref": "埼玉県",
-   "bays": "個室5室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室5室（左打席有:1室）",
    "bays_num": null,
    "private_room": true,
-   "rooms": "5室（左打席有:1室、AIルーム:1室）",
+   "rooms": "5室（左打席有:1室）",
    "rooms_num": 5,
    "hours": "24時間営業",
    "open_24h": true,
@@ -195,7 +195,7 @@
    "equipment": "OK ON GOLF／GOLFNAVI",
    "official": "https://golfnext24.jp/tokorozawa",
    "source_url": "https://golfnext24.jp/tokorozawa",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-12"
   },
   {
    "brand": "GOLF NEXT 24",
@@ -348,10 +348,10 @@
    "zip": "211-0053",
    "address": "神奈川県川崎市中原区上小田中7丁目13-９",
    "pref": "神奈川県",
-   "bays": "個室8室（左打席有:2室、AIルーム:1室)",
+   "bays": "個室8室（左打席有:2室)",
    "bays_num": null,
    "private_room": true,
-   "rooms": "8室（左打席有:2室、AIルーム:1室)",
+   "rooms": "8室（左打席有:2室)",
    "rooms_num": 8,
    "hours": "24時間営業",
    "open_24h": true,
@@ -360,10 +360,10 @@
    "tel": "050-3528-3083 (24時間)",
    "closed": null,
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "official": "https://golfnext24.jp/musashinakahara",
    "source_url": "https://golfnext24.jp/musashinakahara",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-12"
   },
   {
    "brand": "GOLF NEXT 24",
@@ -612,10 +612,10 @@
    "zip": "574-0026",
    "address": "大阪府大東市住道1-5-1",
    "pref": "大阪府",
-   "bays": "個室6室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室6室（左打席有:1室）",
    "bays_num": null,
    "private_room": true,
-   "rooms": "6室（左打席有:1室、AIルーム:1室）",
+   "rooms": "6室（左打席有:1室）",
    "rooms_num": 6,
    "hours": "24時間営業",
    "open_24h": true,
@@ -624,10 +624,10 @@
    "tel": "050-3528-3083 (24時間)",
    "closed": null,
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "official": "https://golfnext24.jp/suminodo",
    "source_url": "https://golfnext24.jp/suminodo",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-12"
   },
   {
    "brand": "GOLF NEXT 24",

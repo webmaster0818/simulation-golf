@@ -303,7 +303,7 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
           </Link>
         ))}
       </div>
-      <p className="source">{asOf(GENERATED_AT)}の公式サイトの掲載内容にもとづいています。</p>
+      <p className="source">{fact?.asOfNote ?? `${asOf(GENERATED_AT)}の公式サイトの掲載内容にもとづいています。`}</p>
       {closedList.length > 0 && (
         <>
           <h2>営業を終了した店舗（{closedList.length}件）</h2>

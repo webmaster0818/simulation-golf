@@ -5095,5 +5095,40 @@
     "url": "https://laha-golf24.com/news/3980/",
     "ended": "2026-10-31",
     "notice": "ラハゴルフ24 公式サイトのお知らせ（2026年10月2日「LAHAGOLF24 鶴間店 閉店のお知らせ」）で、鶴間店は2026年10月31日（土）をもって営業を終了したと案内されています。公式の店舗一覧（2026年12月7日時点・21店舗）にも鶴間店は載っていません。当サイトでも営業中の店舗数・一覧には含めていません。以下は営業していた当時（2026年10月16日）の公式の掲載内容です。"
+  },
+  "golf-next-24-tsuruse": {
+    "checked": "2026-12-12",
+    "url": "https://golfnext24.jp/tsuruse",
+    "corrections": [
+      "住所は、これまで「埼玉県富士見市鶴馬3485-1（〒354-0021）」と掲載していましたが、2026年12月12日の公式の店舗一覧・店舗ページの記載は「〒354-0026 埼玉県富士見市鶴瀬西1-40-6」のため訂正しました"
+    ]
+  },
+  "golf-next-24-koshigaya": {
+    "checked": "2026-12-12",
+    "url": "https://golfnext24.jp/koshigaya",
+    "corrections": [
+      "個室数は、これまで「AIルーム:1室」を含めて掲載し、機器にAIGIA（AI骨格診断）と記載していましたが、2026年12月12日の公式の店舗一覧・店舗ページにはAIルーム・AIGIAの記載がないため外しました（店舗ページの「その他」はシミュレーター：OK ON GOLF ／Golf Navi）"
+    ]
+  },
+  "golf-next-24-musashi-nakahara": {
+    "checked": "2026-12-12",
+    "url": "https://golfnext24.jp/musashinakahara",
+    "corrections": [
+      "個室数は、これまで「AIルーム:1室」を含めて掲載し、機器にAIGIA（AI骨格診断）と記載していましたが、2026年12月12日の公式の店舗一覧・店舗ページにはAIルーム・AIGIAの記載がないため外しました（店舗ページの「その他」はシミュレーター：OK ON GOLF ／Golf Navi）"
+    ]
+  },
+  "golf-next-24-suminodo": {
+    "checked": "2026-12-12",
+    "url": "https://golfnext24.jp/suminodo",
+    "corrections": [
+      "個室数は、これまで「AIルーム:1室」を含めて掲載し、機器にAIGIA（AI骨格診断）と記載していましたが、2026年12月12日の公式の店舗一覧・店舗ページにはAIルーム・AIGIAの記載がないため外しました（店舗ページの「その他」はシミュレーター：OK ON GOLF ／Golf Navi）"
+    ]
+  },
+  "golf-next-24-tokorozawa": {
+    "checked": "2026-12-12",
+    "url": "https://golfnext24.jp/tokorozawa",
+    "corrections": [
+      "個室数は、これまで「AIルーム:1室」を含めて掲載していましたが、2026年12月12日の公式の店舗一覧・店舗ページにはAIルームの記載がないため外しました"
+    ]
   }
 }

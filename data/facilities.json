@@ -842,8 +842,8 @@
    "slug": "golf-next-24-tsuruse",
    "name": "GOLF NEXT 24 鶴瀬店",
    "pref": "埼玉県",
-   "zip": "354-0021",
-   "address": "埼玉県富士見市鶴馬3485-1",
+   "zip": "354-0026",
+   "address": "埼玉県富士見市鶴瀬西1-40-6",
    "access": null,
    "tel": "050-3528-3083 (24時間)",
    "hours": "24時間営業",
@@ -858,7 +858,7 @@
    "open": true,
    "official": "https://golfnext24.jp/tsuruse",
    "source_url": "https://golfnext24.jp/tsuruse",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-12",
    "store_name": "鶴瀬店"
   },
   {
@@ -901,16 +901,16 @@
    "hours": "24時間営業",
    "open_24h": true,
    "closed": null,
-   "bays": "個室6室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室6室（左打席有:1室）",
    "bays_num": 6,
    "private_room": true,
    "parking": "14台",
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "open": true,
    "official": "https://golfnext24.jp/koshigaya",
    "source_url": "https://golfnext24.jp/koshigaya",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-12",
    "store_name": "越谷店"
   },
   {
@@ -927,7 +927,7 @@
    "hours": "24時間営業",
    "open_24h": true,
    "closed": null,
-   "bays": "個室5室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室5室（左打席有:1室）",
    "bays_num": 5,
    "private_room": true,
    "parking": "16台",
@@ -936,7 +936,7 @@
    "open": true,
    "official": "https://golfnext24.jp/tokorozawa",
    "source_url": "https://golfnext24.jp/tokorozawa",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-12",
    "store_name": "所沢店"
   },
   {
@@ -1109,16 +1109,16 @@
    "hours": "24時間営業",
    "open_24h": true,
    "closed": null,
-   "bays": "個室8室（左打席有:2室、AIルーム:1室)",
+   "bays": "個室8室（左打席有:2室)",
    "bays_num": 8,
    "private_room": true,
    "parking": "12台",
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "open": true,
    "official": "https://golfnext24.jp/musashinakahara",
    "source_url": "https://golfnext24.jp/musashinakahara",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-12",
    "store_name": "武蔵中原店"
   },
   {
@@ -1395,16 +1395,16 @@
    "hours": "24時間営業",
    "open_24h": true,
    "closed": null,
-   "bays": "個室6室（左打席有:1室、AIルーム:1室）",
+   "bays": "個室6室（左打席有:1室）",
    "bays_num": 6,
    "private_room": true,
    "parking": "8台",
    "monthly_fee": "オールタイム会員 16,500円／平日デイ会員 13,200円／プライム会員 27,500円／オールタイム月4 11,000円／平日デイ月4 7,700円／平日モーニング月4 6,600円（月会費・税込/税抜の別は公式サイトに記載なし。入会金：全プラン共通 11,000円（税込））",
-   "equipment": "OK ON GOLF／AIGIA（AI骨格診断）",
+   "equipment": "OK ON GOLF／GOLFNAVI",
    "open": true,
    "official": "https://golfnext24.jp/suminodo",
    "source_url": "https://golfnext24.jp/suminodo",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-12",
    "store_name": "住道店"
   },
   {
@@ -27893,7 +27893,7 @@
    "open": true,
    "official": "https://golflesson.co.jp/",
    "source_url": "https://golflesson.co.jp/facilities.html",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-12"
   },
   {
    "segment": "lesson",
