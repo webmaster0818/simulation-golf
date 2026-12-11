@@ -1237,3 +1237,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - ⚠️ **未掲載2店（判断待ち）**: 公式一覧に 赤坂店（〒107‑0052 港区赤坂4-1-2・郵便番号のハイフンが U+2011）と 神楽坂店（〒162-0825 新宿区神楽坂5-8・〒と住所が同じ行）があり、collector の「〒だけの行」判定から漏れて 10/16 以降ずっと 11店掲載（公式は13店）。店舗ページは2店とも 200・24時間・1ブース・月額 28,500/27,000/35,000円
 - ⚠️ collector は偽の Chrome UA を付けている（今は使わない。UA なしでも 200）
 - ソース a919909 ／ deploy 9ea12bf89a（09:30 push・09:35 本番 ?cb= で「2026年12月10日」・sitemap lastmod 12-10 ×12）。Indexing 枠切れ→sitemap 再送
+
+### 12/11 朝ルーチン（i8 GOLF 7店の公式照合＝全項目一致・確認日 12/11）✅本番反映済み
+- 確認日 10/16 のブランドから i8 GOLF（7店）を選択。公式トップ・店舗7頁（i8golf.jp 5・i8golf-yokohama.com・niceshot-i8golf.com）・/simg/ を 12/11 に UA なし curl（2.5秒間隔・全頁 200）で取得し、`collect_i8golf.py` の解析部を保存HTMLに当てて現データと比較 → 掲載7店の店名・住所・TEL・営業時間・打席・駐車場・アクセス・月額・機材 **全項目一致**。i8golf.json の fetched_at を 12-11 に → build-facilities.py 再生成・generated_at 10-31 に戻した
+- ⚠️ /simg/ の「すべての店舗に…OKONGOLF」の文は消え、「店舗ごとにOKONGOLF・SDR・トラックマンを導入」＋機種別の導入店舗（OKONGOLF＝下諏訪・松本・横浜戸塚・豊橋・富山・高崎／SDR＝NICESHOT ライズモール／TRACKMAN＝名古屋名東）に変わった。機材の値は不変、note（頁に出ない）を新しい記載に。collector を機種別の導入店舗で判定するよう修正・**偽 UA を撤去**（UA なしで 200）
+- ⚠️ **未掲載（判断待ち）**: 公式に新店「i8 GOLF名古屋名東店」（/nagoya-meito/・12月18日オープン・〒465-0092 名古屋市名東区社台2丁目143-1 ジュネス青山・一社駅より徒歩10分・トラックマン2打席〔半個室・左右〕・駐車場7台・月額 LIGHT 8,800〜MASTER 22,000円（税込・1年継続/通常））。掲載すると 7→8 店
+- テキストの変わったページ 8（施設7＋/guide/golf-subscription/ の例示）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は8本だけ lastmod 12-11。precheck ✅ 1370（out・deploy）。計測リンク href 228→228
+- ソース 2df7802 ／ deploy 6724c811ad（10:18 push・10:21 本番 ?cb= で7店とも「2026年12月11日」・sitemap lastmod 12-11 ×8）。Indexing 3本（豊橋・高崎・ライズモール）200
