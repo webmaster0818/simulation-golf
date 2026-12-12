@@ -1244,3 +1244,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - ⚠️ **未掲載（判断待ち）**: 公式に新店「i8 GOLF名古屋名東店」（/nagoya-meito/・12月18日オープン・〒465-0092 名古屋市名東区社台2丁目143-1 ジュネス青山・一社駅より徒歩10分・トラックマン2打席〔半個室・左右〕・駐車場7台・月額 LIGHT 8,800〜MASTER 22,000円（税込・1年継続/通常））。掲載すると 7→8 店
 - テキストの変わったページ 8（施設7＋/guide/golf-subscription/ の例示）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は8本だけ lastmod 12-11。precheck ✅ 1370（out・deploy）。計測リンク href 228→228
 - ソース 2df7802 ／ deploy 6724c811ad（10:18 push・10:21 本番 ?cb= で7店とも「2026年12月11日」・sitemap lastmod 12-11 ×8）。Indexing 3本（豊橋・高崎・ライズモール）200
+
+### 12/12 朝ルーチン（HYPERION GOLF STUDIO 4店の公式照合＝全項目一致・確認日 12/12）
+- 確認日 10/16 のブランドから HYPERION（4店）を選択。`collect_hyperion.py` の**偽 UA を撤去**（UA なし curl で hyperion-golf.com 200）し、data/hyperion.json を退避して実行・比較 → 4店の住所・〒・最寄り駅・設備・電話（全店共通）・営業時間・料金（ゴールド 49,500円/キャンペーン 44,550円・ビジター 7,700円・入会金 49,500円）・駐車場・機材 **fetched_at 以外の差分0**。トップの表示中の店舗一覧も4店のまま（新店・閉店の告知なし）。トップに「無料レッスン体験 予約受付中 9/30まで」が残っている（当サイトには載せていない）
+- ⚠️ build-facilities.py で再生成すると GOLF NEXT 24 鶴瀬店の slug が `golf-next-24-tsuruse` → `golf-next-24-3540026` に変わる（0:00 受け皿 e0d6795 の住所訂正の影響と思われる）＝URL が変わるので今回は再生成せず、facilities.json の HYPERION 4件の fetched_at だけを書き換えた。次に再生成する前に slug を固定すること
+- テキストの変わったページ 5（施設4＋/guide/golf-subscription/ の例示）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は5本だけ lastmod 12-12。precheck ✅（out・deploy）。計測リンク 570→570
+- ソース c973729 ／ deploy 96540f22d7（09:24 push）
