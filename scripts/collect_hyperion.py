@@ -30,8 +30,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 BASE = "https://hyperion-golf.com"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# ブラウザを名乗る UA は付けない（2026-12-12 UA なしの curl で 200 を確認）
 BRAND, BRAND_SLUG = "HYPERION GOLF STUDIO", "hyperion"
 
 PREFS = ("北海道|青森県|岩手県|宮城県|秋田県|山形県|福島県|茨城県|栃木県|群馬県|埼玉県|千葉県|"
@@ -45,7 +44,7 @@ SLUG_FIX = {"nishishinjyuku": "nishishinjuku"}
 
 def get(url: str) -> str:
     for _ in range(3):
-        r = subprocess.run(["curl", "-sL", "--max-time", "40", "-A", UA, url],
+        r = subprocess.run(["curl", "-sL", "--max-time", "40", url],
                            capture_output=True, text=True, timeout=60)
         if r.stdout and len(r.stdout) > 2000:
             return r.stdout
