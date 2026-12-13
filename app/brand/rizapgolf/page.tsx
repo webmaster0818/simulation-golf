@@ -11,16 +11,26 @@ import { yen } from '../../../lib/brand-facts'
 const R = RIZAP
 const c16 = R.course_fees[0]
 
+// 2026-12-14 受け皿強化：/plan・/faq・/lp/note-01・スタジオ会則・全19店舗の店舗ページを 12/14 に確認（地域別ページと共用の rizapgolf.json の checked は据え置き）
+const PAGE_CHECKED = '2026-12-14'
+const KIYAKU_URL = 'https://www.rizap-golf.jp/common/kiyaku_190716.pdf'
+const FAQ_URL = 'https://www.rizap-golf.jp/faq'
+const NOTE_URL = 'https://www.rizap-golf.jp/lp/note-01'
+const INSTALLMENT_TOTAL = 692862
+// 中途解約の計算例（会則21条の式・当サイトの計算）：16回コースを4回受けた後に解約
+const EX_DONE = 4
+const exRemain = Math.floor((c16.inc / c16.lessons) * (c16.lessons - EX_DONE))
+const exFee = Math.min(Math.floor(exRemain * 0.1), 20000)
+
 export const metadata: Metadata = {
-  title: `ライザップゴルフ（RIZAP GOLF）の料金｜16回 税込${yen(c16.inc)}〜・入会金${yen(R.admission_inc)}・全${R.stores.length}店舗`,
+  title: `ライザップゴルフの料金と評判で気になる点｜16回 税込${yen(c16.inc)}〜・30日返金保証・全${R.stores.length}店舗`,
   description:
-    `ライザップゴルフの料金を公式サイトの掲載どおりに掲載。通常コースは全16回（2ヶ月）税込${yen(c16.inc)}〜、別途入会金 税込${yen(R.admission_inc)}。` +
-    `1回あたりの金額、PRIMEプランの初期費用、体験（ゴルフ力診断 税込${yen(R.diagnosis.inc)}）、全${R.stores.length}店舗の営業時間と所在地も掲載しています。`,
+    `ライザップゴルフの料金（16回 税込${yen(c16.inc)}〜・入会金 税込${yen(R.admission_inc)}）と、評判で話題になる料金・自主練の予約・トレーナーとの相性・返金と中途解約の条件を公式サイトと会則で確認。BASIC/PRIMEの違い、全${R.stores.length}店舗も掲載。`,
   ...pageUrlMeta('/brand/rizapgolf/'),
 }
 
 export default function RizapGolfPage() {
-  const checked = ymd(R.checked)
+  const checked = ymd(PAGE_CHECKED)
   const rows = R.course_fees.map((c) => ({
     ...c,
     per: perLesson(c.inc, c.lessons),
@@ -29,15 +39,39 @@ export default function RizapGolfPage() {
   const faq = [
     {
       q: 'ライザップゴルフの料金はいくらですか。',
-      a: `公式サイトの店舗ページでは、通常コースが全16回 税込${yen(c16.inc)}・全24回 税込${yen(R.course_fees[1].inc)}・全32回 税込${yen(R.course_fees[2].inc)}と案内されています。いずれのコースも別途 入会金 税込${yen(R.admission_inc)}がかかります（${checked}確認）。`,
+      a: `公式サイトでは、通常コース（BASICプラン）が全16回 税込${yen(c16.inc)}・全24回 税込${yen(R.course_fees[1].inc)}・全32回 税込${yen(R.course_fees[2].inc)}と案内されています。いずれのコースも別途 入会金 税込${yen(R.admission_inc)}がかかります（${checked}確認）。`,
     },
     {
       q: '月額制ですか。',
-      a: '公式サイトの料金はレッスン回数ごとのコース料金で、通い放題の月会費の形ではありません。分割払いの案内があります。',
+      a: '公式サイトの料金はレッスン回数ごとのコース料金で、通い放題の月会費の形ではありません。分割払いの案内があり、公式のよくある質問では「月1万円程度から」とされています。',
     },
     {
-      q: '体験はできますか。',
-      a: `初回限定の「${R.diagnosis.text}」が案内されています。`,
+      q: '体験はできますか。入会しないといけませんか。',
+      a: `非会員は初回限定で「${R.diagnosis.text}」を受けられます。公式のよくある質問では、診断を受けても必ず入会する必要はなく、体験レッスンのみの参加でも問題ないと案内されています。`,
+    },
+    {
+      q: 'レッスンは週に何回通うものですか。',
+      a: `1レッスンは${R.lesson_minutes}分で、公式のよくある質問では「基本的には週2回のレッスンを推奨」とされています。レッスンのない日は担当トレーナーがオンラインでサポートします。`,
+    },
+    {
+      q: '通っている店舗とは別の店舗でレッスンを受けられますか。',
+      a: `レッスンは所属店舗で受ける決まりです（専属トレーナーが一貫して担当するため）。自主練習は全国${R.stores.length}店舗のどこでも利用できます。`,
+    },
+    {
+      q: '初心者でも通えますか。友人と一緒に受けられますか。',
+      a: '公式のよくある質問では、クラブの握り方から教えるため初心者も多いと案内されています。レッスンは1人ずつのマンツーマンで、友人と一緒には受けられません（本人の同意があれば見学は相談可）。',
+    },
+    {
+      q: '30日間の返金保証に手数料はかかりますか。分割払いでも使えますか。',
+      a: 'スタジオ会則（第26条）では、支払い済みの諸費用の全額を返還すると定められており、手数料の定めはありません。分割払いの場合も、公式の料金ページに「金利を含めたレッスンプラン期間の全額が返金対象」と記載されています。ただし、物品と60分3,300円のゴルフ力診断は対象外で、来店して書面で手続きし、利用すると再入会できません。',
+    },
+    {
+      q: '30日を過ぎてからやめるとどうなりますか。',
+      a: `スタジオ会則（第21条）の中途解約になります。未消化の回数分のコース費用から「その10%相当額または20,000円のいずれか低い金額」を差し引いて返還され、コース費用以外（入会金など）は返還されません。たとえば16回コースを${EX_DONE}回受けて解約すると、未消化分 約${yen(exRemain)}から${yen(exFee)}を引いた約${yen(exRemain - exFee)}が返還の目安です（当サイトの計算）。分割払いの場合は残りの回数分の支払いがなくなる一方、初回レッスン後の解約では分割の手数料（一括との差額）を支払います。`,
+    },
+    {
+      q: '期限内にレッスンを消化できないときは。',
+      a: 'スタジオ会則（第20条）では、コースの有効期限内に規定回数のレッスンを受けられないときは、所定の書面で有効期限の延長手続きができると定められています。延長できる期間は施設内の規則によるとされ、公式サイトには記載がありません。',
     },
   ]
   const ld = [
@@ -57,14 +91,19 @@ export default function RizapGolfPage() {
 
       <section className="hero">
         <div className="kicker">rizapgolf</div>
-        <h1>ライザップゴルフ（RIZAP GOLF）の料金</h1>
+        <h1>ライザップゴルフ（RIZAP GOLF）の料金と、評判で気になる点</h1>
         <p className="lead">
           ライザップゴルフの通常コースは、全16回（2ヶ月）で税込{yen(c16.inc)}からです。
           別途、入会金 税込{yen(R.admission_inc)}がかかるため、16回コースの支払総額は税込{yen(c16.inc + R.admission_inc)}です。
           1回（{R.lesson_minutes}分）あたりに直すと、入会金を含めて約{yen(rows[0].perWithAdm)}です（当サイトの計算）。
         </p>
         <p className="lead">
-          金額は{checked}に公式サイトの料金ページと全{R.stores.length}店舗の店舗ページで確認したもので、店舗による違いはありませんでした。
+          評判で話題になりやすいのは「料金の高さ」「自主練習の予約」「担当トレーナーとの相性」です。
+          料金は2ヶ月で税込43万円台からとまとまった額になりますが、初回利用日から30日間は自己都合でも全額返金の保証があり（手数料の定めなし）、
+          相性はこの期間に確かめられます。自主練習は全{R.stores.length}店舗で1日1枠（50分）まで使えますが、予約の入っていない部屋に限られます。
+        </p>
+        <p className="lead">
+          金額・条件は{checked}に公式サイトの料金ページ・よくある質問・スタジオ会則と全{R.stores.length}店舗の店舗ページで確認したもので、店舗による料金の違いはありませんでした。
         </p>
       </section>
       <AffiliateCta a={affiliateFor('rizapgolf')!} name="ライザップゴルフ" />
@@ -97,23 +136,90 @@ export default function RizapGolfPage() {
       <h2>初期費用・プランの違い</h2>
       <dl className="spec">
         <div><dt>入会金</dt><dd>税込{yen(R.admission_inc)}（50,000円＋税）。いずれのコースにもかかります</dd></div>
-        <div><dt>PRIMEプラン</dt><dd>{R.prime.note}。公式サイトでは「長期コミット」のプランとして、PRIMEプラン契約者の平均継続期間26ヶ月（2022年度実績）が示されています</dd></div>
-        <div><dt>分割払い</dt><dd>{R.installment}</dd></div>
-        <div><dt>返金保証</dt><dd>{R.refund}</dd></div>
-        <div><dt>体験</dt><dd>{R.diagnosis.text}</dd></div>
+        <div><dt>分割払い</dt><dd>{R.installment}。一括（税込{yen(c16.inc + R.admission_inc)}）との差は{yen(INSTALLMENT_TOTAL - (c16.inc + R.admission_inc))}です（当サイトの計算）。30日間の返金保証を使う場合は、金利を含めた全額が返金対象と案内されています</dd></div>
+        <div><dt>返金保証</dt><dd>{R.refund}。スタジオ会則（第26条）に手数料の定めはありません</dd></div>
+        <div><dt>体験</dt><dd>{R.diagnosis.text}。返金保証の対象外です</dd></div>
       </dl>
+
+      <h3>BASICプランとPRIMEプランの違い</h3>
+      <div className="tablewrap">
+        <table>
+          <thead><tr><th>項目</th><th>BASICプラン</th><th>PRIMEプラン</th></tr></thead>
+          <tbody>
+            <tr><td>公式の「おすすめの方」</td><td>短期的に結果を出したい方</td><td>結果と技術の定着を欲張りたい方・コストパフォーマンスを優先する方</td></tr>
+            <tr><td>契約期間</td><td>2ヶ月〜</td><td>2ヶ月〜（PRIMEプラン契約者の平均継続期間26ヶ月・2022年度実績）</td></tr>
+            <tr><td>コース料金（全16回・2ヶ月〜）</td><td className="num">税込{yen(c16.inc)}〜</td><td className="num">税込{yen(R.prime.from_inc)}〜</td></tr>
+            <tr><td>初期費用</td><td>入会金 税込{yen(R.admission_inc)}</td><td>入会金 税込{yen(R.admission_inc)}＋PRIMEプラン登録料 税込{yen(R.prime.registration_inc)}</td></tr>
+            <tr><td>公式の単価換算（税込）</td><td className="num">27,362円/回<br /><span className="sub">月8回191,400円×2ヶ月＋入会金（総額437,800円）</span></td><td className="num">12,269円/回<br /><span className="sub">月8回77,000円×26ヶ月＋登録料・入会金（総額2,552,000円）</span></td></tr>
+            <tr><td>プラン契約特典</td><td>なし</td><td>練習キット（通常 税込58,300円相当）プレゼント・ラウンドレッスン費用50%OFF・LEXIMブランドアイテム50%OFF（対象商品）・RIZAPのサプリメント50%OFF・自主練習用ルームレンタル優遇</td></tr>
+            <tr><td>chocoZAP</td><td>プログラム期間中無料</td><td>プログラム期間中無料</td></tr>
+            <tr><td>30日間全額返金保証</td><td>あり</td><td>あり（入会特典は返品が必要）</td></tr>
+          </tbody>
+        </table>
+      </div>
       <p className="source">
+        PRIMEプランは初期費用が大きく、単価が下がるのは長く続けた場合です（公式の12,269円は26ヶ月続けた前提の換算値）。
+        2ヶ月で区切るならBASICプランのほうが総額は小さくなります。公式サイトでは入会者のPRIMEプラン契約者割合を39.1%（2026年2月末実績）としています。
         出典：<a href={R.plan_url} target="_blank" rel="noopener noreferrer">ライザップゴルフ公式「プラン・料金」</a>（{checked}確認）。
         料金・条件は変更される場合がありますので、ご利用前に公式サイトにてご確認ください。
       </p>
 
       <h2>料金に含まれるもの（公式サイトの案内）</h2>
       <ul>
-        <li>{R.equipment}でのマンツーマンレッスン（1回{R.lesson_minutes}分）</li>
-        <li>{R.self_practice}</li>
+        <li>{R.equipment}でのマンツーマンレッスン（1回{R.lesson_minutes}分・専属トレーナーが一貫して担当）</li>
+        <li>{R.self_practice}。所属店舗以外の店舗でも使えます</li>
         <li>{R.rental}</li>
-        <li>レッスン外のオンラインでのアドバイス・レッスンのレビュー動画</li>
+        <li>レッスン外のオンラインアドバイス（自主練習の動画をLINEで送るとトレーナーが練習メニューを返す）・レッスンのレビュー動画</li>
+        <li>中間カウンセリング（定期的なプランの見直し）</li>
+        <li>クラブフィッティング（クラブの購入費・工賃は別途）</li>
+        <li>コンビニジム「chocoZAP」の無料利用（プログラム期間中）</li>
+        <li>RIZAPボディメイクの1回体験</li>
+        <li>レッスン・自主練習のたびにオリジナルウォーターを1本</li>
       </ul>
+      <p className="source">ラウンドレッスンはオプションメニューです（公式「レッスンの流れ」）。</p>
+
+      <h2>評判で話題になりやすい点と、公式の条件</h2>
+      <p>
+        第三者の口コミ記事では、料金の高さ・自主練習の予約・担当トレーナーとの相性・成果が話題になりがちです。
+        当サイトは口コミの内容や評価点は掲載せず、それぞれについて公式サイトとスタジオ会則に書かれている条件をまとめました。
+      </p>
+      <div className="tablewrap">
+        <table>
+          <thead><tr><th>気になる点</th><th>公式の条件</th><th>入会前に確かめること</th></tr></thead>
+          <tbody>
+            <tr><td>料金が高い</td><td>16回 税込{yen(c16.inc)}＋入会金。分割は最大60回（実質年率19.8%）で、総額は一括より{yen(INSTALLMENT_TOTAL - (c16.inc + R.admission_inc))}多くなる例が示されています</td><td>一括と分割の総額、何回コースにするか</td></tr>
+            <tr><td>自主練習の予約</td><td>入会中の人が、予約の入っていないレッスンルームを1日1枠（50分）まで。予約は前日か当日。全{R.stores.length}店舗で利用可</td><td>通いたい時間帯に使えるか（混み具合は公式に記載なし）</td></tr>
+            <tr><td>担当トレーナーとの相性</td><td>専属トレーナーが一貫して担当し、レッスンは所属店舗で受けます。返金保証の例に「トレーナーと気が合わない・楽しくない」も挙がっています。会則では、トレーナーの病気などやむを得ない事情で担当が変わることがあるとされています</td><td>30日以内に相性を判断できる回数を受けられるか（週2回推奨）</td></tr>
+            <tr><td>成果が出るか</td><td>公式の「92%が100切り」は、レッスン前スコア100〜135の体験者13人の2ヶ月の実績（2020年11月）です。公式は個人差があり効果を保証しないとしています</td><td>自分のスコアが対象の範囲か、自主練習の時間を取れるか</td></tr>
+            <tr><td>通えなくなったとき</td><td>初回利用日から30日間は自己都合でも全額返金（来店・書面）。30日を過ぎると中途解約で、未消化分から10%か20,000円の低いほうを引いて返還。入会金は返還なし</td><td>30日の起算日（初回利用日）と、期限の延長手続き（会則第20条）</td></tr>
+            <tr><td>予約のキャンセル</td><td>公式サイトに「当社規定料金を請求する場合がございます」とあり、金額は記載なし。会則では無断で3回以上休むと除名の対象になります</td><td>キャンセルの締切と料金（店舗で確認）</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p className="source">
+        出典：<a href={R.plan_url} target="_blank" rel="noopener noreferrer">公式「プラン・料金」</a>・<a href={FAQ_URL} target="_blank" rel="noopener noreferrer">公式「よくある質問」</a>・<a href={NOTE_URL} target="_blank" rel="noopener noreferrer">公式「体験者の数値統計処理結果の詳細」</a>・<a href={KIYAKU_URL} target="_blank" rel="noopener noreferrer">RIZAP GOLF 会則（2019年7月15日版・公式サイトのフッターから掲載）</a>（いずれも{checked}確認）。
+        92%の根拠は、実際のラウンドで計測した体験者13人（レッスン前計測スコア100〜135・2ヶ月）の統計処理結果で、2ヶ月後のスコア変化は−24〜−8（四分位法）と記載されています。
+      </p>
+
+      <h2>向いている人・向いていない人</h2>
+      <p>公式の条件から当サイトが整理したものです。</p>
+      <ul>
+        <li><strong>向いている人</strong>：2ヶ月など期限を決めてスコアの目標がある／週2回のレッスンと、空き時間の自主練習（1日50分まで）に通える／総額40万円台からの費用を出せる／毎回同じトレーナーに見てほしい</li>
+        <li><strong>向いていない人</strong>：月会費制で気軽に打ちたい（当サイトの<Link href="/guide/golf-subscription/">月額制のゴルフ練習場</Link>のほうが合います）／友人と一緒にレッスンを受けたい（マンツーマンのみ）／通う時間をあまり取れず自主練習もしない</li>
+      </ul>
+
+      <h2>体験（ゴルフ力診断）から入会までの流れ</h2>
+      <div className="tablewrap">
+        <table>
+          <thead><tr><th>段階</th><th>公式の案内</th></tr></thead>
+          <tbody>
+            <tr><td>1. 申込み</td><td>WEBまたは電話（{R.phone}）。初回限定・非会員のみ</td></tr>
+            <tr><td>2. 当日（60分・税込{yen(R.diagnosis.inc)}）</td><td>ショット診断＋体験レッスン＋スコアアップカウンセリング。持ち物はグローブのみ（クラブ・シューズ・ウェアは無料レンタル）</td></tr>
+            <tr><td>3. プランの提案</td><td>実力・目標・生活リズムに合わせて提案。無理な勧誘はしないと案内されており、入会は必須ではありません</td></tr>
+            <tr><td>4. 入会</td><td>入会金とコース料金（または分割）。30日間の返金保証は「初回利用日」から数えます</td></tr>
+          </tbody>
+        </table>
+      </div>
 
       <h2>ほかのシミュレーター併設スクールとの料金の形の違い</h2>
       <p>
