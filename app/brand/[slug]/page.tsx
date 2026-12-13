@@ -2,7 +2,7 @@ import { pageUrlMeta } from '../../../lib/meta'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import AffiliateCta from '../../../components/AffiliateCta'
-import { affiliateFor } from '../../../lib/affiliate'
+import { affiliateFor, BRAND_OFFICIAL_LINKS } from '../../../lib/affiliate'
 import BrandShot from '../../../components/BrandShot'
 import {
   SITE, PREF_SLUG, brands, byBrand, cityOf, asOf, GENERATED_AT,
@@ -137,6 +137,13 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
         <div className="g-brand-hero-shot"><BrandShot slug={slug} name={b.name} shotLabel /></div>
       </section>
       {affiliateFor(slug) && <AffiliateCta a={affiliateFor(slug)!} name={b.name} />}
+      {!affiliateFor(slug) && BRAND_OFFICIAL_LINKS[slug] && (
+        <p>
+          <a className="official" href={BRAND_OFFICIAL_LINKS[slug].href} target="_blank" rel="noopener noreferrer">
+            {BRAND_OFFICIAL_LINKS[slug].label}
+          </a>
+        </p>
+      )}
 
       {fact?.answer && (
         <>

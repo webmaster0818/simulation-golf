@@ -1250,3 +1250,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - ⚠️ build-facilities.py で再生成すると GOLF NEXT 24 鶴瀬店の slug が `golf-next-24-tsuruse` → `golf-next-24-3540026` に変わる（0:00 受け皿 e0d6795 の住所訂正の影響と思われる）＝URL が変わるので今回は再生成せず、facilities.json の HYPERION 4件の fetched_at だけを書き換えた。次に再生成する前に slug を固定すること
 - テキストの変わったページ 5（施設4＋/guide/golf-subscription/ の例示）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は5本だけ lastmod 12-12。precheck ✅（out・deploy）。計測リンク 570→570
 - ソース c973729 ／ deploy 96540f22d7（09:24 push）
+
+### 12/13 朝ルーチン（もしも3本の撤去＝12/9 宣言の既定案A・IGC 15店の公式照合）
+- **もしも撤去**: 12/7 にもしも側でメディア（SIM GOLF SEARCH）が削除されたため、`lib/affiliate.ts` からサンクチュアリゴルフ 7769・GANTT GOLF 4006・コモ 2511 を外した（復活申請はしない）。代わりに `BRAND_OFFICIAL_LINKS` を新設し、ブランド頁3本に公式トップへの通常リンク（rel=noopener noreferrer・PR なし）を出す（range.sanctuarygolf.jp／ganttgolf.com／golflesson.co.jp を 12/13 に UA なし curl で 200 確認）。施設頁は各店の「公式サイトを見る」があるので CTA を消しただけ。計測URLは開いていない。本番 HTML の af.moshimo.com 54→0（27頁）・i.moshimo.com 81→0、felmat 160／a8 96／rentracks 35 は不変。`NO_AFFILIATE_FACILITIES` は再設置時の誤掲載防止で残した
+- **IGC（インドアゴルフクラブ）15店**: 確認日 10/16 のブランドから選択。`collect_igc.py` の**偽 UA を撤去**（UA なしで 200）し /tmp コピーで実行 → 現データと fetched_at 以外の差分0（店名・住所・〒・TEL・営業時間・打席・駐車場・月会費・定休日）。igc.json と facilities.json の IGC 15件の fetched_at を 12-13 に（build-facilities.py は鶴瀬 slug 問題のため再生成せず）
+- テキストの変わったページ 43（ブランド3・施設39〔IGC15・サンクチュアリ21・GANTT2・コモ1〕・/guide/golf-subscription/）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は43本だけ lastmod 12-13。precheck ✅ 1370（out・deploy）

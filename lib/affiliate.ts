@@ -33,28 +33,8 @@ export const AFFILIATES: Record<string, Affiliate> = {
     pixel: 'https://t.felmat.net/fmimp/G3816M.L72664C.B142071C',
     asp: 'felmat',
   },
-  // もしも（サイト 701965「SIM GOLF SEARCH」・2026-12-04 設置）。自由テキスト原稿の href・計測画像のまま（文言は自由テキスト枠に当サイトで記入）。計測URLは開いていない。
-  // サンクチュアリゴルフ（もしも 7769・体験レッスン申込）。広告主の規定で横浜店・大宮店は掲載不可＝その2施設のページには出さない（NO_AFFILIATE_FACILITIES）。
-  sanctuarygolf: {
-    href: 'https://af.moshimo.com/af/c/click?a_id=5939265&p_id=7769&pc_id=22514&pl_id=96761',
-    label: 'サンクチュアリゴルフの体験レッスンを申し込む',
-    pixel: 'https://i.moshimo.com/af/i/impression?a_id=5939265&p_id=7769&pc_id=22514&pl_id=96761',
-    asp: 'moshimo',
-  },
-  // GANTT GOLF（もしも 4006・初回診断レッスン受講または施設見学の予約申込）
-  ganttgolf: {
-    href: 'https://af.moshimo.com/af/c/click?a_id=5939267&p_id=4006&pc_id=10080&pl_id=55164',
-    label: 'GANTT GOLF（ガントゴルフ）の体験・見学を予約する',
-    pixel: 'https://i.moshimo.com/af/i/impression?a_id=5939267&p_id=4006&pc_id=10080&pl_id=55164',
-    asp: 'moshimo',
-  },
-  // コモゴルファーズアカデミー（もしも 2511・体験レッスン申込み）
-  'como-golfers-academy': {
-    href: 'https://af.moshimo.com/af/c/click?a_id=5939268&p_id=2511&pc_id=5550&pl_id=32479',
-    label: 'コモゴルファーズアカデミーの体験レッスンを申し込む',
-    pixel: 'https://i.moshimo.com/af/i/impression?a_id=5939268&p_id=2511&pc_id=5550&pl_id=32479',
-    asp: 'moshimo',
-  },
+  // もしも（サイト 701965）のサンクチュアリゴルフ 7769・GANTT GOLF 4006・コモ 2511 は 2026-12-13 に撤去
+  // （12/7 もしも側でメディア削除・復活申請はしない＝12/9 宣言の既定案A）。代わりに BRAND_OFFICIAL_LINKS の通常リンクをブランド頁に出す。
   // A8.net（サイト 043「SIM GOLF SEARCH」・2026-12-04 設置）。A8 管理画面のテキストリンク原稿のまま（文言・URL・計測画像とも改変なし）。計測URLは開いていない。
   // ライザップゴルフ（A8 s00000001671069・新規来店）。施設データベースに無いため /brand/rizapgolf/ と地域別ページに出す。
   rizapgolf: {
@@ -72,8 +52,16 @@ export const AFFILIATES: Record<string, Affiliate> = {
   },
 }
 
-// 広告主の規定で広告リンクを出さない施設（施設 slug）。サンクチュアリゴルフ（もしも 7769）は横浜店・大宮店が掲載不可。
+// 広告主の規定で広告リンクを出さない施設（施設 slug）。サンクチュアリゴルフ（もしも 7769）は横浜店・大宮店が掲載不可（12/13 撤去後も、再設置時の誤掲載防止のため残す）。
 export const NO_AFFILIATE_FACILITIES = new Set(['sanctuarygolf-yokohama-sakuragicho', 'sanctuarygolf-omiya'])
+
+// 広告リンクを外したブランドの、公式サイトへの通常リンク（ブランド頁に出す。施設頁は各店の「公式サイトを見る」がある）。
+// URL は 2026-12-13 に UA なし curl で 200 を確認した公式トップ。
+export const BRAND_OFFICIAL_LINKS: Record<string, { href: string; label: string }> = {
+  sanctuarygolf: { href: 'https://range.sanctuarygolf.jp/', label: 'サンクチュアリゴルフの公式サイトを見る' },
+  ganttgolf: { href: 'https://ganttgolf.com/', label: 'GANTT GOLF（ガントゴルフ）の公式サイトを見る' },
+  'como-golfers-academy': { href: 'https://golflesson.co.jp/', label: 'コモゴルファーズアカデミーの公式サイトを見る' },
+}
 
 export const affiliateFor = (brandSlug?: string | null): Affiliate | undefined =>
   brandSlug ? AFFILIATES[brandSlug] : undefined
