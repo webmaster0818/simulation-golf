@@ -18,7 +18,7 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -26,7 +26,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -44,7 +44,7 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -52,7 +52,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -70,7 +70,7 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -78,7 +78,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -96,7 +96,7 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "グランフロント大阪内にあり（北館 B3F 約160台）",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -104,7 +104,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -130,7 +130,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -148,7 +148,7 @@
    "bays": "3打席",
    "bays_num": 3,
    "private_room": true,
-   "parking": "なし（向かいのビルの有料駐車場のご利用が便利です。）",
+   "parking": "なし（お近くのコインパーキングをお使いください。）",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -156,7 +156,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -174,7 +174,7 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "なし（西武パーキング、池袋東口公共地下駐車場のご利用が便利です。）※いずれも有料",
+   "parking": "なし（お近くのコインパーキングをお使いください。）",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -182,7 +182,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -208,7 +208,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -252,7 +252,7 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "建物内有料パーキング（10分330円）",
+   "parking": "建物内に有料パーキングあり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -260,7 +260,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "brand": "GOLFTEC",
@@ -278,7 +278,7 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "建物内に有料パーキング（30分250円〜）および周辺にコインパーキングあり ※新宿マインズタワー内の駐車場は、車高が1.55mまでとなっております。車高が1.55mを超えるお車でお越しのお客様は、隣のJR新宿南ビルの駐車場をご利用ください。",
+   "parking": "建物内に有料パーキングあり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -286,7 +286,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-10-31",
- "count": 1217,
+ "count": 1219,
  "facilities": [
   {
    "segment": "indoor",
@@ -2010,7 +2010,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/tokyo/mukoujima",
    "source_url": "https://www.golfers24.jp/store/tokyo/mukoujima",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "向島店"
   },
   {
@@ -2036,7 +2036,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/tokyo/bakurocho",
    "source_url": "https://www.golfers24.jp/store/tokyo/bakurocho",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "日本橋馬喰町店"
   },
   {
@@ -2062,7 +2062,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/tokyo/gotanda",
    "source_url": "https://www.golfers24.jp/store/tokyo/gotanda",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "五反田店"
   },
   {
@@ -2088,8 +2088,60 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/tokyo/otemachi",
    "source_url": "https://www.golfers24.jp/store/tokyo/otemachi",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "大手町店"
+  },
+  {
+   "segment": "indoor",
+   "brand": "GOLFERS24",
+   "brand_slug": "golfers24",
+   "slug": "golfers24-akasaka",
+   "name": "GOLFERS24 赤坂店",
+   "pref": "東京都",
+   "zip": "107-0052",
+   "address": "東京都港区赤坂4-1-2 シントミ赤坂一ツ木ビルB1F",
+   "access": "赤坂見附駅 徒歩3分／赤坂駅 徒歩7分／永田町駅 徒歩9分",
+   "tel": "03-4400-6499",
+   "hours": "24時間営業",
+   "open_24h": true,
+   "closed": "定休日なし（原則として365日・24時間・年中無休）",
+   "bays": "1ブース",
+   "bays_num": 1,
+   "private_room": true,
+   "parking": "無し",
+   "monthly_fee": "レギュラープラン 28,500円／レギュラー年割プラン 27,000円／VIPプラン 35,000円（月額・税込）・ほかに曜日・時間指定プラン、回数券プランあり",
+   "equipment": "GOLFZON",
+   "open": true,
+   "official": "https://www.golfers24.jp/store/tokyo/akasaka",
+   "source_url": "https://www.golfers24.jp/store/tokyo/akasaka",
+   "fetched_at": "2026-12-14",
+   "store_name": "赤坂店"
+  },
+  {
+   "segment": "indoor",
+   "brand": "GOLFERS24",
+   "brand_slug": "golfers24",
+   "slug": "golfers24-kagurazaka",
+   "name": "GOLFERS24 神楽坂店",
+   "pref": "東京都",
+   "zip": "162-0825",
+   "address": "東京都新宿区神楽坂5-8 恵比寿亭ビル B1F",
+   "access": "牛込神楽坂駅 徒歩2分／神楽坂駅 徒歩4分／飯田橋駅 徒歩5分",
+   "tel": "03-4400-6499",
+   "hours": "24時間営業",
+   "open_24h": true,
+   "closed": "定休日なし（原則として365日・24時間・年中無休）",
+   "bays": "1ブース",
+   "bays_num": 1,
+   "private_room": true,
+   "parking": "無し",
+   "monthly_fee": "レギュラープラン 28,500円／レギュラー年割プラン 27,000円／VIPプラン 35,000円（月額・税込）・ほかに曜日・時間指定プラン、回数券プランあり",
+   "equipment": "GOLFZON",
+   "open": true,
+   "official": "https://www.golfers24.jp/store/tokyo/kagurazaka",
+   "source_url": "https://www.golfers24.jp/store/tokyo/kagurazaka",
+   "fetched_at": "2026-12-14",
+   "store_name": "神楽坂店"
   },
   {
    "segment": "indoor",
@@ -2114,7 +2166,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kanto/takasaki",
    "source_url": "https://www.golfers24.jp/store/kanto/takasaki",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "高崎店"
   },
   {
@@ -2140,7 +2192,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kanto/utsunomiya",
    "source_url": "https://www.golfers24.jp/store/kanto/utsunomiya",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "宇都宮駅東口店"
   },
   {
@@ -2166,7 +2218,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kanto/omiya",
    "source_url": "https://www.golfers24.jp/store/kanto/omiya",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "大宮店"
   },
   {
@@ -2192,7 +2244,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kansai/toyonaka",
    "source_url": "https://www.golfers24.jp/store/kansai/toyonaka",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "豊中店"
   },
   {
@@ -2218,7 +2270,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kansai/nishinagahori",
    "source_url": "https://www.golfers24.jp/store/kansai/nishinagahori",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "西長堀店"
   },
   {
@@ -2244,7 +2296,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kyushu_okinawa/hiraotakamiya",
    "source_url": "https://www.golfers24.jp/store/kyushu_okinawa/hiraotakamiya",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "平尾高宮店"
   },
   {
@@ -2270,7 +2322,7 @@
    "open": true,
    "official": "https://www.golfers24.jp/store/kyushu_okinawa/ohori",
    "source_url": "https://www.golfers24.jp/store/kyushu_okinawa/ohori",
-   "fetched_at": "2026-12-10",
+   "fetched_at": "2026-12-14",
    "store_name": "福岡大濠公園店"
   },
   {
@@ -26987,13 +27039,13 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27012,13 +27064,13 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27037,13 +27089,13 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "提携駐車場あり（条件を満たすとサービス券発行）。詳細は店舗までお問い合わせください。",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27062,13 +27114,13 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "グランフロント大阪内にあり（北館 B3F 約160台）",
+   "parking": "提携駐車場あり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27093,7 +27145,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27112,13 +27164,13 @@
    "bays": "3打席",
    "bays_num": 3,
    "private_room": true,
-   "parking": "なし（向かいのビルの有料駐車場のご利用が便利です。）",
+   "parking": "なし（お近くのコインパーキングをお使いください。）",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27137,13 +27189,13 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "なし（西武パーキング、池袋東口公共地下駐車場のご利用が便利です。）※いずれも有料",
+   "parking": "なし（お近くのコインパーキングをお使いください。）",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27168,7 +27220,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27212,13 +27264,13 @@
    "bays": "5打席",
    "bays_num": 5,
    "private_room": true,
-   "parking": "建物内有料パーキング（10分330円）",
+   "parking": "建物内に有料パーキングあり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",
@@ -27237,13 +27289,13 @@
    "bays": "4打席",
    "bays_num": 4,
    "private_room": true,
-   "parking": "建物内に有料パーキング（30分250円〜）および周辺にコインパーキングあり ※新宿マインズタワー内の駐車場は、車高が1.55mまでとなっております。車高が1.55mを超えるお車でお越しのお客様は、隣のJR新宿南ビルの駐車場をご利用ください。",
+   "parking": "建物内に有料パーキングあり",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-14"
   },
   {
    "segment": "lesson",

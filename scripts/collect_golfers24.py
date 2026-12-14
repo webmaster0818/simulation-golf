@@ -27,8 +27,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 URL = "https://www.golfers24.jp/store"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 PREF = ("北海道|青森県|岩手県|宮城県|秋田県|山形県|福島県|茨城県|栃木県|群馬県|埼玉県|千葉県|東京都|"
         "神奈川県|新潟県|富山県|石川県|福井県|山梨県|長野県|岐阜県|静岡県|愛知県|三重県|滋賀県|京都府|"
         "大阪府|兵庫県|奈良県|和歌山県|鳥取県|島根県|岡山県|広島県|山口県|徳島県|香川県|愛媛県|高知県|"
@@ -41,7 +39,8 @@ LABELS = ("店舗名", "TEL", "住所", "アクセス", "Mail", "営業時間", 
 
 
 def get(url: str) -> str:
-    return subprocess.run(["curl", "-sL", "--max-time", "30", "-A", UA, url],
+    # 2026-12-14: 偽のブラウザ UA を撤去（UA なしで 200）
+    return subprocess.run(["curl", "-sL", "--max-time", "30", url],
                           capture_output=True, text=True).stdout
 
 
@@ -133,13 +132,17 @@ def main() -> None:
 
     today, out = date.today().isoformat(), []
     for i, v in enumerate(ls):
-        if not re.fullmatch(r"〒\d{3}-?\d{4}", v) or i == 0:
+        # 2026-12-14: 赤坂店は〒のハイフンが U+2011、神楽坂店は〒と住所が同じ行。
+        # 「〒だけの行」に限ると2店が漏れていた（10/16〜12/13 は 11店掲載・公式は13店）。
+        zm = re.fullmatch(r"〒(\d{3})[-\u2010\u2011\u2012\u2013\u2212ー－]?(\d{4})(?:\s+(.+))?", v)
+        if not zm or i == 0:
             continue
         name = ls[i - 1]
         # ⚠️ 一覧の下に運営会社の住所が同じ形で載っている。店舗ではないので除く。
         if not name.endswith("店"):
             continue
-        addr = (ls[i + 1] if i + 1 < len(ls) else "").replace("&nbsp;", "").strip()
+        v = f"〒{zm.group(1)}-{zm.group(2)}"
+        addr = (zm.group(3) or (ls[i + 1] if i + 1 < len(ls) else "")).replace("&nbsp;", "").strip()
         if not re.search(f"^({PREF})", addr):
             continue
         m = re.search(f"({PREF})", addr)

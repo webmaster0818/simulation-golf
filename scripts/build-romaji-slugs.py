@@ -67,6 +67,8 @@ PLACE = {
     'golfers24-1030002': 'nihonbashi-bakurocho',     # 日本橋馬喰町
     'golfers24-1410031': 'gotanda',
     'golfers24-1010047': 'otemachi',
+    'golfers24-1070052': 'akasaka',      # 2026-12-14 追加（公式URL /store/tokyo/akasaka）
+    'golfers24-1620825': 'kagurazaka',   # 2026-12-14 追加（公式URL /store/tokyo/kagurazaka）
     'golfers24-3700073': 'takasaki',
     'golfers24-3210954': 'utsunomiya-higashiguchi',  # 宇都宮駅東口
     'golfers24-3300852': 'omiya',

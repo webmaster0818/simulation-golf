@@ -34,8 +34,6 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 BASE = "https://golftec.golfdigest.co.jp"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 BRAND, BRAND_SLUG = "GOLFTEC", "golftec"
 
 PREFS = ("北海道|青森県|岩手県|宮城県|秋田県|山形県|福島県|茨城県|栃木県|群馬県|埼玉県|千葉県|"
@@ -46,7 +44,7 @@ PREFS = ("北海道|青森県|岩手県|宮城県|秋田県|山形県|福島県|
 
 def get(url: str) -> str:
     for _ in range(3):
-        r = subprocess.run(["curl", "-sL", "--max-time", "40", "-A", UA, url],
+        r = subprocess.run(["curl", "-sL", "--max-time", "40", url],  # 2026-12-14 偽 UA 撤去
                            capture_output=True, text=True, timeout=60)
         if r.stdout and len(r.stdout) > 2000:
             return r.stdout
