@@ -1267,3 +1267,7 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **チキンゴルフ**: 公式リニューアル（_detailRow_ → `<dl class="details-table">`）で collector が全店「住所の欄が無く除外」になっていた → dt/dd を読むよう修正・**偽 UA 撤去**。一覧は 29→27店（**豊橋・岡山が一覧から消え、店舗URLは /schools/ に転送**＝掲載の扱いは判断待ち・データは 10/16 のまま）。27店は電話（会員様 0120-959-335 の記載が消え LINE 案内に）・住所（札幌/福岡/神戸/京橋に都道府県）・天美の定休日「毎週水曜日※第三水曜日は営業」を反映、fetched_at 12-15。駐車場はアクセス欄から消えた店（松戸・天美・和泉・那覇）があり、collector だと「店の魅力」の宣伝文が入る＝parking は据え置き（要確認）
 - テキストの変わったページ 53＋新規1。rizapgolf/*・404・sitemap は rsync 除外、sitemap は deploy 版に新1URL追加・53本 lastmod 12-15（1373 URL）。precheck ✅（out・deploy）・heading-lint 0。計測 felmat 160/a8 96/rentracks 35/moshimo 0 不変
 - ソース f797dea ／ deploy 7526f552e4
+
+## 12/15 PR表記（MediaXAI「全ページにPR表記をして」・TCS 山崎様の依頼）
+- app/layout.tsx のヘッダー直下に .pr-notice（PR バッジ＋「当サイトはアフィリエイト広告（PR）を利用しています…」）。CSS は globals.css 末尾。外さない
+- src 77ade7b／deploy 6d00c4e797。out 1,375頁中 1,375（Google 認証 html のみ除外）・本番 無作為40/40
