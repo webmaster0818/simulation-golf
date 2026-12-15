@@ -54,6 +54,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </header>
 
+        <div className="pr-notice" role="note">
+          <div className="inner">
+            <span className="pr-badge">PR</span>
+            <span>当サイトはアフィリエイト広告（PR）を利用しています。掲載している施設情報は、各施設・ブランドの公式サイトで公開されている内容にもとづいています。</span>
+          </div>
+        </div>
+
         {children}
 
         <footer className="site">

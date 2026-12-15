@@ -391,3 +391,8 @@ header.site nav a:hover { color: var(--trace); }
 .affiliate-cta .pr { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 6px; border: 1px solid #b08a2e; border-radius: 4px; color: #8a6a1e; }
 .affiliate-cta a { font-weight: 700; }
 .affiliate-cta small { color: #666; font-size: 12px; }
+
+/* PR 表記（全ページ・2026-12-15 MediaXAI 指示） */
+.pr-notice { background: var(--soft); border-bottom: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.pr-notice .inner { max-width: 1040px; margin: 0 auto; padding: 7px 22px; display: flex; gap: 8px; align-items: center; line-height: 1.6; }
+.pr-notice .pr-badge { flex: none; font-weight: 700; font-size: 11px; color: #fff; background: var(--muted); border-radius: 3px; padding: 1px 6px; letter-spacing: 0.08em; }
