@@ -3,7 +3,11 @@
 """チキンゴルフ（CHICKEN GOLF）の店舗を公式サイトから取る。
 
 公式 https://chicken-golf.com/ 。シミュレーターを置いた屋内のセミパーソナルゴルフレッスン。
-店舗一覧 /schools/ に /schools/<slug>/ が並ぶ（2026-10-16 時点 29店）。
+店舗一覧 /schools/ に /schools/<slug>/ が並ぶ（2026-10-16 時点 29店・2026-12-15 時点 27店。
+豊橋・岡山は一覧から消え、店舗URLは /schools/ に転送＝掲載の扱いは判断待ちのため、このスクリプトの出力をそのまま
+chickengolf.json に上書きしない）。
+⚠️ 2026-12 の公式リニューアルで店舗ページのアクセス欄から駐車場の記載が消えた店がある（松戸・天美・和泉・那覇）。
+   その場合「店の魅力」の宣伝文が parking に入る＝上書き前に差分を目で確かめる。
 店舗ページ上部の「住所・アクセス・営業時間・定休日・電話」欄（_detailRow_ / _detailLabel_）を読む。
 
 ⚠️ クラス名の末尾はビルドごとのハッシュ（_detailLabel_vb1kd_177 など）。前方一致で読む。
@@ -37,8 +41,7 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 BASE = "https://chicken-golf.com"
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# 偽のブラウザ UA は付けない（2026-12-15 撤去。UA なしの curl で一覧・店舗ページとも 200）
 BRAND, BRAND_SLUG = "チキンゴルフ", "chickengolf"
 
 PREFS = ("北海道|青森県|岩手県|宮城県|秋田県|山形県|福島県|茨城県|栃木県|群馬県|埼玉県|千葉県|"
@@ -82,7 +85,7 @@ def our_slug(official: str) -> str:
 
 def get(url: str) -> str:
     for _ in range(3):
-        r = subprocess.run(["curl", "-sL", "--max-time", "40", "-A", UA, url],
+        r = subprocess.run(["curl", "-sL", "--max-time", "40", url],
                            capture_output=True, text=True, timeout=60)
         if r.stdout and len(r.stdout) > 2000:
             return r.stdout
@@ -96,14 +99,22 @@ def text(s: str) -> str:
 
 
 def detail_rows(h: str) -> dict:
-    """{ラベル: 行のHTML}。行は _detailRow_ の div ごと。"""
+    """{ラベル: 値のHTML}。
+    2026-12 の公式リニューアル後は <dl class="details-table"><div><dt>住所</dt><dd>…</dd></div>…。
+    （旧: _detailRow_ / _detailLabel_ のハッシュ付きクラス。リニューアル後は1件も無く、全店「住所の欄が無く除外」になっていた）"""
     out = {}
-    parts = re.split(r'<div class="_detailRow_[^"]*">', h)
-    for p in parts[1:]:
-        lab = re.search(r'_detailLabel_[^"]*">(.*?)</span>', p, re.S)
-        if lab:
-            out[text(lab.group(1))] = p[lab.end():]
+    m = re.search(r'<dl class="details-table"[^>]*>(.*?)</dl>', h, re.S)
+    for lab, val in re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", m.group(1) if m else "", re.S):
+        out[text(lab)] = val
     return out
+
+
+def dd_lines(v: str) -> list:
+    """dd の中身を行に分ける（改行・<br> 区切り）。Googleマップ等のリンクは落とす。"""
+    v = re.sub(r"<a [^>]*store-map-link.*?</a>", "", v, flags=re.S)
+    v = re.sub(r"<br\s*/?>", "\n", v)
+    v = html.unescape(re.sub(r"<[^>]+>", "", v))
+    return [re.sub(r"[ \t\u3000]+", " ", x).strip() for x in v.split("\n") if x.strip()]
 
 
 def body_text(h: str) -> str:
@@ -130,46 +141,44 @@ def main() -> None:
         if "住所" not in rows:
             skipped.append(off)
             continue
-        addr_lines = [text(x) for x in re.findall(r'_addressLine_[^"]*">(.*?)</span>', rows["住所"], re.S)]
+        addr_lines = dd_lines(rows["住所"])
         zipc = None
         if addr_lines and addr_lines[0].startswith("〒"):
             z = re.sub(r"\D", "", addr_lines.pop(0))
             zipc = z if len(z) == 7 else None
         addr = " ".join(addr_lines).strip()
 
-        acc = rows.get("アクセス", "")
-        acc = acc.split('<div class="_detailRow_')[0]
-        chips = [text(c) for c in re.findall(r'_routeChip_[^"]*">(.*?)</span>', acc, re.S)]
-        extra = [text(v) for v in re.findall(r'_detailValue_[^"]*"[^>]*>(.*?)</span>', acc, re.S)]
-        # 奈良は「※以下の提携駐車場をご利用ください。」が span の外の地の文
-        rest = text(re.sub(r'<span class="_routeChip_.*?</span>|<span class="_detailValue_.*?</span>', " ", acc, flags=re.S))
-        notes = [x for x in [rest] + extra if x]
-        # 駐車場の語を含む店だけ parking にする（名古屋栄は「エレベーターが停まりません」の注意書き＝経路の話）
+        # アクセス: 駅の行と、駐車場の行（豊橋「駐車場あり」・奈良「※以下の提携駐車場…」等）が同じ dd に並ぶ
+        acc_lines = dd_lines(rows.get("アクセス", ""))
+        notes = [x for x in acc_lines if re.search(r"駐車|パーキング|〒", x)]
+        chips = [x for x in acc_lines if x not in notes]
         parking = " ".join(notes) if any("駐車" in x for x in notes) else None
         if notes and not parking:
             chips.append(" ".join(notes))
 
         def val(label):
             r = rows.get(label)
-            if not r:
-                return None
-            m = re.search(r'_detailValue_[^"]*"[^>]*>(.*?)</span>', r, re.S)
-            return text(m.group(1)) if m else None
+            return " ".join(dd_lines(r)) if r else None
 
         hours = val("営業時間")
-        tel = rows.get("電話")
         tel_txt = None
-        if tel:
-            m = re.search(r'_detailValue_[^"]*"[^>]*>(.*?)</span>', tel, re.S)
-            tel_txt = re.sub(r"\s*\n\s*", "／", html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()) if m else None
+        if rows.get("電話"):
+            # 「【ご新規様のお問い合せ】 0120-988-412 【会員様のお問い合わせ】 店舗へのお問い合わせは…LINE…」
+            parts = []
+            for lab, num in re.findall(r"【(ご新規様|会員様)[^】]*】\s*(0\d{1,4}-\d{1,4}-\d{3,4})?", val("電話")):
+                if num:
+                    parts.append(f"{num}【{lab}】")
+            tel_txt = "／".join(parts) or None
+            if not tel_txt:  # 千葉・調布・五反田・京橋・溝の口・奈良は店舗の番号だけ（「043-216-5117」）
+                m = re.fullmatch(r"\s*(0\d{1,4}-\d{1,4}-\d{3,4})\s*", val("電話") or "")
+                tel_txt = m.group(1) if m else None
 
-        name_m = re.search(r'<h2 id="access_store_name"[^>]*>(.*?)</h2>', h, re.S)
-        name = text(name_m.group(1)) if name_m else off
+        name = val("店舗名") or off
 
         bt = body_text(h)
         # 「◯◯店の魅力」欄（お客様の声・お約束より前）
         appeal = ""
-        am = re.search(r"店の魅力</h2>(.*?)(3つのお約束|お客様の声)", h, re.S)
+        am = re.search(r"店の魅力(?:</span>)?</h2>(.*?)(3つのお約束|お客様の声)", h, re.S)
         if am:
             appeal = body_text(am.group(1))
         # 見出し（h3）と説明（p）を別々の文として扱う（つなぐと見出しと本文が1文に混ざる）

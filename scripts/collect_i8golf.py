@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""i8 GOLF（i8golf.jp）の店舗を収集する。7店。
+"""i8 GOLF（i8golf.jp）の店舗を収集する。8店（名古屋名東店は 2026-12-18 開業・開業準備中で掲載）。
 
 ステップゴルフと違い、こちらは**24時間の無人インドア練習場**でシミュレーションゴルフを打つ形。
 公式FAQに「体験時にはスタッフによるシミュレーションゴルフの使い方の案内」とあり、業態は
@@ -197,6 +197,7 @@ SLUG = {
     "https://i8golf.jp/toyohashi/": "toyohashi",
     "https://i8golf.jp/toyama/": "toyama",
     "https://i8golf.jp/takasaki/": "takasaki",
+    "https://i8golf.jp/nagoya-meito/": "nagoya-meito",  # 2026-12-15 追加（12月18日オープン）
 }
 
 
@@ -219,10 +220,22 @@ def main():
         m = re.search(r"<title>(.*?)</title>", h, re.S)
         if m:
             # 「24時間インドアゴルフ練習場 i8 GOLF 松本店」のような形。｜以降の宣伝文は落とす
-            name = re.split(r"[｜|]", text_of(m.group(1)))[0].strip()
+            parts = [x.strip() for x in re.split(r"[｜|]", text_of(m.group(1)))]
+            name = parts[0]
+            # 名古屋名東店は「名古屋市名東区の24時間インドアゴルフ練習場｜i8GOLF名古屋名東店」と逆順（2026-12-15）
+            if not re.search(r"i8|NICESHOT", name, re.I):
+                name = next((x for x in parts[1:] if re.search(r"i8|NICESHOT", x, re.I)), name)
         m = ADDR_LABELED.search(t)
         full = m.group(2).strip() if m else None
         zipcode = (m.group(1) or "").replace("〒", "").strip() if m else None
+        if full:
+            # 全角数字・全角ハイフン（名古屋名東店「社台２丁目１４３−１ ジュネス青山」）を半角に。
+            # ADDR_LABELED は空白で止まるので、同じ行に続く建物名を足す
+            full = full.translate(str.maketrans("０１２３４５６７８９−－", "0123456789--"))
+            row = after_label(lines_of(h), "住所") or ""
+            mb = re.search(re.escape(m.group(2).strip()) + r"[ \u3000]+(\S{2,30})$", row)
+            if mb:
+                full = f"{full} {mb.group(1)}"
         if zipcode and "-" not in zipcode:
             zipcode = f"{zipcode[:3]}-{zipcode[3:]}"
         pref = None
@@ -269,7 +282,8 @@ def main():
             "monthly_fee": fee_of(ls, t),
             "equipment": equip,
             **({"note": enote} if enote else {}),
-            "open": True,
+            # 開業前の店は店舗ページに「COMING SOON」「12月18日オープン」がある（名古屋名東店・2026-12-15 確認）
+            "open": not ("COMING SOON" in t and re.search(r"\d+月\d+日オープン", t)),
             "official": u,
             "source_url": u,
             "fetched_at": date.today().isoformat(),

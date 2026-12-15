@@ -1,6 +1,6 @@
 {
  "generated_at": "2026-10-31",
- "count": 1219,
+ "count": 1220,
  "facilities": [
   {
    "segment": "indoor",
@@ -12114,12 +12114,12 @@
    "bays_num": 6,
    "private_room": null,
    "parking": "無料駐車場あり（25台）",
-   "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
+   "monthly_fee": "トキドキ 1年継続/月額5,600円・通常6,600円／ドンナトキモ 1年継続/月額10,800円・通常11,800円／ＭＡＸ 1年継続/月額24,000円・通常25,000円／イヌマニ 1年継続/月額7,800円・通常8,800円／ナイト 1年継続/月額4,500円・通常5,500円（税込）",
    "equipment": "OKONGOLF",
    "open": true,
    "official": "https://i8golf.jp/i8-golf-fitness/",
    "source_url": "https://i8golf.jp/i8-golf-fitness/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12129,7 +12129,7 @@
    "name": "i8GOLF松本店",
    "pref": "長野県",
    "zip": null,
-   "address": "長野県松本市南松本1丁目2-27",
+   "address": "長野県松本市南松本1丁目2-27 2階",
    "access": "南松本駅から徒歩５分",
    "tel": "0263-88-3618",
    "hours": "24時間",
@@ -12139,12 +12139,12 @@
    "bays_num": 6,
    "private_room": null,
    "parking": "無料駐車場あり（40台）",
-   "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
+   "monthly_fee": "トキドキ 1年継続/月額5,600円・通常6,600円／ドンナトキモ 1年継続/月額10,800円・通常11,800円／ＭＡＸ 1年継続/月額24,000円・通常25,000円／イヌマニ 1年継続/月額7,800円・通常8,800円／ナイト 1年継続/月額4,500円・通常5,500円（税込）",
    "equipment": "OKONGOLF",
    "open": true,
    "official": "https://i8golf.jp/i8golf-matsumoto/",
    "source_url": "https://i8golf.jp/i8golf-matsumoto/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12169,7 +12169,7 @@
    "open": true,
    "official": "https://i8golf-yokohama.com/",
    "source_url": "https://i8golf-yokohama.com/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12179,7 +12179,7 @@
    "name": "NICESHOTライズモール戸塚",
    "pref": "神奈川県",
    "zip": null,
-   "address": "横浜市戸塚区戸塚町1313-4",
+   "address": "横浜市戸塚区戸塚町1313-4 ライズモール戸塚",
    "access": "環状3号線沿いにあるライズモール戸塚1階の個室インドアゴルフ練習場です。",
    "tel": "045-443-7090",
    "hours": "24時間",
@@ -12194,7 +12194,7 @@
    "open": true,
    "official": "https://niceshot-i8golf.com/",
    "source_url": "https://niceshot-i8golf.com/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12219,7 +12219,7 @@
    "open": true,
    "official": "https://i8golf.jp/toyohashi/",
    "source_url": "https://i8golf.jp/toyohashi/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12244,7 +12244,7 @@
    "open": true,
    "official": "https://i8golf.jp/toyama/",
    "source_url": "https://i8golf.jp/toyama/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -12269,7 +12269,32 @@
    "open": true,
    "official": "https://i8golf.jp/takasaki/",
    "source_url": "https://i8golf.jp/takasaki/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
+  },
+  {
+   "segment": "indoor",
+   "brand": "i8 GOLF",
+   "brand_slug": "i8golf",
+   "slug": "i8golf-nagoya-meito",
+   "name": "i8GOLF名古屋名東店",
+   "pref": "愛知県",
+   "zip": "465-0092",
+   "address": "愛知県名古屋市名東区社台2丁目143-1 ジュネス青山",
+   "access": "一社駅より徒歩10分",
+   "tel": "050-3645-7294",
+   "hours": "24時間",
+   "open_24h": true,
+   "closed": null,
+   "bays": "トラックマン2打席（半個室・左右打席あり・半自動ティーアップ機あり）",
+   "bays_num": 2,
+   "private_room": true,
+   "parking": "無料駐車場あり（7台）",
+   "monthly_fee": "LIGHT 1年継続/月額8,800円・通常11,000円／REGULAR 1年継続/月額15,400円・通常17,600円／MASTER 1年継続/月額19,800円・通常22,000円／DAY 1年継続/月額12,100円・通常14,300円／NIGHT 1年継続/月額8,800円・通常11,000円（税込）",
+   "equipment": "トラックマン",
+   "open": false,
+   "official": "https://i8golf.jp/nagoya-meito/",
+   "source_url": "https://i8golf.jp/nagoya-meito/",
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -26307,7 +26332,7 @@
    "zip": "4480027",
    "address": "愛知県刈谷市相生町1-28 The Terrace 3F",
    "access": "「刈谷駅（JR）」徒歩3分／「名鉄刈谷駅」徒歩4分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26320,7 +26345,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/aichi-kariya/",
    "source_url": "https://chicken-golf.com/schools/aichi-kariya/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26332,7 +26357,7 @@
    "zip": "4600008",
    "address": "愛知県名古屋市中区栄4-6-1 アルティメイト東新町B1F",
    "access": "地下鉄「栄駅」12番出口より徒歩4分／店舗のある地下1階へはエレベーターが停まりませんので、階段をご利用ください。",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26345,7 +26370,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/aichi-nagoyasakae/",
    "source_url": "https://chicken-golf.com/schools/aichi-nagoyasakae/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26395,7 +26420,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/chiba/",
    "source_url": "https://chicken-golf.com/schools/chiba/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26407,7 +26432,7 @@
    "zip": "2730005",
    "address": "千葉県船橋市本町4-44-35 JMFビル船橋01 3F",
    "access": "「京成船橋駅」徒歩1分／「船橋駅」徒歩3分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26420,7 +26445,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/chiba-funabashi/",
    "source_url": "https://chicken-golf.com/schools/chiba-funabashi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26445,7 +26470,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/chohu/",
    "source_url": "https://chicken-golf.com/schools/chohu/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26470,7 +26495,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/gotanda/",
    "source_url": "https://chicken-golf.com/schools/gotanda/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26480,9 +26505,9 @@
    "name": "チキンゴルフ 福岡赤坂店",
    "pref": "福岡県",
    "zip": "8100041",
-   "address": "福岡市中央区大名一丁目3番29号 DAIMYO582 3階",
+   "address": "福岡県福岡市中央区大名一丁目3番29号 DAIMYO582 3階",
    "access": "「赤坂駅」徒歩7分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26495,7 +26520,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/hakata/",
    "source_url": "https://chicken-golf.com/schools/hakata/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26507,7 +26532,7 @@
    "zip": "6700932",
    "address": "兵庫県姫路市下寺町114 下寺町ビル 2F",
    "access": "「京口駅」徒歩4分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26520,7 +26545,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/himeji/",
    "source_url": "https://chicken-golf.com/schools/himeji/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26530,9 +26555,9 @@
    "name": "チキンゴルフ 札幌店",
    "pref": "北海道",
    "zip": "0600031",
-   "address": "札幌市中央区北1条東1丁目4番地１ サン経成ビル1階",
+   "address": "北海道札幌市中央区北1条東1丁目4番地１ サン経成ビル1階",
    "access": "「大通駅」徒歩7分／「札幌駅」徒歩12分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26545,7 +26570,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/hokkaido-sapporo/",
    "source_url": "https://chicken-golf.com/schools/hokkaido-sapporo/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26557,7 +26582,7 @@
    "zip": "2200011",
    "address": "神奈川県横浜市西区高島2-7-1ファーストプレイス横浜2F",
    "access": "「横浜駅（東口）」徒歩5分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26570,7 +26595,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/kanagawa-yokohama/",
    "source_url": "https://chicken-golf.com/schools/kanagawa-yokohama/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26580,9 +26605,9 @@
    "name": "チキンゴルフ 神戸三宮店",
    "pref": "兵庫県",
    "zip": "6510086",
-   "address": "神戸市中央区磯上通8-1-19 カーサグランデ神戸 8F",
+   "address": "兵庫県神戸市中央区磯上通8-1-19 カーサグランデ神戸 8F",
    "access": "市営地下鉄「三宮・花時計前」駅 徒歩2分／JR「三ノ宮」駅 徒歩5分／市営地下鉄「三宮」駅 徒歩5分／阪急/阪神「神戸三宮」駅 徒歩5分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26595,7 +26620,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/kobesannnomiya/",
    "source_url": "https://chicken-golf.com/schools/kobesannnomiya/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26605,7 +26630,7 @@
    "name": "チキンゴルフ 京橋店",
    "pref": "大阪府",
    "zip": "5340024",
-   "address": "大阪市都島区東野田町3-12-1 京橋ダブルスタービル2 2F",
+   "address": "大阪府大阪市都島区東野田町3-12-1 京橋ダブルスタービル2 2F",
    "access": "「京橋駅」徒歩2分",
    "tel": "06-6940-4099",
    "hours": "全日 7:00～23:00",
@@ -26620,7 +26645,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/kyobashi/",
    "source_url": "https://chicken-golf.com/schools/kyobashi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26632,7 +26657,7 @@
    "zip": "6048033",
    "address": "京都府京都市中京区奈良屋町299-1 ファーストコート河原町 5F",
    "access": "「京都河原町駅」徒歩5分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26645,7 +26670,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/kyouto/",
    "source_url": "https://chicken-golf.com/schools/kyouto/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26657,7 +26682,7 @@
    "zip": "2710092",
    "address": "千葉県松戸市松戸1307-1 キテミテマツド 9F",
    "access": "松戸駅 徒歩6分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26670,7 +26695,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/matsudo/",
    "source_url": "https://chicken-golf.com/schools/matsudo/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26682,7 +26707,7 @@
    "zip": "9800811",
    "address": "宮城県仙台市青葉区一番町三丁目1-17 レゼル百反ビル 3階",
    "access": "「青葉通一番町駅」徒歩3分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26695,7 +26720,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/miyagi-sendai/",
    "source_url": "https://chicken-golf.com/schools/miyagi-sendai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26720,7 +26745,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/mizonokuchi/",
    "source_url": "https://chicken-golf.com/schools/mizonokuchi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26745,7 +26770,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/nara/",
    "source_url": "https://chicken-golf.com/schools/nara/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26757,7 +26782,7 @@
    "zip": "3320034",
    "address": "埼玉県川口市並木2-18-1 オーベルジュ並木 2F",
    "access": "西川口駅 徒歩1分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26770,7 +26795,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/nishikawaguchi/",
    "source_url": "https://chicken-golf.com/schools/nishikawaguchi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26807,7 +26832,7 @@
    "zip": "9000004",
    "address": "沖縄県那覇市銘苅1-19-1 アクロスプラザ古島駅前2F",
    "access": "ゆいレール「古島駅」徒歩5分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "8:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26820,7 +26845,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/okinawa-naha/",
    "source_url": "https://chicken-golf.com/schools/okinawa-naha/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26832,10 +26857,10 @@
    "zip": "5800032",
    "address": "大阪府松原市天美東3-500 セブンパーク天美3F",
    "access": "「河内天美駅」徒歩15分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 8:00～21:00",
    "open_24h": false,
-   "closed": "年末年始（12/30～1/3）",
+   "closed": "年末年始（12/30～1/3） 毎週水曜日※第三水曜日は営業",
    "bays": null,
    "bays_num": null,
    "private_room": null,
@@ -26845,7 +26870,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/osaka-amami/",
    "source_url": "https://chicken-golf.com/schools/osaka-amami/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26857,7 +26882,7 @@
    "zip": "5941157",
    "address": "大阪府和泉市あゆみ野4-4-7 ららぽーと和泉4F",
    "access": "「和泉中央駅」南海バス約15分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "火･土・日 10:00-19:00 月･水･金 13:00-22:00",
    "open_24h": false,
    "closed": "毎週木曜日・施設に準ずる",
@@ -26870,7 +26895,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/osaka-izumi/",
    "source_url": "https://chicken-golf.com/schools/osaka-izumi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26882,7 +26907,7 @@
    "zip": "5420081",
    "address": "大阪府大阪市中央区南船場4-12-10 ACN心斎橋ビル2F",
    "access": "「心斎橋駅」徒歩3分／「四ツ橋駅」徒歩1分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26895,7 +26920,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/osaka-shinsaibashi/",
    "source_url": "https://chicken-golf.com/schools/osaka-shinsaibashi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26907,7 +26932,7 @@
    "zip": "5300047",
    "address": "大阪府大阪市北区西天満4-15-18 プラザ梅新ビルB1F",
    "access": "「東梅田駅」徒歩4分／「大阪梅田駅」徒歩6分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26920,7 +26945,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/osaka-umeda/",
    "source_url": "https://chicken-golf.com/schools/osaka-umeda/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26932,7 +26957,7 @@
    "zip": "1700013",
    "address": "東京都豊島区東池袋1-21-13 aune池袋 11F",
    "access": "「池袋駅」徒歩5分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26945,7 +26970,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/tokyo-ikebukuro/",
    "source_url": "https://chicken-golf.com/schools/tokyo-ikebukuro/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26957,7 +26982,7 @@
    "zip": "1940013",
    "address": "東京都町田市原町田6-21-26 フォーラム町田5F",
    "access": "「町田駅（JR）」徒歩4分／「町田駅（小田急）」徒歩4分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 8:00～22:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26970,7 +26995,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/tokyo-machida/",
    "source_url": "https://chicken-golf.com/schools/tokyo-machida/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -26982,7 +27007,7 @@
    "zip": "1340088",
    "address": "東京都江戸川区西葛西3-16-13 葛西産業第7ビル 5F",
    "access": "「西葛西駅」徒歩1分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00～23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -26995,7 +27020,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/tokyo-nishikasai/",
    "source_url": "https://chicken-golf.com/schools/tokyo-nishikasai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",
@@ -27007,7 +27032,7 @@
    "zip": "1600023",
    "address": "東京都新宿区西新宿7丁目16-11 FORECAST西新宿2F",
    "access": "都営大江戸線「新宿西口駅」徒歩3分／「新宿駅」（西口）徒歩6分",
-   "tel": "0120-988-412【ご新規様】／0120-959-335【会員様】",
+   "tel": "0120-988-412【ご新規様】",
    "hours": "全日 7:00〜23:00",
    "open_24h": false,
    "closed": "年末年始（12/30～1/3）",
@@ -27020,7 +27045,7 @@
    "open": true,
    "official": "https://chicken-golf.com/schools/tokyo-shinjuku/",
    "source_url": "https://chicken-golf.com/schools/tokyo-shinjuku/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "lesson",

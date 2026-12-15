@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-10-16",
- "count": 7,
+ "generated_at": "2026-12-15",
+ "count": 8,
  "stores": [
   {
    "segment": "indoor",
@@ -20,13 +20,13 @@
    "bays_num": 6,
    "parking": "無料駐車場あり（25台）",
    "private_room": null,
-   "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
+   "monthly_fee": "トキドキ 1年継続/月額5,600円・通常6,600円／ドンナトキモ 1年継続/月額10,800円・通常11,800円／ＭＡＸ 1年継続/月額24,000円・通常25,000円／イヌマニ 1年継続/月額7,800円・通常8,800円／ナイト 1年継続/月額4,500円・通常5,500円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載",
    "open": true,
    "official": "https://i8golf.jp/i8-golf-fitness/",
    "source_url": "https://i8golf.jp/i8-golf-fitness/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -36,7 +36,7 @@
    "name": "i8GOLF松本店",
    "pref": "長野県",
    "zip": null,
-   "address": "長野県松本市南松本1丁目2-27",
+   "address": "長野県松本市南松本1丁目2-27 2階",
    "tel": "0263-88-3618",
    "hours": "24時間",
    "open_24h": true,
@@ -46,13 +46,13 @@
    "bays_num": 6,
    "parking": "無料駐車場あり（40台）",
    "private_room": null,
-   "monthly_fee": "トキドキ 月額6,600円／ドンナトキモ 月額11,800円／ＭＡＸ 月額25,000円／イヌマニ 月額8,800円／ナイト 月額5,500円（税込）",
+   "monthly_fee": "トキドキ 1年継続/月額5,600円・通常6,600円／ドンナトキモ 1年継続/月額10,800円・通常11,800円／ＭＡＸ 1年継続/月額24,000円・通常25,000円／イヌマニ 1年継続/月額7,800円・通常8,800円／ナイト 1年継続/月額4,500円・通常5,500円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載",
    "open": true,
    "official": "https://i8golf.jp/i8golf-matsumoto/",
    "source_url": "https://i8golf.jp/i8golf-matsumoto/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -77,7 +77,7 @@
    "open": true,
    "official": "https://i8golf-yokohama.com/",
    "source_url": "https://i8golf-yokohama.com/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -87,7 +87,7 @@
    "name": "NICESHOTライズモール戸塚",
    "pref": "神奈川県",
    "zip": null,
-   "address": "横浜市戸塚区戸塚町1313-4",
+   "address": "横浜市戸塚区戸塚町1313-4 ライズモール戸塚",
    "tel": "045-443-7090",
    "hours": "24時間",
    "open_24h": true,
@@ -102,7 +102,7 @@
    "open": true,
    "official": "https://niceshot-i8golf.com/",
    "source_url": "https://niceshot-i8golf.com/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -124,11 +124,11 @@
    "private_room": null,
    "monthly_fee": "GOLF 1年継続/月額6,500円・通常7,300円／DAY 1年継続/月額9,600円・通常10,600円／GOLF+ 1年継続/月額12,000円・通常13,000円／ROUND 1年継続/月額15,800円・通常16,800円／JUNIOR 月額6,000円（税込）",
    "equipment": "OKONGOLF",
-   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載",
    "open": true,
    "official": "https://i8golf.jp/toyohashi/",
    "source_url": "https://i8golf.jp/toyohashi/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -150,11 +150,11 @@
    "private_room": null,
    "monthly_fee": "NIGHT 月額4,950円(税込)／GOLF 1年継続/月額6,600円・通常7,700円(税込)／DAY 1年継続/月額8,800円・通常9,900円(税込)／GOLF通い放題 1年継続/月額12,100円・通常13,200円(税込)／ROUND 1年継続/月額14,300円・通常15,400円(税込)／JUNIOR 月額0円(税込0円)",
    "equipment": "OKONGOLF",
-   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載",
    "open": true,
    "official": "https://i8golf.jp/toyama/",
    "source_url": "https://i8golf.jp/toyama/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
   },
   {
    "segment": "indoor",
@@ -176,11 +176,37 @@
    "private_room": true,
    "monthly_fee": "NIGHT 月額5,000円(税込5,500円)／DAY 月額8,000円(税込8,800円)／GOLF 月額10,000円(税込11,000円)／GOLF+ 月額15,000円(税込16,500円)",
    "equipment": "OKONGOLF",
-   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載（2026-12-11 確認。同頁「i8GOLFでは、店舗ごとにOKONGOLF・SDR・トラックマンを導入しています。」）",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「OKONGOLF」の導入店舗（下諏訪店・松本店・横浜戸塚店・豊橋店・富山店・高崎店）の記載",
    "open": true,
    "official": "https://i8golf.jp/takasaki/",
    "source_url": "https://i8golf.jp/takasaki/",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-15"
+  },
+  {
+   "segment": "indoor",
+   "slug": "nagoya-meito",
+   "brand": "i8 GOLF",
+   "brand_slug": "i8golf",
+   "name": "i8GOLF名古屋名東店",
+   "pref": "愛知県",
+   "zip": "465-0092",
+   "address": "愛知県名古屋市名東区社台2丁目143-1 ジュネス青山",
+   "tel": "050-3645-7294",
+   "hours": "24時間",
+   "open_24h": true,
+   "access": "一社駅より徒歩10分",
+   "closed": null,
+   "bays": "トラックマン2打席（半個室・左右打席あり・半自動ティーアップ機あり）",
+   "bays_num": 2,
+   "parking": "無料駐車場あり（7台）",
+   "private_room": true,
+   "monthly_fee": "LIGHT 1年継続/月額8,800円・通常11,000円／REGULAR 1年継続/月額15,400円・通常17,600円／MASTER 1年継続/月額19,800円・通常22,000円／DAY 1年継続/月額12,100円・通常14,300円／NIGHT 1年継続/月額8,800円・通常11,000円（税込）",
+   "equipment": "トラックマン",
+   "note": "機材は公式 https://i8golf.jp/simg/ の「TRACKMAN」の導入店舗（名古屋名東店）の記載",
+   "open": false,
+   "official": "https://i8golf.jp/nagoya-meito/",
+   "source_url": "https://i8golf.jp/nagoya-meito/",
+   "fetched_at": "2026-12-15"
   }
  ]
 }
