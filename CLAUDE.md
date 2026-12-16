@@ -1271,3 +1271,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 ## 12/15 PR表記（MediaXAI「全ページにPR表記をして」・TCS 山崎様の依頼）
 - app/layout.tsx のヘッダー直下に .pr-notice（PR バッジ＋「当サイトはアフィリエイト広告（PR）を利用しています…」）。CSS は globals.css 末尾。外さない
 - src 77ade7b／deploy 6d00c4e797。out 1,375頁中 1,375（Google 認証 html のみ除外）・本番 無作為40/40
+
+### 2026-12-17 0:00 受け皿強化（/brand/hyperion/・/brand/yourgolfspace/ 10日ルール明け）
+- 差分メモ: growth/ukezara-serp/2026-12-17/golf.md。公式を 12/17 に再確認（hyperion-golf.com トップ・/terms/・/laws/・/company/・4店舗頁／yourgolfspace.jp・yourgolfspace.studio.site〔トップ・company・law・terms〕をヘッドレス Chrome〔--use-mock-keychain〕）。料金・店舗・設備は両ブランドとも自頁と一致
+- HYPERION: 答え表の先頭に注意点の要約、OFFICIAL_TABLES['brand/hyperion'] に注意点（利用規約 第20条＝スタッフ常駐なし・レッスンは別料金・外部コーチの有料レッスン禁止 第17条・ビジター初回 57,200円・1店舗固定・返金なし・「9/30まで」表示が 12/17 も残存）・向く人・体験→入会4段階・FAQ 8問。asOfNote・title 末尾「注意点とQ&A」
+- YGS: 🚨「同伴できる人数の記載なし」→利用規約 第7条「1コマにつき3人を限度」。注意点（初回体験以外は無人・レッスンなし・シューズ貸出なし・本人名義カード必須・料金表示が現行/旧で2つ・プラン変更 前月15日・休会の定めなし）・向く人・FAQ 9問。退会締めの食い違いに特商法「15日以降は翌月末」も併記。asOfNote・title 末尾「注意点とQ&A」
+- rizapgolf/*・404・sitemap は rsync 除外、sitemap は2本だけ lastmod 12-17。precheck ✅ 1373（out・deploy）。計測リンク href a8 48/felmat 64/rentracks 14 不変
