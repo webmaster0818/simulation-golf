@@ -1,6 +1,6 @@
 {
  "brand": "GOLFTEC",
- "fetched_at": "2026-10-16",
+ "fetched_at": "2026-12-17",
  "stores": [
   {
    "brand": "GOLFTEC",
@@ -26,7 +26,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/fukuoka/tenjin/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -52,7 +52,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/kanagawa/yokohama/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -78,7 +78,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/nagoya/meieki/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -104,7 +104,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/osaka/grandfront/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -130,7 +130,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ebisu/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -156,7 +156,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ginza_annex/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -182,7 +182,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/ikebukuro/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -208,7 +208,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/kanda/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -260,7 +260,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/roppongi/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   },
   {
    "brand": "GOLFTEC",
@@ -286,7 +286,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/shinjuku/",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-17"
   }
  ]
 }

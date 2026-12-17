@@ -1277,3 +1277,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - HYPERION: 答え表の先頭に注意点の要約、OFFICIAL_TABLES['brand/hyperion'] に注意点（利用規約 第20条＝スタッフ常駐なし・レッスンは別料金・外部コーチの有料レッスン禁止 第17条・ビジター初回 57,200円・1店舗固定・返金なし・「9/30まで」表示が 12/17 も残存）・向く人・体験→入会4段階・FAQ 8問。asOfNote・title 末尾「注意点とQ&A」
 - YGS: 🚨「同伴できる人数の記載なし」→利用規約 第7条「1コマにつき3人を限度」。注意点（初回体験以外は無人・レッスンなし・シューズ貸出なし・本人名義カード必須・料金表示が現行/旧で2つ・プラン変更 前月15日・休会の定めなし）・向く人・FAQ 9問。退会締めの食い違いに特商法「15日以降は翌月末」も併記。asOfNote・title 末尾「注意点とQ&A」
 - rizapgolf/*・404・sitemap は rsync 除外、sitemap は2本だけ lastmod 12-17。precheck ✅ 1373（out・deploy）。計測リンク href a8 48/felmat 64/rentracks 14 不変
+
+### 12/17 朝ルーチン（GOLFTEC 全11店の公式照合）✅本番反映済み
+- `collect_golftec.py`（UA なし）を /tmp コピーで実行 → 11店とも店名・住所・〒・TEL・営業時間・定休日・打席・駐車場・設備・open が現データと一致（差分0）。料金ページ /price/（初回 税込11,000円・10回 110,000/25回 225,500/40回 347,600円・プラクティス 3,300/30,030円・入会金等なし）・キャンペーン /campaign/newm2611.html（11/1〜12/29・5,500円・202,950/295,460/343,200円・店頭購入限定）も official-checks の値と一致
+- 10店の fetched_at・golftec.json 先頭の fetched_at を 12-17、official-checks 六本木・名駅・神田の checked／description の確認日、/lesson/private/ の GOLFTEC 行 checked を 12-17 に
+- **大手町は据え置き（10-16）**：駐車場が公式内で食い違い（詳細表「なし」⇔紹介文）＝判断待ち。12/17 も詳細表は「なし（お近くのコインパーキング…）」
+- テキストの変わったページ 11（施設10・/lesson/private/）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は11本だけ lastmod 12-17。precheck ✅ 1373（out・deploy）。計測 href felmat 64/a8 60/rentracks 14 不変
