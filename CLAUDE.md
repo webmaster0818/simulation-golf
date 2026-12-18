@@ -1283,3 +1283,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 10店の fetched_at・golftec.json 先頭の fetched_at を 12-17、official-checks 六本木・名駅・神田の checked／description の確認日、/lesson/private/ の GOLFTEC 行 checked を 12-17 に
 - **大手町は据え置き（10-16）**：駐車場が公式内で食い違い（詳細表「なし」⇔紹介文）＝判断待ち。12/17 も詳細表は「なし（お近くのコインパーキング…）」
 - テキストの変わったページ 11（施設10・/lesson/private/）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は11本だけ lastmod 12-17。precheck ✅ 1373（out・deploy）。計測 href felmat 64/a8 60/rentracks 14 不変
+
+### 12/18 朝ルーチン（既定案：GOLFTEC 大手町 駐車場「なし」・i8 名古屋名東の開業確認）
+- **GOLFTEC 大手町**: 12/17 宣言の既定案（回答なし）どおり、公式の店舗詳細表「駐車場 なし（お近くのコインパーキングをお使いください。）」（12/18 UA なし curl 200。紹介文の「建物内に駐車場もある」は残存）に合わせ parking を変更、fetched_at 12-18。店名・〒・住所・TEL・営業時間・定休日・打席・設備も 12/18 の公式と一致。official-checks の早見表 駐車場行・checked・description 確認日を 12-18（/price/ の料金も 12/18 一致）。hasOwnParking が false になり 駐車場あり 413→412・東京都 72→71・千代田区 2→1
+- テキストの変わったページ 9（トップ・/area/tokyo/・chiyoda・/brand/golftec/・施設1・/feature/ 4）。rizapgolf/*・404・sitemap は rsync 除外、sitemap は9本だけ lastmod 12-18（1373 URL）。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変。src adaf07f／deploy e95bfd33d4（CF が30分 in_progress → 10:02 空コミット bac305e6f8 → 10:25 本番反映・?cb= で旧駐車場文 0・駐車場あり 412・sitemap 12-18 確認）。sitemap 再送（Indexing 枠 残1のため使わず）
+- **i8 名古屋名東**: 12/18 09:1x〜の確認で公式 /nagoya-meito/ は「COMING SOON」「12月18日オープン」のまま（WP 更新 12/9）、/nagoya-meito/open/ も「2026年12月18日（金）にオープンします！」＝予定の語が残る → 10:26 の再確認でも同じ（WP 更新 12/9 のまま）＝開業を公式で確認できず open は false・件数7のまま据え置き。PR 帯は残存（本番トップ pr-notice あり）
+- ⚠️ 未修正（報告のみ）: `lib/seo.tsx facilityLd` の amenityFeature は `f.parking ? '駐車場あり'` で、「なし（…）」の施設にも構造化データで「駐車場あり」が出る（hasOwnParking 不使用）。また `hasOwnParking` の `/^無/` が「無料駐車場あり…」にも当たり、facilities.json で「無料」で始まり否定語の無い 118件（FiT24 27・MIRA 26・マイゴル 23・GOLFEED24 10・i8 8 等）が「駐車場あり」に数えられていない（件数が大きく動くので判断待ち）
