@@ -64,6 +64,17 @@ export function faqLd(items: { q: string; a: string }[]) {
   }
 }
 
+/** 駐車場欄が「無い」と書いているか（構造化データの「駐車場あり」を出さない判定。2026-12-18）
+ *  - 先頭が「なし」「無し」「無」（「駐車場なし」「※」始まりも）。ただし「無料…」は否定ではない
+ *  - 文中の「専用駐車場無し」「提携駐車場のご用意はございません」「駐車場はございません」「店舗専用は無し」
+ *  - 「駐車場あり（台数の記載なし）」は括弧の手前で止めるので否定にしない
+ *  ⚠️ 表示・件数・/feature/parking/ は data.ts の hasOwnParking（こちらは触らない） */
+export function parkingDenied(p: string): boolean {
+  if (/^\s*※?\s*(駐車場)?\s*(なし|無し|無(?!料))/.test(p)) return true
+  if (/駐車場[^。■※（(]*?(なし|無し|ございません|ありません)/.test(p)) return true
+  return /店舗専用は無し/.test(p)
+}
+
 /**
  * 施設の構造化データ。値が取れているものだけを出す。
  * openingHours は「24時間」のように営業時間が一意に確定するときだけ Mo-Su 00:00-23:59 にする。
@@ -74,7 +85,7 @@ export function facilityLd(f: Facility) {
     // 2026-12-07 営業終了（ended）の施設には営業時間・24時間営業を出さない
     f.open_24h && !f.ended ? '24時間営業' : null,
     f.private_room ? '個室あり' : null,
-    f.parking ? '駐車場あり' : null,
+    f.parking && !parkingDenied(f.parking) ? '駐車場あり' : null,
   ].filter(Boolean) as string[]
 
   return {
