@@ -226,7 +226,7 @@
    "bays": "3打席",
    "bays_num": 3,
    "private_room": true,
-   "parking": "KDDI大手町ビルの地下に有料駐車場がございます。 ※営業時間平日／8:00～20:00 土日祝／休業 ※料金300円／30分 ※制限など 車体の高さ／1m55cm以下 車体の長さ／5m60cm以内 車体の幅／2m03cm以内 車体重量／2.2トン以下",
+   "parking": "なし（お近くのコインパーキングをお使いください。）",
    "monthly_fee": null,
    "equipment": "OPTIMOTION（3D動画解析）／弾道測定機（機種名は公式サイトに記載なし）／ハイスピードカメラ2台",
    "equipment_source_url": "https://golftec.golfdigest.co.jp/concept/technology.html",
@@ -234,7 +234,7 @@
    "open": true,
    "official": "https://golftec.golfdigest.co.jp/studio/tokyo/otemachi/",
    "source_url": "https://golftec.golfdigest.co.jp/studio/tokyo/otemachi/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-18"
   },
   {
    "brand": "GOLFTEC",
