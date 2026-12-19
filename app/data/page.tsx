@@ -108,7 +108,7 @@ export default function DataPage() {
             <tr><td>インドアゴルフスクール（コーチ付き）</td><td className="num">{fs.filter((f) => f.segment === 'lesson').length}</td></tr>
             <tr><td>弾道計測を導入した練習場</td><td className="num">{fs.filter((f) => f.segment === 'range').length}</td></tr>
             <tr><td>開業準備中（施設一覧には含めていません）</td><td className="num">{FACILITIES.filter((f) => !f.open).length}</td></tr>
-            <tr><td>営業終了（公式で案内のあった施設・施設一覧には含めていません）</td><td className="num">{FACILITIES.filter((f) => f.ended).length}</td></tr>
+            <tr><td>営業終了（公式で案内のあった施設・公式の店舗一覧から外れた施設。施設一覧には含めていません）</td><td className="num">{FACILITIES.filter((f) => f.ended).length}</td></tr>
             <tr><td>掲載のある都道府県</td><td className="num">{activePrefs().length}</td></tr>
             <tr><td>ブランド</td><td className="num">{brands().length}</td></tr>
           </tbody>

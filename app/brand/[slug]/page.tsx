@@ -314,7 +314,7 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
       {closedList.length > 0 && (
         <>
           <h2>営業を終了した店舗（{closedList.length}件）</h2>
-          <p>公式サイトのお知らせで営業終了が案内された店舗です。上記の掲載件数・月会費の表には含めていません。</p>
+          <p>{BRAND_FACTS[slug]?.closedLead ?? '公式サイトのお知らせで営業終了が案内された店舗です。上記の掲載件数・月会費の表には含めていません。'}</p>
           <ul>
             {closedList.map(({ c, f }) => (
               <li key={c.slug}>

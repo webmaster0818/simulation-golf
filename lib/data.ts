@@ -43,6 +43,9 @@ export type Facility = {
   /** 2026-12-07 公式で営業終了が案内された日（YYYY-MM-DD）。official-checks.json の ended から入る。
    *  ある施設は営業中の件数・一覧（OPEN_FACILITIES）から外し、施設ページは注記つきで残す */
   ended?: string
+  /** 2026-12-19 閉店のお知らせが無く、公式の店舗一覧から外れただけの施設の表記（例「2026年12月19日時点で公式の店舗一覧に掲載なし」）。
+   *  ある施設はエリア頁の「（◯年◯月◯日営業終了）」の代わりにこれを出す（ended は確認した日） */
+  endedText?: string
   official: string | null
   source_url: string
   fetched_at: string
@@ -67,6 +70,8 @@ export type OfficialCheck = {
   notice?: string
   /** 2026-12-07 公式のお知らせで案内された営業終了日（YYYY-MM-DD）。ある施設だけ */
   ended?: string
+  /** 2026-12-19 お知らせが無く公式の店舗一覧から外れただけの場合の表記（ended は確認した日にする）。チキンゴルフ 豊橋・岡山 */
+  endedText?: string
 }
 
 // 2026-11-03 GDO 由来の練習場（トップトレーサー）は営業時間・料金が null で、電話番号の誤りもあった（加藤農園）。
@@ -75,7 +80,7 @@ const CHECKS = officialChecks as unknown as Record<string, OfficialCheck>
 export const FACILITIES: Facility[] = (raw as { facilities: Facility[] }).facilities.map((f) => {
   const c = CHECKS[f.slug]
   return c && typeof c === 'object' && 'checked' in c
-    ? { ...f, ...(c.values ?? {}), official_check: c, ...(c.ended ? { ended: c.ended } : {}) }
+    ? { ...f, ...(c.values ?? {}), official_check: c, ...(c.ended ? { ended: c.ended } : {}), ...(c.endedText ? { endedText: c.endedText } : {}) }
     : f
 })
 /** 施設に専用・提携の駐車場があるか。カードの「駐車場」と条件ページで同じ判定を使う。

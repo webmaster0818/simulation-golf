@@ -212,12 +212,14 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
         <>
           <h2>{pref}で営業を終了した施設（{ended.length}件）</h2>
           <p>
-            公式サイトで営業終了が案内されている施設です。上記の掲載件数には含めていません。
+            {ended.some((f) => f.endedText)
+              ? '公式サイトで営業終了が案内されている、または公式の店舗一覧から外れた施設です。上記の掲載件数には含めていません。'
+              : '公式サイトで営業終了が案内されている施設です。上記の掲載件数には含めていません。'}
           </p>
           <ul className="chips">
             {ended.map((f) => (
               <li key={f.slug}>
-                <Link href={`/facility/${f.slug}/`}>{f.name}</Link>（{f.ended!.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}営業終了）
+                <Link href={`/facility/${f.slug}/`}>{f.name}</Link>（{f.endedText ?? `${f.ended!.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}営業終了`}）
               </li>
             ))}
           </ul>
