@@ -1306,3 +1306,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **阿武山ゴルフセンター（toptracer-abuyama・fetched_at 10-15＝全施設で最古の群）**: 公式 abuyama-gc.jp のトップ・/price/・/facility/・/toptracerrange/・/access/・お知らせ3件を 12/20 に UA なし curl（全 200）。official-checks に追加: values.hours（月～土 9:00～21:00・日祝 9:00～20:00・ボール貸出/最終受付 30分前・祝日の土曜は21時まで。11/7 から土日祝 9時開場のお知らせと一致）・values.parking（施設案内「広々とした駐車場も完備」）、quick に料金（ICカード会員 入場料300円・平日17時まで45球500円/以降600円・180球ごとに20球・土日祝70球1,000円・35球追加500円／ビジター55球1,000円 現金のみ／チャージ プレミアム 8/27 改定値・税込）・設備（全80打席・1階セミオートセッター・左打席・約300yard）、description。⚠️ 公式は「約300yard」、GDO は「距離 230ヤード」→ distance_yard は GDO 値のまま quick_note に出典の違いを明記。HTML コメント内の「9:00～17:30（火曜定休）」は表示されていない旧文言＝使っていない
 - 反映: 駐車場あり 411→412（トップ・/feature/ 4・/area/osaka/・/data/ 営業時間 1049→1050 ほか）。テキストの変わったページ 10 だけ sitemap lastmod 12-20（1373 URL）。rizapgolf/*・404・sitemap は rsync 除外。precheck ✅（out・deploy）・heading-lint 0。計測 href felmat 64/a8 48/rentracks 14/moshimo 0 不変
 - ソース a1da41c ／ deploy e07489f92e
+
+## 2026-12-20 16時 遅れ挽回（①）
+- ステップゴルフ: `/brand/stepgolf/` の h1直下に答え表（BRAND_FACTS.stepgolf.answer・公式トップ 店舗数170・打席876／/system の料金・初期費用）。officialCount 165/853→170/876。
+- 開業状態: STEPGOLF EXtra 青葉台・ステップゴルフプラス福山御幸店＝公式ニュース（2612171000・202612191000）で「グランドオープン：2027年1月7日（木）予定」・プレオープン〜12/28 → open=false（店舗ページは通常表示のまま）。**1/7 に営業中へ戻す**。川越駅前＝12/4 グランドオープン・延期告知なし → open=true。stepgolf.json・facilities.json を直接編集（build-facilities.py の再生成は GOLF NEXT 24 鶴瀬の slug が郵便番号に戻るので使わなかった）。
+- ⚠️ `collect_stepgolf.py` の NEWS 抽出は `/news/\d{10}` だけ＝12桁の記事ID（202612191000）を拾わない。
+- src fef2322 ／ deploy 4f231396c8。precheck 1,373頁 全OK。
