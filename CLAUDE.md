@@ -1300,3 +1300,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 反映: ブランド 29→27・13都道府県・愛知 74→73・岡山 6→5・/data/ 営業終了 1→3。テキスト（並びを除く）が変わったページ 196（area 48・brand 29・facility 108 ほか）だけ sitemap lastmod 12-19（1373 URL）。rizapgolf/*・404・sitemap は rsync 除外。precheck ✅（out・deploy）・heading-lint 0。計測 href felmat 64/a8 48/rentracks 14/moshimo 0 不変
 - **i8 名古屋名東**: 12/19 も /nagoya-meito/ は「COMING SOON」「12月18日オープン」（/open/ も「オープンします！」）＝open=false・7件のまま。GOLFTEC の TCS リンク・hasOwnParking 118件・近隣コインパーキング約80件は判断待ちで触っていない
 - ソース c675a69 ／ deploy cf6054f0ad（push 後 約17分で本番反映・?cb= でブランド title「27件」・旧「掲載29件」0・豊橋頁 Notice・愛知 73・sitemap lastmod 12-19 ×196／1373 URL）。Indexing /brand/chickengolf/ 200・sitemap 再送
+
+### 12/20 朝ルーチン（i8 名古屋名東の開業確認・確認日の最古 阿武山ゴルフセンターの公式照合）
+- **i8 名古屋名東**: 12/20 も公式 /nagoya-meito/ は「COMING SOON」「NEW OPEN 12月18日オープン」、/nagoya-meito/open/ も「2026年12月18日（金）にオープンします！」＝open=false・7件のまま。GOLFTEC の TCS リンク・hasOwnParking 118件・近隣コインパーキング約80件は判断待ちで触っていない
+- **阿武山ゴルフセンター（toptracer-abuyama・fetched_at 10-15＝全施設で最古の群）**: 公式 abuyama-gc.jp のトップ・/price/・/facility/・/toptracerrange/・/access/・お知らせ3件を 12/20 に UA なし curl（全 200）。official-checks に追加: values.hours（月～土 9:00～21:00・日祝 9:00～20:00・ボール貸出/最終受付 30分前・祝日の土曜は21時まで。11/7 から土日祝 9時開場のお知らせと一致）・values.parking（施設案内「広々とした駐車場も完備」）、quick に料金（ICカード会員 入場料300円・平日17時まで45球500円/以降600円・180球ごとに20球・土日祝70球1,000円・35球追加500円／ビジター55球1,000円 現金のみ／チャージ プレミアム 8/27 改定値・税込）・設備（全80打席・1階セミオートセッター・左打席・約300yard）、description。⚠️ 公式は「約300yard」、GDO は「距離 230ヤード」→ distance_yard は GDO 値のまま quick_note に出典の違いを明記。HTML コメント内の「9:00～17:30（火曜定休）」は表示されていない旧文言＝使っていない
+- 反映: 駐車場あり 411→412（トップ・/feature/ 4・/area/osaka/・/data/ 営業時間 1049→1050 ほか）。テキストの変わったページ 10 だけ sitemap lastmod 12-20（1373 URL）。rizapgolf/*・404・sitemap は rsync 除外。precheck ✅（out・deploy）・heading-lint 0。計測 href felmat 64/a8 48/rentracks 14/moshimo 0 不変
+- ソース a1da41c ／ deploy e07489f92e
