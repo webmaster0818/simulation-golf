@@ -8391,10 +8391,10 @@
    "parking": "駐車場(提携含む）",
    "monthly_fee": "・平日デイプラン 9,980円〜(税込10,978円〜)",
    "equipment": "GOLFZON GDR",
-   "open": true,
+   "open": false,
    "official": "https://www.stepgolf.co.jp/store/aobadai-ex",
    "source_url": "https://www.stepgolf.co.jp/store/aobadai-ex",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-20"
   },
   {
    "segment": "lesson",
@@ -8666,10 +8666,10 @@
    "parking": "駐車場(提携含む）",
    "monthly_fee": "・平日デイプラン 6,980円〜(税込7,678円〜)",
    "equipment": null,
-   "open": true,
+   "open": false,
    "official": "https://www.stepgolf.co.jp/store/fukuyama-miyuki_top",
    "source_url": "https://www.stepgolf.co.jp/store/fukuyama-miyuki_top",
-   "fetched_at": "2026-10-20"
+   "fetched_at": "2026-12-20"
   },
   {
    "segment": "lesson",
@@ -9491,10 +9491,10 @@
    "parking": null,
    "monthly_fee": "・平日デイプラン 8,980円〜(税込9,878円〜)",
    "equipment": "GTRAK",
-   "open": false,
+   "open": true,
    "official": "https://www.stepgolf.co.jp/store/kawagoe-ekimae_top",
    "source_url": "https://www.stepgolf.co.jp/store/kawagoe-ekimae_top",
-   "fetched_at": "2026-10-22"
+   "fetched_at": "2026-12-20"
   },
   {
    "segment": "lesson",

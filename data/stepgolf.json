@@ -59,15 +59,16 @@
     "シミュレーター",
     "24時間営業"
    ],
-   "open": true,
+   "open": false,
    "official": "https://www.stepgolf.co.jp/store/aobadai-ex",
    "source_url": "https://www.stepgolf.co.jp/store/aobadai-ex",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-20",
    "field_notes": {
     "equipment": "https://www.stepgolf.co.jp/store/aobadai-ex 「★全打席「GOLFZON社製GDR」シミュレーター完備‼」",
     "parking": "https://www.stepgolf.co.jp/store/aobadai-ex 店名の下のタグ「駐車場(提携含む）」／店舗情報の住所・アクセス欄",
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）"
-   }
+   },
+   "note": "公式ニュース https://www.stepgolf.co.jp/news/2612171000 「★グランドオープン：2027年1月7日（木）予定」（先行入会＆プレオープン 〜12/28）。店舗ページは通常の表示（2026-12-20 確認）"
   },
   {
    "segment": "lesson",
@@ -414,15 +415,16 @@
     "弾道解析",
     "シミュレーター"
    ],
-   "open": true,
+   "open": false,
    "official": "https://www.stepgolf.co.jp/store/fukuyama-miyuki_top",
    "source_url": "https://www.stepgolf.co.jp/store/fukuyama-miyuki_top",
-   "fetched_at": "2026-10-20",
+   "fetched_at": "2026-12-20",
    "field_notes": {
     "parking": "https://www.stepgolf.co.jp/store/fukuyama-miyuki_top 店名の下のタグ「駐車場(提携含む）」／店舗情報の住所・アクセス欄",
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）",
     "access": "2026-11-04 公式の店舗情報欄（住所の次の行）「福山ビッグローズ内」を手で反映。駅・徒歩分の記載は無い"
-   }
+   },
+   "note": "公式ニュース https://www.stepgolf.co.jp/news/202612191000 「★グランドオープン：2027年1月7日（木）予定」（先行入会＆プレオープン 〜12/28）。店舗ページは通常の表示（2026-12-20 確認）"
   },
   {
    "segment": "lesson",
@@ -1475,16 +1477,16 @@
     "シミュレーター",
     "24時間営業"
    ],
-   "open": false,
+   "open": true,
    "official": "https://www.stepgolf.co.jp/store/kawagoe-ekimae_top",
    "source_url": "https://www.stepgolf.co.jp/store/kawagoe-ekimae_top",
-   "fetched_at": "2026-10-22",
+   "fetched_at": "2026-12-20",
    "field_notes": {
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）",
     "bays": "https://www.stepgolf.co.jp/news/2610161300 「シンザンビル6F ■打席数：3打席（全打席に「GTRAK」を完備） ■先行入会＆プレオープン：」",
     "equipment": "https://www.stepgolf.co.jp/news/2610161300 「シンザンビル6F ■打席数：3打席（全打席に「GTRAK」を完備） ■先行入会＆プレオープン：」"
    },
-   "note": "公式ニュース https://www.stepgolf.co.jp/news/2610161300 「グランドオープン：2026年12月4日」（先行入会＆プレオープン 9/24〜12/3）"
+   "note": "公式ニュース https://www.stepgolf.co.jp/news/2610161300 「グランドオープン：2026年12月4日」（先行入会＆プレオープン 9/24〜12/3）（2026-12-20 グランドオープン日を過ぎ、/news に延期の告知なし・店舗ページに準備中・オープン予定の表記なし〔無料体験受付中・平日デイプラン 8,980円〜(税込9,878円〜) は掲載値どおり〕のため営業中へ）"
   },
   {
    "segment": "lesson",
