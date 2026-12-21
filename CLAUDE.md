@@ -1319,3 +1319,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 反映: 駐車場あり 410→411・/data/ 1049→1050・八王子市 6→7。テキストの変わったページ 10 だけ sitemap lastmod 12-21（1373 URL）。rizapgolf/*/・404・sitemap は rsync 除外。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変
 - ⚠️ **判断待ち（報告のみ）**: GDO 導入練習場一覧（12/21・146件）からアコーディア・ガーデン 調布・東京ベイ・名古屋・甲子園浜・伊奈の5施設が外れ、GDO 詳細頁は /ttr/ へリダイレクト。アコーディア公式 /trackman/ の導入一覧に「調布 2026年12月1日導入」「東京ベイ 12/1」「名古屋 11/21」「甲子園浜 11/27」「伊奈 12/5」、/toptracer/ の一覧は仙台泉・茅ヶ崎・フクイ・帝塚山・福岡の5のみ＝この5施設はトップトレーサー→トラックマン レンジに入れ替わった。当サイトは5施設をトップトレーサー導入・利用無料として掲載中（件数・/equipment/toptracer・/feature/free-trace が動く）。GDO 側に新規4（EAGLEGOLFDrivingRange・kisyu・newonodagolfcenter・palmgreengodai）
 - ソース 73c2a4f ／ deploy a0ca3ae90c
+
+## 2026-12-21 16時 遅れ挽回（①）
+- スマートゴルフ: `/brand/smartgolf/` に BRAND_FACTS.smartgolf を新設（alt「スマートゴルフ」・titleWord「料金・」・titleTail・description・answer 8行・noStoreJump）。「スマートゴルフ」132・「smart golf」95（28日）が店舗頁（初台）に着地し、ブランド頁の title/h1 にカナ表記が無かったため。
+- 公式トップ（https://sma-gol.com/ 12/21 取得）: 🚨店舗数「グループ全体で226店舗展開」→**232**（page-official-tables の行も訂正）。プラン料金（〜表記）・FAQ は 11/15 と同じ。大森町駅前店の店舗頁は「入会金 無料キャンペーン実施中」※諸条件あり。
+- ⚠️ smartgolf.json の monthly_fee は「◯◯プラン 19,800円／…（税込）」の形で feeRange の正規表現（税込N円）に合わない＝fr null → title は titleTail。店舗頁（213）・/guide/golf-subscription・/lesson/beginner は不変（テキストの変わったページは /brand/smartgolf/ の1頁だけ）。
+- ⚠️ 公式 sitemap-0.xml に /shop/ の URL が無くなった（店舗の差分は取れていない＝店舗の追加は別の回で /shop/ 一覧から）。
+- deploy は _next と /brand/smartgolf/ のみ rsync・sitemap lastmod はこの頁だけ 12-21。precheck ✅（out・deploy）。
