@@ -1312,3 +1312,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 開業状態: STEPGOLF EXtra 青葉台・ステップゴルフプラス福山御幸店＝公式ニュース（2612171000・202612191000）で「グランドオープン：2027年1月7日（木）予定」・プレオープン〜12/28 → open=false（店舗ページは通常表示のまま）。**1/7 に営業中へ戻す**。川越駅前＝12/4 グランドオープン・延期告知なし → open=true。stepgolf.json・facilities.json を直接編集（build-facilities.py の再生成は GOLF NEXT 24 鶴瀬の slug が郵便番号に戻るので使わなかった）。
 - ⚠️ `collect_stepgolf.py` の NEWS 抽出は `/news/\d{10}` だけ＝12桁の記事ID（202612191000）を拾わない。
 - src fef2322 ／ deploy 4f231396c8。precheck 1,373頁 全OK。
+
+### 12/21 朝ルーチン（i8 名古屋名東の開業確認・GDO 由来 エースガーデンの公式照合）
+- **i8 名古屋名東**: 12/21 も公式 /nagoya-meito/ は「COMING SOON」「NEW OPEN 12月18日オープン」、/nagoya-meito/open/ も「2026年12月18日（金）にオープンします！」＝open=false・7件のまま。GOLFTEC の TCS リンク・hasOwnParking 118件・近隣コインパーキング約80件・阿武山飛距離は判断待ちで触っていない
+- **エースガーデン（toptracer-ace-garden・GDO 由来・fetched_at 10-15）**: 公式 acegarden-golf.jp のトップ・/information/（料金表は画像2枚 2026/08 アップ＝平日・土日祝）・/access/ を 12/21 に UA なし curl（全 200）。official-checks に追加: values.hours（平日 8:30～22:00・土日祝 7:00～22:00）・values.bays（GDO 由来の「※カッコ内は全打席数68」が壊れていた→68）・values.parking（店舗情報「駐車場：200台」）、quick に料金（施設使用料＋1かご 1,500円・2かご 2,250円・3〜6かご 3,000円・追加 750円／18〜22時 無制限 3,000円／学割 2時間 1,600円。税込・税抜の表記なし）・球数（平日55球／土日祝50球）・トップトレーサー無料。定休日は公式内で「年中無休」と「なし（1月1日、12月31日を除く）」が食い違うため書いていない
+- 反映: 駐車場あり 410→411・/data/ 1049→1050・八王子市 6→7。テキストの変わったページ 10 だけ sitemap lastmod 12-21（1373 URL）。rizapgolf/*/・404・sitemap は rsync 除外。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変
+- ⚠️ **判断待ち（報告のみ）**: GDO 導入練習場一覧（12/21・146件）からアコーディア・ガーデン 調布・東京ベイ・名古屋・甲子園浜・伊奈の5施設が外れ、GDO 詳細頁は /ttr/ へリダイレクト。アコーディア公式 /trackman/ の導入一覧に「調布 2026年12月1日導入」「東京ベイ 12/1」「名古屋 11/21」「甲子園浜 11/27」「伊奈 12/5」、/toptracer/ の一覧は仙台泉・茅ヶ崎・フクイ・帝塚山・福岡の5のみ＝この5施設はトップトレーサー→トラックマン レンジに入れ替わった。当サイトは5施設をトップトレーサー導入・利用無料として掲載中（件数・/equipment/toptracer・/feature/free-trace が動く）。GDO 側に新規4（EAGLEGOLFDrivingRange・kisyu・newonodagolfcenter・palmgreengodai）
+- ソース 73c2a4f ／ deploy a0ca3ae90c
