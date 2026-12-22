@@ -1326,3 +1326,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - ⚠️ smartgolf.json の monthly_fee は「◯◯プラン 19,800円／…（税込）」の形で feeRange の正規表現（税込N円）に合わない＝fr null → title は titleTail。店舗頁（213）・/guide/golf-subscription・/lesson/beginner は不変（テキストの変わったページは /brand/smartgolf/ の1頁だけ）。
 - ⚠️ 公式 sitemap-0.xml に /shop/ の URL が無くなった（店舗の差分は取れていない＝店舗の追加は別の回で /shop/ 一覧から）。
 - deploy は _next と /brand/smartgolf/ のみ rsync・sitemap lastmod はこの頁だけ 12-21。precheck ✅（out・deploy）。
+
+### 12/22 朝ルーチン（既定案：hasOwnParking「無料…」誤判定・近隣コインパーキングだけの JSON-LD／i8 名古屋名東の開業確認）
+- **hasOwnParking**: 12/21 宣言の既定案（回答なし）。`/^無/` が「無料駐車場あり」「無料4台」等にも当たり 118件を「駐車場なし」に数えていた → `/^無(?!料)/` に。118件の公式（source_url 103頁＋FiT24 公式 /qa/「全店舗無料駐車場を完備しております。」＋独立系5施設のトップ/アクセス頁）を 12/22 に UA なし curl（全 200）で照合＝**117件で自前（専用・共有・建物内）の駐車場の記載を確認**。CLUB19 山形宮町「無料でご利用いただける駐車場が目の前にあります」は店の駐車場と書いていないので false のまま（`/駐車場が目の前にあり/` を除外）。表示テキストは変えていない（北千住インドアゴルフは公式「駐車場3台完備」で「無料」の語は 12/22 の公式で見つからず＝表示の「無料駐車場3台」は既存値のまま）
+- **JSON-LD**: `lib/seo.tsx nearbyParkingOnly()` を新設。「近く・周辺・付近・近隣」の案内だけ（台数・専用駐車・共有・建物内・提携・契約・無料駐車場の記載なし。駐輪場の台数は数えない）の 80施設（Lounge Range 33・SWING24/7 30・マイゴル 11 ほか）は amenityFeature「駐車場あり」を出さない
+- 反映: /feature/parking/ 411→527（営業中のみ。i8 名東は open=false で数えない）・JSON-LD「駐車場あり」630→550。テキスト（JSON-LD 含む）の変わったページ 1045（facility 964＝近くの施設カードの駐車場表示を含む・area 65・brand 10・feature 4・トップ・/equipment/trackman）＝sitemap lastmod 12-22（1373 URL）。全ページ rsync（rizapgolf・404 もテキスト差分0を確認のうえ同期）。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変
+- **i8 名古屋名東**: 12/22 も /nagoya-meito/「COMING SOON」「12月18日オープン」・/open/「2026年12月18日（金）にオープンします！」＝open=false・7件のまま
+- ソース 63f4211 ／ deploy abcbda1842
