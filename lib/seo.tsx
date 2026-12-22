@@ -75,6 +75,16 @@ export function parkingDenied(p: string): boolean {
   return /店舗専用は無し/.test(p)
 }
 
+/** 駐車場欄が「近く・周辺のコインパーキング」の案内だけか（構造化データの「駐車場あり」を出さない。2026-12-22）
+ *  「近くにコインパーキング有」「店舗周辺にコインパーキングあり（非提携）」「付近に有料駐車場あり」など約80件。
+ *  台数・専用・共有・建物内・提携・契約・無料駐車場の記載があるもの（自前の駐車場＋満車時の案内）は外さない。
+ *  駐輪場の台数（「専用駐輪場3台」）は駐車場の記載に数えない */
+export function nearbyParkingOnly(p: string): boolean {
+  const q = p.replace(/(専用)?駐輪場[^、。\s]*/g, '')
+  if (!/近隣|近く|付近|周辺/.test(q)) return false
+  return !/\d+\s*台|[０-９]+台|専用駐車|共有|建物内|敷地内|併設|(?<!非)提携|契約|無料駐車場/.test(q)
+}
+
 /**
  * 施設の構造化データ。値が取れているものだけを出す。
  * openingHours は「24時間」のように営業時間が一意に確定するときだけ Mo-Su 00:00-23:59 にする。
@@ -85,7 +95,7 @@ export function facilityLd(f: Facility) {
     // 2026-12-07 営業終了（ended）の施設には営業時間・24時間営業を出さない
     f.open_24h && !f.ended ? '24時間営業' : null,
     f.private_room ? '個室あり' : null,
-    f.parking && !parkingDenied(f.parking) ? '駐車場あり' : null,
+    f.parking && !parkingDenied(f.parking) && !nearbyParkingOnly(f.parking) ? '駐車場あり' : null,
   ].filter(Boolean) as string[]
 
   return {
