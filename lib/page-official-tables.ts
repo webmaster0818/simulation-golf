@@ -994,7 +994,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
     groups: [
       {
         name: '店舗ごとの実施プラン（27店）',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: 'インドアゴルフ店舗別実施プラン', url: 'https://www.fit24.jp/information/indoorgolf_plan.html' }],
         rows: [
           { k: 'レギュラーのみ（9店）', v: '札幌北42条店・厚別東店・三郷店・川越店・南柏店・柏松ヶ崎店・西東京保谷町店・町田忠生店・調布店' },
@@ -1006,7 +1006,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '入会前の無料試打・見学',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [
           { label: '24時間セルフ試打のご予約受付中', url: 'https://www.fit24.jp/information/indoorgolf_selftrial.html' },
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
@@ -1019,8 +1019,26 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
         ],
       },
       {
+        name: 'スタッフ対応時間とノースタッフデー（スタッフ対応店舗）',
+        checked: '2026-12-23',
+        sources: [
+          { label: '各店舗ページ（例：つくば学園店）', url: 'https://www.fit24.jp/shop/indoorgolf_tsukubagakuen.html' },
+          { label: '24時間セルフ試打のご予約受付中', url: 'https://www.fit24.jp/information/indoorgolf_selftrial.html' },
+        ],
+        rows: [
+          { k: '10:00〜20:00（9店）', v: '札幌北42条・つくば学園・飯能・東川口・横浜北山田・横浜都岡・小田原蛍田・長野若槻・浜松萩丘' },
+          { k: '10:00〜21:00（1店）', v: '厚別東' },
+          { k: '11:00〜20:00（2店）', v: '大田千鳥・町田忠生' },
+          { k: '12:00〜20:00（2店）', v: '千葉都賀・船橋習志野' },
+          { k: '表示なし（2店）', v: '草加・厚木林。スタッフ対応店舗の一覧には入っていますが、店舗ページにスタッフ対応時間の表示がありません' },
+          { k: 'ノースタッフデー（終日スタッフ不在）', v: '札幌北42条＝日曜／船橋習志野＝水曜／長野若槻・飯能＝木曜／浜松萩丘＝金曜／小田原蛍田・大田千鳥＝土曜／横浜都岡＝水・土曜' },
+          { k: '見学・無料体験の受付', v: 'スタッフ対応時間の開始30分後から（店舗ページの注記）。電話サポート店舗（11店）は終日スタッフ不在で、Webで打席を予約するセルフ試打です' },
+          { k: '駐車場の補足', v: '大田千鳥店は無料駐車場のほか、タイムズの駐車場も最大3時間無料（店内で割引券を発行）' },
+        ],
+      },
+      {
         name: '打席の予約・入館・キャンセル',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
           { label: 'ご利用ルール・マナー（第11〜13条）', url: 'https://www.fit24.jp/information/fit24_rules.html' },
@@ -1035,7 +1053,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'オプション（月額）',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [
           { label: '南柏店の料金案内', url: 'https://www.fit24.jp/shop/indoorgolf_minamikashiwa.html' },
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
@@ -1049,7 +1067,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '利用前に確かめたい点（公式サイトの記載から）',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
           { label: 'ご利用ルール・マナー', url: 'https://www.fit24.jp/information/fit24_rules.html' },
@@ -1073,7 +1091,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
     groups: [
       {
         name: '無料体験の流れ',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: 'レッスン内容&料金', url: 'https://www.zero-fusion.com/price.html' }],
         rows: [
           { k: '①申し込み', v: '公式サイトの無料体験ボタンから簡単なプロフィールを入力し、予約システムで日時を予約します' },
@@ -1087,7 +1105,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '覚王山校（千種区）',
         slug: 'zero-fusion-kakuozan',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: '覚王山校', url: 'https://www.zero-fusion.com/kakuozan-school.html' }],
         rows: [
           { k: '所在地・車', v: '名古屋市千種区田代本通5-19-1（名古屋高速 四谷インターから車で1分）' },
@@ -1100,7 +1118,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '星ヶ丘校（名東区）',
         slug: 'zero-fusion-hoshigaoka',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: '星ヶ丘校', url: 'https://www.zero-fusion.com/hoshigaoka-school.html' }],
         rows: [
           { k: '所在地・車', v: '名古屋市名東区高針4-1305（名古屋高速 高針インターから車で5分・星ヶ丘から車で約7分）' },
@@ -1113,7 +1131,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '天白校（天白区・ゴルフコンフォート内）',
         slug: 'zero-fusion-tempaku',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: '天白校', url: 'https://www.zero-fusion.com/tenpaku-school.html' }],
         rows: [
           { k: '所在地', v: '名古屋市天白区中砂町549（ゴルフコンフォート内）' },
@@ -1125,18 +1143,19 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'ラウンドレッスン・イベント（会員限定）',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [{ label: 'イベント', url: 'https://www.zero-fusion.com/event.html' }],
         rows: [
           { k: 'アプローチ&バンカーレッスン', v: '芝・バンカーから打てる施設で開催。レッスン代は無料' },
           { k: 'パターレッスン', v: '名古屋港ゴルフ倶楽部（弥富市）の練習グリーンで開催。3,300円（コース利用料込み・税込）' },
           { k: '9ホールラウンドレッスン', v: 'レッスン代は無料。ラウンド代は鳴海カントリークラブ 4,500円〜8,000円・名古屋港ゴルフ倶楽部 4,490円〜6,990円・桑名国際ゴルフ倶楽部 平日5,000円/土日祝7,000円。進行の都合で9ホール未満になる場合があります' },
-          { k: '18ホールラウンドレッスン', v: 'コーチのプレー付き。レッスン代1組33,000円、コース料金は各自精算' },
+          { k: '18ホールラウンドレッスン', v: 'コーチのプレー付き。レッスン代1組33,000円（コーチのプレー代は人数割り）、コース料金は各自精算' },
+          { k: 'コース戦略勉強会', v: 'スクリーンにコースの映像を映して、コース戦略を講義形式で学ぶ会。レッスン代2,200円（税込）' },
         ],
       },
       {
         name: '申し込む前に確かめたい点（公式サイトの記載から）',
-        checked: '2026-12-13',
+        checked: '2026-12-23',
         sources: [
           { label: 'レッスン内容&料金', url: 'https://www.zero-fusion.com/price.html' },
           { label: '特定商取引法', url: 'https://www.zero-fusion.com/tokusyo.html' },
