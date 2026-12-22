@@ -24,6 +24,18 @@ export function generateStaticParams(): Params[] {
   return cities().map((c) => ({ pref: PREF_SLUG[c.pref], city: c.slug }))
 }
 
+/**
+ * 2026-12-22（16時遅れ挽回）ページ固有の title・h1 の後ろ。キーの無いページは従来どおり（テンプレートの文言は変えない）。
+ * 千代田区：「ゴルフ レッスン 千代田区」144表示/28日が店舗頁4つに割れていた → エリア頁にレッスン料金の表（page-official-tables）を置き、語を title・h1 に入れる
+ */
+const CITY_HEAD: Record<string, { title: string; h1: string; desc: string }> = {
+  'tokyo/chiyoda': {
+    title: 'のゴルフレッスン・シミュレーションゴルフ{n}施設｜レッスン料金を公式で比較',
+    h1: 'のシミュレーションゴルフ・ゴルフレッスン{n}施設',
+    desc: '千代田区のゴルフレッスンは水道橋ゴルフラボ 習い放題 月額税込17,600円・NGC神田道場 月4回16,500円・GolFair九段下 税込16,500円〜・ステップゴルフ有楽町 税込22,000円〜など（12月22日 公式確認）。シミュレーションゴルフ{n}施設も掲載。',
+  },
+}
+
 function find(prefSlug: string, citySlug: string) {
   const pref = SLUG_PREF[prefSlug]
   return cities().find((c) => c.pref === pref && c.slug === citySlug)
@@ -34,9 +46,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const c = find(pref, city)
   if (!c) return {}
   const n24 = c.items.filter((f) => f.open_24h).length
+  const head = CITY_HEAD[`${pref}/${city}`]
   return {
-    title: `${c.city}のシミュレーションゴルフ${c.items.length}施設｜インドアゴルフ・ゴルフシミュレーター`,
-    description:
+    title: head
+      ? `${c.city}${head.title.replace('{n}', String(c.items.length))}`
+      : `${c.city}のシミュレーションゴルフ${c.items.length}施設｜インドアゴルフ・ゴルフシミュレーター`,
+    description: head ? head.desc.replace('{n}', String(c.items.length)) :
       `${c.pref}${c.city}にあるシミュレーションゴルフ・インドアゴルフ${c.items.length}施設を、` +
       `公式サイトの情報で比較できます。${n24 > 0 ? `24時間営業は${n24}施設。` : ''}` +
       `打席数・個室の有無・駐車場・料金を、出典を明記して掲載しています。`,
@@ -83,7 +98,11 @@ export default async function CityPage({ params }: { params: Promise<Params> }) 
 
       <section className="hero">
         <div className="kicker">{citySlug}</div>
-        <h1>{c.city}のシミュレーションゴルフ{fs.length}施設</h1>
+        {CITY_HEAD[`${prefSlug}/${citySlug}`] ? (
+          <h1>{`${c.city}${CITY_HEAD[`${prefSlug}/${citySlug}`].h1.replace('{n}', String(fs.length))}`}</h1>
+        ) : (
+          <h1>{c.city}のシミュレーションゴルフ{fs.length}施設</h1>
+        )}
         <p className="lead">
           {c.pref}{c.city}で、公式サイトに施設情報が公開されているシミュレーションゴルフ施設をすべて掲載しています。
           「シミュレーションゴルフ」「インドアゴルフ」「ゴルフシミュレーター」は同様の施設を指す名称のため、本ページではまとめて掲載しています。

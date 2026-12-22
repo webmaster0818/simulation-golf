@@ -1333,3 +1333,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 反映: /feature/parking/ 411→527（営業中のみ。i8 名東は open=false で数えない）・JSON-LD「駐車場あり」630→550。テキスト（JSON-LD 含む）の変わったページ 1045（facility 964＝近くの施設カードの駐車場表示を含む・area 65・brand 10・feature 4・トップ・/equipment/trackman）＝sitemap lastmod 12-22（1373 URL）。全ページ rsync（rizapgolf・404 もテキスト差分0を確認のうえ同期）。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変
 - **i8 名古屋名東**: 12/22 も /nagoya-meito/「COMING SOON」「12月18日オープン」・/open/「2026年12月18日（金）にオープンします！」＝open=false・7件のまま
 - ソース 63f4211 ／ deploy abcbda1842
+
+## 2026-12-22 16時 遅れ挽回（①）
+- 千代田区: 「ゴルフ レッスン 千代田区」144表示/28日・12.1位・0クリックが店舗頁4つ（golftec-kanda 11.7・ngc 16.2・golftec-otemachi 21.7・yourgolfspace 4.0〔レッスンなし〕）に割れ、エリア頁は料金の答えなし → `/area/tokyo/chiyoda/` を主ページに。`lib/page-official-tables.ts` に 'area/tokyo/chiyoda'（レッスンを受けられる7施設＋YGS の公式値・12/22 確認。サンクチュアリ神保町の月会費は 12/8 の画像表の値と明記）
+- `app/area/[pref]/[city]/page.tsx` に CITY_HEAD（キーのあるページだけ title・h1・description を差し替え）。⚠️ h1 を1つのテンプレート文字列にすると他の市区町村44頁のマークアップ（テキストノードの分割）が変わる → キーの無いページは従来の JSX のまま分岐
+- ⚠️ 茅ヶ崎市など83市区町村が CITY_SLUG 未登録で市区町村ページが無い（citiesMissingSlug）。「ゴルフ レッスン 茅ヶ崎市」101表示は店舗頁に着地 → 判断待ち
+- deploy は _next と /area/tokyo/chiyoda/ のみ rsync・sitemap lastmod はこの頁だけ 12-22。precheck ✅（out・deploy）。計測 href 0→0（この頁）
