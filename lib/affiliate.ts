@@ -1,6 +1,7 @@
 // アフィリエイト（2026-11-27〜）。ASP 提供のコードのまま使う（クリックURLと計測画像は対で使う・文言は変えない）。
 // レントラックス（サイト 393472）・felmat（サイト 142071）の承認案件だけ。ほかのブランドは公式サイトへの通常リンクのまま。
-export type Affiliate = { href: string; label: string; pixel: string; asp: string }
+// pixel は計測画像。TCS のテキストリンクは計測画像なしで発行されるため省略可。
+export type Affiliate = { href: string; label: string; pixel?: string; asp: string }
 
 export const AFFILIATES: Record<string, Affiliate> = {
   // HYPERION（product 11160・テキスト1 → https://hyperion-golf.com/）
@@ -49,6 +50,19 @@ export const AFFILIATES: Record<string, Affiliate> = {
     label: '【室内で友人や家族とラウンドGOLFNEXT24】',
     pixel: 'https://www17.a8.net/0.gif?a8mat=4BIH3G+C4FNLU+56O0+60H7M',
     asp: 'a8',
+  },
+  // サンクチュアリゴルフ（A8 s00000015530001・体験レッスン受講＋入会・2026-12-20 承認・2026-12-23 設置）。横浜店・大宮店は NO_AFFILIATE_FACILITIES で除外のまま。
+  sanctuarygolf: {
+    href: 'https://px.a8.net/svt/ejp?a8mat=4BIQI9+FXDCQQ+3BTW+5YJRM',
+    label: '【サンクチュアリゴルフ】',
+    pixel: 'https://www12.a8.net/0.gif?a8mat=4BIQI9+FXDCQQ+3BTW+5YJRM',
+    asp: 'a8',
+  },
+  // GOLFTEC（TCSアフィリエイト GDT1・来店完了・2026-12-23 設置）。管理画面のテキストリンク原稿のまま（計測画像の発行なし）。計測URLは開いていない。
+  golftec: {
+    href: 'https://www.tcs-asp.net/alink?AC=C139536&LC=GDT1&SQ=25&isq=100',
+    label: 'ゴルフダイジェスト・オンライン',
+    asp: 'tcs',
   },
 }
 
