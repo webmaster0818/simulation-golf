@@ -1347,3 +1347,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **365ゴルフクラブひこね**: リンク先が別施設（TTOゴルフクラブ・愛知県稲沢市）の公式だった。GDO の詳細頁に公式サイト欄が無くなり、365 の公式（365golfclub.net）は長浜の2店だけ → official を null に（facilities.json・toptracer.json）
 - 全147施設の公式リンクの title を点検: 上の2件のほか、ゴルフヴィラ・ローランは運営会社の /roran/ が画像1枚に転送（据え置き）。取得不可: 名古屋アコーディア・イースタン・グランド・大垣（応答なし）、コスモ 503、芙蓉・グリーンヒル・横浜スパーク 403
 - 反映: 駐車場あり 527→532。テキストの変わったページ 21 だけ sitemap lastmod 12-23（1373 URL）。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変。ソース d950072 ／ deploy 43ba77c5a5
+
+### 2026-12-23（16時 遅れ挽回）DOOR TO GOLF 公式46店を照合
+- `collect_doortogolf.py` を /tmp に出力して現データと比較（data は上書きしていない。⚠️collector は青葉台・上小田井・伏石駅前を古いお知らせで open=false に戻すので、そのまま上書きしない）。
+- 🚨訂正: つくば梅園・豊田大林 ナイト4 税込6,600→8,800円、天六駅前 5プランを割引後の公式表示に（ライト 16,500→13,200円ほか）。ブランドの最安 6,600→7,700円（川之江 ナイト4）＝title/description は値の連動。早見表は掲載40店で再集計。
+- 未掲載（判断待ち・件数の連動が100頁を超えるため）: 大府・ENEOS利府街道岩切（12/15 オープン）、堺楠町（12/22）、平井（12/24）、弁天町（12/27）。ブランド頁の表に案内だけ入れた。十日市場は公式カードが 2027/1/18 に変更＝準備中のまま。
+- テキストの変わったページ 43（404 除く）だけ反映・sitemap lastmod 12-23。precheck ✅（out・deploy）・計測 href 126→126。src bae7b9c ／ deploy 20c0bb8ca8。`npx next build` 直接だと out/robots.txt が出ない → `node scripts/generate-sitemap.mjs` も実行する。
