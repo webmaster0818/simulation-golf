@@ -1339,3 +1339,11 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - `app/area/[pref]/[city]/page.tsx` に CITY_HEAD（キーのあるページだけ title・h1・description を差し替え）。⚠️ h1 を1つのテンプレート文字列にすると他の市区町村44頁のマークアップ（テキストノードの分割）が変わる → キーの無いページは従来の JSX のまま分岐
 - ⚠️ 茅ヶ崎市など83市区町村が CITY_SLUG 未登録で市区町村ページが無い（citiesMissingSlug）。「ゴルフ レッスン 茅ヶ崎市」101表示は店舗頁に着地 → 判断待ち
 - deploy は _next と /area/tokyo/chiyoda/ のみ rsync・sitemap lastmod はこの頁だけ 12-22。precheck ✅（out・deploy）。計測 href 0→0（この頁）
+
+### 12/23 朝ルーチン（i8 名古屋名東の開業確認・GDO 由来5施設の公式照合）
+- **i8 名古屋名東**: 12/23 も /nagoya-meito/「COMING SOON」「NEW OPEN 12月18日オープン」・/open/「2026年12月18日（金）にオープンします！」（WP 更新 12/9 のまま）＝open=false・7件のまま
+- **5施設を公式で照合**（12/23・UA なし curl 全 200）→ official-checks に早見表・営業時間・駐車場ほか: 泉北（senbokugolf.com /service/ の料金表画像 2026.10.1・/company/）／明舞（meimaigolfcenter.com）／久我山（kgc.ne.jp /biz_hour-html/・/accessmap/・/beginnersguide/）／フナボリ（funaborigolf.jp /about/・/access/・/service/）／サン神戸（sunkobe-golf.jp /price/・/about.html）。フナボリの平日早朝営業は公式内で「平日」と「金曜日」（各頁下部）が食い違う＝quick_note に明記
+- 🚨 **泉北の「公式サイトを見る」が無関係の記事サイトに飛んでいた**: GDO 記載の senbokugolf.jp は別メディア「ゴルフNOW」になっている。公式は senbokugolf.com（2026/4/30 リニューアル・住所/電話一致）。OfficialCheck に `official`（リンク先の差し替え）と values の `bays_num` を追加
+- **365ゴルフクラブひこね**: リンク先が別施設（TTOゴルフクラブ・愛知県稲沢市）の公式だった。GDO の詳細頁に公式サイト欄が無くなり、365 の公式（365golfclub.net）は長浜の2店だけ → official を null に（facilities.json・toptracer.json）
+- 全147施設の公式リンクの title を点検: 上の2件のほか、ゴルフヴィラ・ローランは運営会社の /roran/ が画像1枚に転送（据え置き）。取得不可: 名古屋アコーディア・イースタン・グランド・大垣（応答なし）、コスモ 503、芙蓉・グリーンヒル・横浜スパーク 403
+- 反映: 駐車場あり 527→532。テキストの変わったページ 21 だけ sitemap lastmod 12-23（1373 URL）。precheck ✅（out・deploy）。計測 href felmat 64/a8 48/rentracks 14 不変。ソース d950072 ／ deploy 43ba77c5a5
