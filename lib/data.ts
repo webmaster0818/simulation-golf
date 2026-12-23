@@ -56,8 +56,10 @@ export type Facility = {
 export type OfficialCheck = {
   checked: string
   url: string
-  values?: Partial<Pick<Facility, 'tel' | 'hours' | 'closed' | 'bays' | 'access' | 'parking' | 'usage_fee'>>
+  values?: Partial<Pick<Facility, 'tel' | 'hours' | 'closed' | 'bays' | 'bays_num' | 'access' | 'parking' | 'usage_fee'>>
   corrections?: string[]
+  /** 2026-12-23 公式サイトのURLが出典（GDO 一覧）の記載から変わった施設。「公式サイトを見る」のリンク先を差し替える */
+  official?: string
   quick?: { k: string; v: string }[]
   quick_note?: string
   /** 2026-11-13 施設名＋地名＋料金の title（施設名の検索で着地する練習場など、ある施設だけ）。「｜SIM GOLF SEARCH」は layout が付ける */
@@ -80,7 +82,7 @@ const CHECKS = officialChecks as unknown as Record<string, OfficialCheck>
 export const FACILITIES: Facility[] = (raw as { facilities: Facility[] }).facilities.map((f) => {
   const c = CHECKS[f.slug]
   return c && typeof c === 'object' && 'checked' in c
-    ? { ...f, ...(c.values ?? {}), official_check: c, ...(c.ended ? { ended: c.ended } : {}), ...(c.endedText ? { endedText: c.endedText } : {}) }
+    ? { ...f, ...(c.values ?? {}), official_check: c, ...(c.official ? { official: c.official } : {}), ...(c.ended ? { ended: c.ended } : {}), ...(c.endedText ? { endedText: c.endedText } : {}) }
     : f
 })
 /** 施設に専用・提携の駐車場があるか。カードの「駐車場」と条件ページで同じ判定を使う。
