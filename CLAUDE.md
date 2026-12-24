@@ -1353,3 +1353,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 🚨訂正: つくば梅園・豊田大林 ナイト4 税込6,600→8,800円、天六駅前 5プランを割引後の公式表示に（ライト 16,500→13,200円ほか）。ブランドの最安 6,600→7,700円（川之江 ナイト4）＝title/description は値の連動。早見表は掲載40店で再集計。
 - 未掲載（判断待ち・件数の連動が100頁を超えるため）: 大府・ENEOS利府街道岩切（12/15 オープン）、堺楠町（12/22）、平井（12/24）、弁天町（12/27）。ブランド頁の表に案内だけ入れた。十日市場は公式カードが 2027/1/18 に変更＝準備中のまま。
 - テキストの変わったページ 43（404 除く）だけ反映・sitemap lastmod 12-23。precheck ✅（out・deploy）・計測 href 126→126。src bae7b9c ／ deploy 20c0bb8ca8。`npx next build` 直接だと out/robots.txt が出ない → `node scripts/generate-sitemap.mjs` も実行する。
+
+### 12/24 朝ルーチン（GSC 急落の調査・GDO 由来2施設の公式照合）
+- **GSC 表示の急落（12/14〜）**: 技術事故なし（robots・noindex・canonical・title・ページ数・sitemap・URL 検査18本すべて正常）。下落の始まりは PT 12/14 で、全頁「PR」帯（12/15 17:23 JST＝PT 12/15）より前。Google の December 2026 core update（12/2〜12/18）と時期が重なるが原因は未確定。記録は workspace の growth/golf-gsc-drop-20261224.md
+- ⚠️ sitemap の lastmod: `generate-sitemap.mjs` は全頁に今日の日付を書く。12/20 12:06（本文の変更1頁）と 12/23 19:37（34頁）は 1,373頁が一括で当日になっていた。deploy 前に、deploy 側の sitemap を元に本文の変わった頁だけ書き換えること
+- **葉山インターサイド（toptracer-hayama-interside）**: 公式 /price・/facility・/access・/lesson・/news/1726 を 12/24 に curl（全 200）。🚨電話番号は GDO の 046-878-7575 ではなく公式 046-878-8755 → values.tel で差し替え。打席利用料は 10/1 改定後の 250円
+- **香芝ダイナミック（toptracer-kashiba）**: 公式トップ・/service/・/facility/・/school/・/faq/。打席数は公式「1、2階全60打席」（GDO は 30（70））→ bays_num 30→60。体験レッスンは公式内で 2,200円と 3,000円が食い違う＝quick_note に明記。駐車場は公式に記載が見つからず書いていない
+- 反映: 駐車場あり 532→533。変わった21頁だけ sitemap lastmod 12-24（1373 URL）。precheck ✅（out・deploy）・heading-lint 0。計測 href felmat 64/a8 70/rentracks 14 不変。ソース 60ae34c ／ deploy 6bcb33aa63
