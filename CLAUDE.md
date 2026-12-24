@@ -1360,3 +1360,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **葉山インターサイド（toptracer-hayama-interside）**: 公式 /price・/facility・/access・/lesson・/news/1726 を 12/24 に curl（全 200）。🚨電話番号は GDO の 046-878-7575 ではなく公式 046-878-8755 → values.tel で差し替え。打席利用料は 10/1 改定後の 250円
 - **香芝ダイナミック（toptracer-kashiba）**: 公式トップ・/service/・/facility/・/school/・/faq/。打席数は公式「1、2階全60打席」（GDO は 30（70））→ bays_num 30→60。体験レッスンは公式内で 2,200円と 3,000円が食い違う＝quick_note に明記。駐車場は公式に記載が見つからず書いていない
 - 反映: 駐車場あり 532→533。変わった21頁だけ sitemap lastmod 12-24（1373 URL）。precheck ✅（out・deploy）・heading-lint 0。計測 href felmat 64/a8 70/rentracks 14 不変。ソース 60ae34c ／ deploy 6bcb33aa63
+
+## 2026-12-24 12時 成長ルーチン（①）
+- **GOLFTEC**: `/brand/golftec/` に BRAND_FACTS.golftec（answer・faq・noFeeNote を新設）と OFFICIAL_TABLES['brand/golftec']（レッスンパック6・ゲームプラン5・年末感謝祭・解約）。title はカナ表記を足しただけ。5/15/52回とゲームプランは公式 /info/price260507.html（5/7 改定）の値。全11店の店舗頁は掲載と一致。⚠️ **1/4 以降に年末感謝祭（〜12/29）と年末年始の休業の行を外す**（brand-facts の answer・official-tables の groups）。TCS の規約が未確認のため口コミの節なし
+- **マイゴル**: 公式96店の店舗トップ・料金頁を取り直し。🚨 店舗数 92→96（営業中89）、最安 4,400→4,180円（ららぽーと横浜 月1回）、24時間でない店に宮崎台・那覇。title と /guide/golf-subscription/ は値の連動。⚠️ 判断待ち: 掲載データの月会費が古い5店（蕨・東村山駅前・笹塚・深井・茨木市駅前）＝施設頁は未修正、ブランド頁の表の行で案内。未掲載3店（ららぽーと横浜・ヨークタウン仙台小松島・ドン・キホーテ西宮）と開業済み2店（竹の塚 12/19・横浜藤が丘 12/12）の open 切り替え
+- ⚠️ **inthegolf.com の robots.txt は ClaudeBot を拒否**（Cloudflare の管理 robots）＝照合していない・頁は変更なし
+- 変わった3頁だけ rsync・sitemap lastmod 12-24。precheck ✅（out・deploy）。計測 a href felmat 32/a8 70/rentracks 7/tcs 12 不変。ソース 314f121 ／ deploy 12d462332c
