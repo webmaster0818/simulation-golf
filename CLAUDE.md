@@ -1366,3 +1366,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **マイゴル**: 公式96店の店舗トップ・料金頁を取り直し。🚨 店舗数 92→96（営業中89）、最安 4,400→4,180円（ららぽーと横浜 月1回）、24時間でない店に宮崎台・那覇。title と /guide/golf-subscription/ は値の連動。5店の月会費も同日に施設データを訂正（蕨 14,300→16,300・18,480→20,480／東村山駅前 リミテッド 13,200→12,100／笹塚 9,900→11,000・19,800→22,000／茨木市駅前 12,100→13,200／深井は料金頁 13,200 と店舗トップ 12,100 が食い違うため併記。7頁・src d3ac907／deploy 5ef02f1514）。⚠️ 1/6 以降の判断待ち: 未掲載3店（ららぽーと横浜・ヨークタウン仙台小松島・ドン・キホーテ西宮）と開業済み2店（竹の塚 12/19・横浜藤が丘 12/12）の open 切り替え
 - ⚠️ **inthegolf.com の robots.txt は ClaudeBot を拒否**（Cloudflare の管理 robots）＝照合していない・頁は変更なし
 - 変わった3頁だけ rsync・sitemap lastmod 12-24。precheck ✅（out・deploy）。計測 a href felmat 32/a8 70/rentracks 7/tcs 12 不変。ソース 314f121 ／ deploy 12d462332c
+
+## 2026-12-24 16時 遅れ挽回ルーチン（①）
+- **MIRA GOLF（ミラゴルフ）**: `/brand/miragolf/` に BRAND_FACTS.miragolf を新設（料金・打席料・無料レッスン・予約・左打ち・費用の例）。「ミラゴルフ」141表示/28日・8.3位なのに title にカナも料金も無かった。公式 golf.mirafitness.jp（FAQ・店舗26）と掲載26店の店舗頁（shop.mirafitness.jp/detail/）を 12/24 に取得＝月会費・入会金・打席料は26店すべて掲載と一致（打席料無料は半田花園・フレスポ犬山上野SC・一宮両郷の3店）。title は feeFixed から「月会費 税込5,478円〜」（デイゴルフ会員）。`/guide/golf-subscription/` は miragolf の行だけ連動
+- ⚠️ deploy の 404.html は out と違う（deploy 側の title「ページが見つかりません」が正）＝ out から上書きしない
+- 変わった2頁と _next/static だけ反映・sitemap lastmod 2行。precheck ✅
