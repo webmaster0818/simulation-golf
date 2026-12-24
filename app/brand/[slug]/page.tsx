@@ -10,7 +10,7 @@ import {
 } from '../../../lib/data'
 import FacilityCard from '../../../components/FacilityCard'
 import OfficialTables from '../../../components/OfficialTables'
-import { JsonLd, breadcrumb, itemListLd } from '../../../lib/seo'
+import { JsonLd, breadcrumb, itemListLd, faqLd } from '../../../lib/seo'
 import { BRAND_FACTS, brandLabel, feeRange, yen } from '../../../lib/brand-facts'
 
 type Params = { slug: string }
@@ -112,6 +112,7 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
       { name: b.name, url: `/brand/${slug}/` },
     ]),
     itemListLd(`${b.name}の店舗一覧`, fs.map((f) => `/facility/${f.slug}/`)),
+    ...(fact?.faq ? [faqLd(fact.faq)] : []),
   ]
   return (
     <main className="wrap">
@@ -252,7 +253,8 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
           </tbody>
         </table>
       </div>
-      {!b.has.monthlyFee && (
+      {!b.has.monthlyFee && fact?.noFeeNote && <div className="nodata">{fact.noFeeNote}</div>}
+      {!b.has.monthlyFee && !fact?.noFeeNote && (
         <div className="nodata">
           {b.name}は、公式サイトの店舗ページに店舗ごとの料金を掲載していません。
           当サイトでは推測による金額の掲載は行っていないため、料金欄は「公式サイトに記載なし」と表示しています。
@@ -301,6 +303,17 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
           </p>
         </div>
       ))}
+
+      {fact?.faq && (
+        <>
+          <h2>{label}のよくある質問</h2>
+          <dl className="spec">
+            {fact.faq.map((x) => (
+              <div key={x.q}><dt>{x.q}</dt><dd>{x.a}</dd></div>
+            ))}
+          </dl>
+        </>
+      )}
 
       <h2>ほかのブランド</h2>
       <div className="chips">
