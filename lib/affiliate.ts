@@ -69,6 +69,10 @@ export const AFFILIATES: Record<string, Affiliate> = {
 // 広告主の規定で広告リンクを出さない施設（施設 slug）。サンクチュアリゴルフ（もしも 7769）は横浜店・大宮店が掲載不可（12/13 撤去後も、再設置時の誤掲載防止のため残す）。
 export const NO_AFFILIATE_FACILITIES = new Set(['sanctuarygolf-yokohama-sakuragicho', 'sanctuarygolf-omiya'])
 
+// 施設頁の「公式サイトを見る」ボタンを出さないブランド（広告リンクと並ぶと送客が分散するため）。
+// GOLFTEC：2026-12-24 TCS 山崎様の指摘 → MediaXAI「不要。削除して」。出典欄の公式URLは情報の根拠なので残す。他ブランドへは指示なしに広げない。
+export const HIDE_OFFICIAL_BUTTON_BRANDS = new Set(['golftec'])
+
 // 広告リンクを外したブランドの、公式サイトへの通常リンク（ブランド頁に出す。施設頁は各店の「公式サイトを見る」がある）。
 // URL は 2026-12-13 に UA なし curl で 200 を確認した公式トップ。
 export const BRAND_OFFICIAL_LINKS: Record<string, { href: string; label: string }> = {

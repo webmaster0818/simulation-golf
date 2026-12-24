@@ -1371,3 +1371,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - **MIRA GOLF（ミラゴルフ）**: `/brand/miragolf/` に BRAND_FACTS.miragolf を新設（料金・打席料・無料レッスン・予約・左打ち・費用の例）。「ミラゴルフ」141表示/28日・8.3位なのに title にカナも料金も無かった。公式 golf.mirafitness.jp（FAQ・店舗26）と掲載26店の店舗頁（shop.mirafitness.jp/detail/）を 12/24 に取得＝月会費・入会金・打席料は26店すべて掲載と一致（打席料無料は半田花園・フレスポ犬山上野SC・一宮両郷の3店）。title は feeFixed から「月会費 税込5,478円〜」（デイゴルフ会員）。`/guide/golf-subscription/` は miragolf の行だけ連動
 - ⚠️ deploy の 404.html は out と違う（deploy 側の title「ページが見つかりません」が正）＝ out から上書きしない
 - 変わった2頁と _next/static だけ反映・sitemap lastmod 2行。precheck ✅
+
+## 2026-12-24 夜 GOLFTEC 11店の「公式サイトを見る」ボタンを削除（MediaXAI）
+- TCS 山崎様が「アフィリエイトでない公式リンクは不要では」と指摘 → MediaXAI「不要。削除して」。`lib/affiliate.ts` の `HIDE_OFFICIAL_BUTTON_BRANDS`（golftec のみ）で施設頁のボタンを非表示。広告リンク・「地図で見る」・出典欄の公式URL・写真の出典は残した
+- 広告リンクのある他ブランドの施設頁にも同じボタンがある＝指示があるまで広げない
+- 本文の変わった11頁と _next/static だけ反映・sitemap lastmod 11行

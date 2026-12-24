@@ -8,7 +8,7 @@ import {
 } from '../../../lib/data'
 import FacilityCard from '../../../components/FacilityCard'
 import AffiliateCta from '../../../components/AffiliateCta'
-import { affiliateFor, NO_AFFILIATE_FACILITIES } from '../../../lib/affiliate'
+import { affiliateFor, HIDE_OFFICIAL_BUTTON_BRANDS, NO_AFFILIATE_FACILITIES } from '../../../lib/affiliate'
 import { BRAND_FACTS, brandLabel, feeRange, yen } from '../../../lib/brand-facts'
 import lessonFeeDefer from '../../../data/lesson-fee-defer.json'
 
@@ -298,7 +298,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
       )}
 
       <p>
-        {f.official && (
+        {f.official && !HIDE_OFFICIAL_BUTTON_BRANDS.has(f.brand_slug ?? '') && (
           <a className="official" href={f.official} target="_blank" rel="noopener noreferrer">
             公式サイトを見る
           </a>
