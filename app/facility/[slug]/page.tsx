@@ -141,7 +141,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
         </p>
       )}
 
-      {!f.open && (
+      {!f.open && !f.official_check?.notice && (
         <div className="verdict">
           <span className="tag">Notice</span>
           <p style={{ marginBottom: 0 }}>

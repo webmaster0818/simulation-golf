@@ -317,14 +317,14 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "fee_source_url": "https://lounge-range.com/shirokane-takanawa/price/",
    "equipment": "GOLFZON TWOVISION",
    "open": true,
    "since": "2023.03.18",
    "official": "https://lounge-range.com/shirokane-takanawa/",
    "source_url": "https://lounge-range.com/shirokane-takanawa/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",
@@ -344,14 +344,14 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場なし・店舗周辺にコインパーキングあり",
-   "monthly_fee": "5,500円〜35,200円（税込・全9プラン）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "fee_source_url": "https://lounge-range.com/mita-isarago/price/",
    "equipment": "GC Quad",
    "open": true,
    "since": "2023.05.28",
    "official": "https://lounge-range.com/mita-isarago/",
    "source_url": "https://lounge-range.com/mita-isarago/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",
@@ -398,14 +398,14 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "fee_source_url": "https://lounge-range.com/shirokane-takanawa2/price/",
    "equipment": "GOLFZON TWOVISION",
    "open": true,
    "since": "2024.09.14",
    "official": "https://lounge-range.com/shirokane-takanawa2/",
    "source_url": "https://lounge-range.com/shirokane-takanawa2/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",
@@ -452,14 +452,14 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全10プラン・レギュラー 41,800円）",
    "fee_source_url": "https://lounge-range.com/shirokane-takanawa3/price/",
    "equipment": "GARMIN Approach R50",
    "open": true,
    "since": "2025.08.04",
    "official": "https://lounge-range.com/shirokane-takanawa3/",
    "source_url": "https://lounge-range.com/shirokane-takanawa3/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",
@@ -884,14 +884,14 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "店舗周辺にコインパーキングあり",
-   "monthly_fee": "5,500円〜110,000円（税込・全13プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "fee_source_url": "https://lounge-range.com/meguro-aobadai/price/",
    "equipment": "SDR Golf Simulator",
    "open": true,
    "since": "2023.09.09",
    "official": "https://lounge-range.com/meguro-aobadai/",
    "source_url": "https://lounge-range.com/meguro-aobadai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",
@@ -1640,14 +1640,14 @@
    "bays_num": null,
    "private_room": true,
    "parking": "近隣コインパーキングをご利用お願いします。",
-   "monthly_fee": "5,500円〜55,000円（税込・全9プラン・レギュラー 41,800円）",
+   "monthly_fee": "4,400円〜27,500円（税込・全10プラン・レギュラー 27,500円）",
    "fee_source_url": "https://lounge-range.com/sendai/price/",
    "equipment": "GOLFZON T2 VISION PLUS",
    "open": true,
    "since": "2023.04.08",
    "official": "https://lounge-range.com/sendai/",
    "source_url": "https://lounge-range.com/sendai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "brand": "Lounge Range",

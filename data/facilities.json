@@ -1553,12 +1553,12 @@
    "bays_num": 1,
    "private_room": false,
    "parking": "1台駐車可能",
-   "monthly_fee": "アドバンス 22,500円／スタンダード 16,500円／デイタイム 13,200円／ベーシック 11,780円／ライト 7,600円（月額・税込）／入会金 11,000円（税込）・ほかに法人プランあり",
+   "monthly_fee": "アドバンス 22,500円（期間限定 19,500円）／スタンダード 16,500円／デイタイム 13,200円／ベーシック 11,780円／ライト 7,600円（月額・税込）／入会金 11,000円（税込）・ほかに法人プランあり",
    "equipment": "OK ON GOLF",
    "open": true,
    "official": null,
    "source_url": "https://golfeed24.com/store/chibadera//",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -1955,12 +1955,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "無料駐車場6台完備",
-   "monthly_fee": "プレミアム 32,600円／スタンダード 16,500円／デイタイム 13,200円／ミッドナイト 9,900円／ベーシック 11,780円／ライト 7,600円／レフティスタンダード 18,500円／レフティベーシック 15,400円（月額・税込）／入会金 11,000円（税込）・ほかに法人プランあり",
+   "monthly_fee": "プレミアム 32,600円／スタンダード 16,500円／デイタイム 13,200円／ミッドナイト 9,900円／ベーシック 11,800円／ライト 7,600円／レフティスタンダード 18,500円／レフティベーシック 15,400円（月額・税込）／入会金 11,000円（プレミアムは22,000円・税込）・ほかに法人プランあり",
    "equipment": "OK ON GOLF Type-D",
    "open": true,
    "official": null,
    "source_url": "https://golfeed24.com/store/toyonaka//",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -15790,12 +15790,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "equipment": "GOLFZON TWOVISION",
    "open": true,
    "official": "https://lounge-range.com/shirokane-takanawa/",
    "source_url": "https://lounge-range.com/shirokane-takanawa/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -15815,12 +15815,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場なし・店舗周辺にコインパーキングあり",
-   "monthly_fee": "5,500円〜35,200円（税込・全9プラン）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "equipment": "GC Quad",
    "open": true,
    "official": "https://lounge-range.com/mita-isarago/",
    "source_url": "https://lounge-range.com/mita-isarago/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -15865,12 +15865,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "equipment": "GOLFZON TWOVISION",
    "open": true,
    "official": "https://lounge-range.com/shirokane-takanawa2/",
    "source_url": "https://lounge-range.com/shirokane-takanawa2/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -15915,12 +15915,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "専用駐車場無し(店舗周辺にコインパーキング有)",
-   "monthly_fee": "5,500円〜55,000円（税込・全7プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全10プラン・レギュラー 41,800円）",
    "equipment": "GARMIN Approach R50",
    "open": true,
    "official": "https://lounge-range.com/shirokane-takanawa3/",
    "source_url": "https://lounge-range.com/shirokane-takanawa3/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -16315,12 +16315,12 @@
    "bays_num": 1,
    "private_room": true,
    "parking": "店舗周辺にコインパーキングあり",
-   "monthly_fee": "5,500円〜110,000円（税込・全13プラン・レギュラー 41,800円）",
+   "monthly_fee": "5,500円〜55,000円（税込・全11プラン・レギュラー 41,800円）",
    "equipment": "SDR Golf Simulator",
    "open": true,
    "official": "https://lounge-range.com/meguro-aobadai/",
    "source_url": "https://lounge-range.com/meguro-aobadai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
@@ -17015,12 +17015,12 @@
    "bays_num": null,
    "private_room": true,
    "parking": "近隣コインパーキングをご利用お願いします。",
-   "monthly_fee": "5,500円〜55,000円（税込・全9プラン・レギュラー 41,800円）",
+   "monthly_fee": "4,400円〜27,500円（税込・全10プラン・レギュラー 27,500円）",
    "equipment": "GOLFZON T2 VISION PLUS",
    "open": true,
    "official": "https://lounge-range.com/sendai/",
    "source_url": "https://lounge-range.com/sendai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-25"
   },
   {
    "segment": "indoor",
