@@ -2,8 +2,8 @@
  "generated_at": "2026-10-15",
  "source": "GDO トップトレーサー・レンジ 練習場一覧",
  "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/",
- "note": "掲載時は施設ごとに source_url と fetched_at を必ず併記する。",
- "count": 147,
+ "note": "掲載時は施設ごとに source_url と fetched_at を必ず併記する。 2026-12-25: アコーディア5施設（調布・東京ベイ・名古屋・甲子園浜・伊奈）はトラックマン レンジに入れ替わり independents.json へ移動。",
+ "count": 142,
  "facilities": [
   {
    "slug": "365golfclub-azai",
@@ -111,23 +111,6 @@
    "distance_yard": 180
   },
   {
-   "slug": "accordia-garden-chofu",
-   "name": "アコーディア・ガーデン調布",
-   "address": "東京都調布市飛田給3-1-1",
-   "tel": "042-487-0821",
-   "distance": "230ヤード",
-   "ttr_fee": "無料",
-   "ttr_bays": "88",
-   "official": "https://www.accordiagolf.com/practice/chofu/",
-   "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/accordia-garden-chofu.html",
-   "fetched_at": "2026-10-15",
-   "pref": "東京都",
-   "city": "調布市",
-   "ttr_free": true,
-   "ttr_bays_num": 88,
-   "distance_yard": 230
-  },
-  {
    "slug": "accordia-garden-fukui",
    "name": "アコーディア・ガーデンフクイ",
    "address": "福井県坂井市丸岡町高柳1-1",
@@ -143,24 +126,6 @@
    "city": "坂井市",
    "ttr_free": true,
    "ttr_bays_num": null,
-   "distance_yard": 230
-  },
-  {
-   "slug": "accordia-garden-nagoya",
-   "name": "アコーディア・ガーデン名古屋",
-   "address": "愛知県名古屋市南区豊田5-14-22",
-   "tel": "052-691-5700",
-   "distance": "230ヤード",
-   "ttr_fee": "無料",
-   "ttr_bays": "89",
-   "official": "https://sp.agweb.cc/range/nagoya/",
-   "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/accordia-garden-nagoya.html",
-   "fetched_at": "2026-10-15",
-   "zip": "457-0841",
-   "pref": "愛知県",
-   "city": "名古屋市",
-   "ttr_free": true,
-   "ttr_bays_num": 89,
    "distance_yard": 230
   },
   {
@@ -200,23 +165,6 @@
    "distance_yard": 250
   },
   {
-   "slug": "accordia-garden-tokyobay",
-   "name": "アコーディア・ガーデン東京ベイ",
-   "address": "東京都大田区大森東3-28-1",
-   "tel": "03-3298-5211",
-   "distance": "130ヤード",
-   "ttr_fee": "無料",
-   "ttr_bays": "62（一般打席60、個室打席2）",
-   "official": "https://www.ag-tokyobay.com/",
-   "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/accordia-garden-tokyobay.html",
-   "fetched_at": "2026-10-15",
-   "pref": "東京都",
-   "city": "大田区",
-   "ttr_free": true,
-   "ttr_bays_num": 62,
-   "distance_yard": 130
-  },
-  {
    "slug": "accordiagardenfukuoka",
    "name": "アコーディア・ガーデン福岡",
    "address": "福岡県福岡市西区拾六町高崎1152-1",
@@ -232,23 +180,6 @@
    "ttr_free": true,
    "ttr_bays_num": null,
    "distance_yard": 200
-  },
-  {
-   "slug": "accordiagolfkoshienhama",
-   "name": "アコーディア・ガーデン甲子園浜",
-   "address": "兵庫県西宮市甲子園浜1-7-2",
-   "tel": "0798-48-8688",
-   "distance": "230yd",
-   "ttr_fee": "無料",
-   "ttr_bays": "137",
-   "official": "https://www.accordiagolf.com/practice/koshienhama/",
-   "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/accordiagolfkoshienhama.html",
-   "fetched_at": "2026-10-15",
-   "pref": "兵庫県",
-   "city": "西宮市",
-   "ttr_free": true,
-   "ttr_bays_num": 137,
-   "distance_yard": 230
   },
   {
    "slug": "ace-garden",
@@ -811,23 +742,6 @@
    "ttr_free": true,
    "ttr_bays_num": 55,
    "distance_yard": 210
-  },
-  {
-   "slug": "golfplazaina",
-   "name": "アコーディア・ガーデン伊奈",
-   "address": "埼玉県北足立郡伊奈町小室10333-2",
-   "tel": "048-721-1234",
-   "distance": "300ヤード",
-   "ttr_fee": "無料",
-   "ttr_bays": "※カッコ内は全打席数 100（106）",
-   "official": "https://www.next-golf.jp/gp_ina/",
-   "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/golfplazaina.html",
-   "fetched_at": "2026-10-15",
-   "pref": "埼玉県",
-   "city": "北足立郡伊奈町",
-   "ttr_free": true,
-   "ttr_bays_num": null,
-   "distance_yard": 300
   },
   {
    "slug": "golfrangek2",

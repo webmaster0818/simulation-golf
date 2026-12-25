@@ -176,7 +176,7 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
         <>
           <h2>弾道計測を導入した練習場（{range.length}件）</h2>
           <p>
-            屋外の打ちっぱなし練習場のうち、打球を計測して軌跡を画面に表示する設備（トップトレーサー・レンジ）を導入している施設です。
+            屋外の打ちっぱなし練習場のうち、打球を計測して軌跡を画面に表示する設備（トップトレーサー・レンジ{range.some((f) => f.equipment?.startsWith('トラックマン レンジ')) ? '、トラックマン レンジ' : ''}）を導入している施設です。
             屋内施設とは利用環境が異なるため、分けて掲載しています。
             {range.filter((f) => f.usage_fee === '無料').length > 0 && (
               <>

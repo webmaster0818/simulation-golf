@@ -1376,3 +1376,10 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - TCS 山崎様が「アフィリエイトでない公式リンクは不要では」と指摘 → MediaXAI「不要。削除して」。`lib/affiliate.ts` の `HIDE_OFFICIAL_BUTTON_BRANDS`（golftec のみ）で施設頁のボタンを非表示。広告リンク・「地図で見る」・出典欄の公式URL・写真の出典は残した
 - 広告リンクのある他ブランドの施設頁にも同じボタンがある＝指示があるまで広げない
 - 本文の変わった11頁と _next/static だけ反映・sitemap lastmod 11行
+
+## 2026-12-25 朝ルーチン（既定案：アコーディア5施設をトラックマン レンジに）
+- 公式を 12/25 に curl（robots 許可・全 200）: accordiagolf.com /trackman/ の導入一覧に 名古屋 11/21・甲子園浜 11/27・東京ベイ 12/1・調布 12/1・伊奈 12/5、/toptracer/ の一覧は 仙台泉・茅ヶ崎・フクイ・帝塚山・福岡 の5のみ。各施設の公式トップにも「TRACKMAN RANGE 導入しました！」
+- 5施設の equipment を「トラックマン レンジ（TRACKMAN RANGE・◯月◯日導入）」に。計測の利用料は公式の料金頁に記載が無いので「無料」（GDO のトップトレーサーの値）を外した。出典を GDO（詳細頁は中身が空）→公式に。営業時間・アクセス・定休日・郵便番号は公式の記載。伊奈の打席「100（106）」→106打席。公式リンク：名古屋 sp.agweb.cc（応答なし）・伊奈 next-golf.jp（別の記事サイトになっている）→ accordiagolf.com/practice/
+- 件数: トップトレーサー 147→142・トラックマン 68→73・計測無料 139→134。slug（toptracer-…）と頁は残す。元データは toptracer.json から independents.json へ移動。meta description は打席数が落ちないよう official-checks の description で固定
+- 変わった25頁＋_next だけ反映・sitemap lastmod 25行（1373 URL）。precheck ✅（out・deploy）・計測 href 不変。deploy 05420c8971
+- 未対応（GSC 観測中のため触っていない）: /area/yamagata/・/area/miyazaki/ の「（トップトレーサー・レンジ）を導入」の文は、トラックマンの施設（セルヴァンゴルフヒル・SUN POWER GOLF）も含む。甲子園浜・名古屋は公式に個室打席1の記載あり（/feature/private-room/ に未反映）

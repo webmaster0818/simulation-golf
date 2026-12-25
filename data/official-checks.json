@@ -5577,5 +5577,30 @@
     ],
     "quick_note": "料金（税込）・営業時間は公式の「営業時間・料金」、打席数は公式トップページの施設案内の記載です。GDO の一覧では打席数を70と案内しています。体験レッスンの料金は公式サイト内で2,200円（スクール）と3,000円（よくあるご質問）の記載があるため、お申し込み前に施設へご確認ください。",
     "description": "香芝ダイナミックゴルフ（奈良県香芝市平野）の営業時間は平日9:00～23:00・土日祝7:00～23:00。2時間打ち放題はゲスト平日2,800円・土日祝3,300円（施設使用料込み・税込）。全60打席・220ヤード。2026年12月24日に公式で確認。"
+  },
+  "toptracer-accordia-garden-chofu": {
+    "checked": "2026-12-25",
+    "url": "https://www.accordiagolf.com/practice/chofu/",
+    "description": "アコーディア・ガーデン調布（東京都調布市飛田給3-1-1）の基本情報。打席 88。公式サイトの掲載内容をもとに掲載しています。"
+  },
+  "toptracer-accordia-garden-tokyobay": {
+    "checked": "2026-12-25",
+    "url": "https://www.ag-tokyobay.com/",
+    "description": "アコーディア・ガーデン東京ベイ（東京都大田区大森東3-28-1）の基本情報。打席 62（一般打席60、個室打席2）。公式サイトの掲載内容をもとに掲載しています。"
+  },
+  "toptracer-accordia-garden-nagoya": {
+    "checked": "2026-12-25",
+    "url": "https://www.accordiagolf.com/practice/nagoya/",
+    "description": "アコーディア・ガーデン名古屋（愛知県名古屋市南区豊田5-14-22）の基本情報。打席 89。公式サイトの掲載内容をもとに掲載しています。"
+  },
+  "toptracer-accordiagolfkoshienhama": {
+    "checked": "2026-12-25",
+    "url": "https://www.accordiagolf.com/practice/koshienhama/",
+    "description": "アコーディア・ガーデン甲子園浜（兵庫県西宮市甲子園浜1-7-2）の基本情報。打席 137。公式サイトの掲載内容をもとに掲載しています。"
+  },
+  "toptracer-golfplazaina": {
+    "checked": "2026-12-25",
+    "url": "https://www.accordiagolf.com/practice/ina/",
+    "description": "アコーディア・ガーデン伊奈（埼玉県北足立郡伊奈町小室10333-2）の基本情報。打席 106。公式サイトの掲載内容をもとに掲載しています。"
   }
 }
