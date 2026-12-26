@@ -30198,14 +30198,14 @@
    "bays_num": null,
    "private_room": null,
    "parking": null,
-   "monthly_fee": "月会費・年会費なし。レッスン回数券（1回30分）7回 60,200円（6ヶ月）／14回 112,000円（6ヶ月）／28回 207,200円（1年）／56回 375,200円（1年6ヶ月）（税抜）",
+   "monthly_fee": "月会費・年会費なし。レッスン回数券（1回30分）7回 66,220円（6ヶ月）／14回 123,200円（6ヶ月）／28回 227,920円（1年）／56回 412,720円（1年6ヶ月）（税込）。初回スイングdock（目安60分）8,800円・セルフプラクティス 1回3,500円（税込）",
    "usage_fee": null,
    "equipment": "GCQuad（全打席）",
    "distance_yard": null,
    "open": true,
    "official": "http://golf-guts.co.jp/",
    "source_url": "http://golf-guts.co.jp/",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-26"
   },
   {
    "segment": "indoor",

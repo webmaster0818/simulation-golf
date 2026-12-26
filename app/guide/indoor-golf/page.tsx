@@ -56,6 +56,46 @@ const RANGE = ROWS.find((r) => r.seg === 'range')!
 const IN_ALL = INDOOR.n + LESSON.n
 const TT = OPEN_FACILITIES.filter((f) => f.segment === 'range' && f.equipment === 'トップトレーサー・レンジ').length
 
+// 2026-12-26（16時 遅れ挽回）「インドアゴルフ」で出ているのに料金の答えが無かった。各公式ページを 12/26 に開いて確認した金額だけ（税込）
+const FEES_CHECKED = '2026年12月26日'
+const FEES: { how: string; items: { name: string; href: string; fee: string; src: string }[] }[] = [
+  {
+    how: '回数を決めて自分で練習（月額）',
+    items: [
+      { name: 'SMART GOLF', href: '/brand/smartgolf/', fee: '月1回 4,400円〜・月2回 8,800円〜・月3回 13,200円〜（1コマ60分）', src: 'https://sma-gol.com/' },
+      { name: 'Your Golf Space（水道橋）', href: '/facility/yourgolfspace-suidobashi/', fee: '月5回 18,000円（1コマ90分）', src: 'https://yourgolfspace.jp/' },
+    ],
+  },
+  {
+    how: '通い放題で自分で練習（月額）',
+    items: [
+      { name: 'ラハゴルフ24 武蔵新城店', href: '/facility/lahagolf24-musashishinjo/', fee: '13,200円', src: 'https://laha-golf24.com/list/musashishinjo/' },
+      { name: 'SWING24/7 パルテ青葉台店', href: '/facility/swing247-aobadai/', fee: '13,200円（1日1コマ60分）', src: 'https://swing24-aobadai.com/' },
+      { name: 'SMART GOLF', href: '/brand/smartgolf/', fee: '19,800円〜', src: 'https://sma-gol.com/' },
+      { name: 'Your Golf Space（水道橋）', href: '/facility/yourgolfspace-suidobashi/', fee: '25,000円', src: 'https://yourgolfspace.jp/' },
+    ],
+  },
+  {
+    how: 'コーチのいるスクールに通い放題（月額）',
+    items: [
+      { name: 'ステップゴルフ', href: '/brand/stepgolf/', fee: '5,478円〜。入会時に初回コース料金 32,780円〜', src: 'https://www.stepgolf.co.jp/system' },
+    ],
+  },
+  {
+    how: 'マンツーマンレッスンの回数券',
+    items: [
+      { name: 'GOLF GUTS（恵比寿）', href: '/facility/golf-guts-ebisu/', fee: '30分×7回 66,220円', src: 'http://golf-guts.co.jp/' },
+      { name: 'ゴルフテック', href: '/brand/golftec/', fee: '10回 110,000円', src: 'https://golftec.golfdigest.co.jp/price/' },
+    ],
+  },
+  {
+    how: '会員にならずに1回だけ',
+    items: [
+      { name: 'Your Golf Space（水道橋）', href: '/facility/yourgolfspace-suidobashi/', fee: 'ビジター利用 1回 6,500円', src: 'https://yourgolfspace.jp/' },
+    ],
+  },
+]
+
 export const metadata: Metadata = {
   title: `インドアゴルフとは｜3つの形と掲載${OPEN_FACILITIES.length.toLocaleString()}施設の設備の集計`,
   description:
@@ -76,6 +116,10 @@ export default function IndoorGolfGuide() {
     {
       q: 'インドアゴルフとシミュレーションゴルフは違うものですか。',
       a: '明確な使い分けの定義はありません。屋内の打席で弾道計測器・シミュレーターを使う施設は、どちらの名前でも呼ばれています。当サイトでは両方を同じ施設として掲載しています。',
+    },
+    {
+      q: 'インドアゴルフの料金はいくらですか。',
+      a: '通い方で変わります。公式サイトの金額の例では、SMART GOLFの回数プランが月1回 税込4,400円〜、ラハゴルフ24 武蔵新城店の通い放題が月額 税込13,200円、ステップゴルフのスクールが月額 税込5,478円〜です（2026年12月26日に確認）。入会金などが別にかかる施設があります。',
     },
     {
       q: 'インドアゴルフは24時間使えますか。',
@@ -112,6 +156,35 @@ export default function IndoorGolfGuide() {
           以下の件数は、当サイトが各施設の公式ページから集めた掲載データ（{asof}）を形態別に集計したものです。
         </p>
       </section>
+
+      <h2>インドアゴルフの料金の例（公式サイトの金額）</h2>
+      <p>
+        自分で練習する施設は、月1回の回数プランが4,400円から、通い放題は13,200円〜25,000円の例があります。
+        コーチのいるスクールの通い放題は月額5,478円からの例があり、入会時の費用が別にかかります。
+      </p>
+      <div className="tablewrap">
+        <table>
+          <thead><tr><th>通い方</th><th>施設と料金（税込）</th></tr></thead>
+          <tbody>
+            {FEES.map((g) => (
+              <tr key={g.how}>
+                <td>{g.how}</td>
+                <td>
+                  {g.items.map((x) => (
+                    <div key={x.name}>
+                      <Link href={x.href}>{x.name}</Link>：{x.fee}（<a href={x.src} target="_blank" rel="noopener noreferrer">公式</a>）
+                    </div>
+                  ))}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="source">
+        {FEES_CHECKED}に各公式サイトで確認した金額で、全施設の平均や相場ではありません。「〜」は公式の最低料金の表記で、店舗によって異なります。
+        入会金などが別にかかる施設があります。ほかのブランドの月会費は<Link href="/guide/golf-subscription/">月額定額の施設の月会費</Link>にまとめています。
+      </p>
 
       <h2>インドアゴルフ施設の3つの形</h2>
       <dl className="spec">
