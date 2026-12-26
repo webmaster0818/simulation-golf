@@ -114,7 +114,7 @@
    "tel": "03-6240-7979",
    "hours": "店舗営業 24時間営業 レッスンタイム ［コーチ定休日］ 火・水曜日 ［平日］ 14:00～22:00 ［休憩］ 17:00～17:50 ［土日祝］ 9:00～19:00 ［休憩］ 14:00～14:50",
    "open_24h": false,
-   "monthly_fee": "・平日デイプラン 5,980円〜(税込6,578円〜)",
+   "monthly_fee": "・平日デイプラン 7,980円〜(税込8,778円〜)",
    "closed": "コーチ定休日：火・水曜日",
    "parking": null,
    "bays": null,
@@ -128,7 +128,7 @@
    "open": true,
    "official": "https://www.stepgolf.co.jp/store/ayase_top",
    "source_url": "https://www.stepgolf.co.jp/store/ayase_top",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-26",
    "field_notes": {
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）"
    }
@@ -336,7 +336,7 @@
    "tel": "042-319-1573",
    "hours": "店舗営業 10:00～20:00 レッスンタイム ［コーチ定休日］ 火・水曜日 ［平日］ 12:00～20:00 ［休憩］ 15:00～15:50 ［土日祝］ 10:00～20:00 ［休憩］ 14:00～14:50",
    "open_24h": false,
-   "monthly_fee": "・平日デイプラン 6,980円〜(税込7,678円〜)",
+   "monthly_fee": "・平日デイプラン 8,980円〜(税込9,878円〜)",
    "closed": "コーチ定休日：火・水曜日",
    "parking": "駐車場(提携含む）",
    "bays": null,
@@ -351,7 +351,7 @@
    "open": true,
    "official": "https://www.stepgolf.co.jp/store/fuchu_top",
    "source_url": "https://www.stepgolf.co.jp/store/fuchu_top",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-26",
    "field_notes": {
     "parking": "https://www.stepgolf.co.jp/store/fuchu_top 店名の下のタグ「駐車場(提携含む）」／店舗情報の住所・アクセス欄",
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）"
@@ -4743,7 +4743,7 @@
    "tel": "03-3709-5550",
    "hours": "店舗営業 24時間営業 レッスンタイム ［コーチ定休日］ 火・水曜日 ［平日］ 14:00～22:00 ［休憩］ 17:00～17:50 ［土日祝］ 9:00～19:00 ［休憩］ 14:00～14:50",
    "open_24h": false,
-   "monthly_fee": "・平日デイプラン 5,980円〜(税込6,578円〜)",
+   "monthly_fee": "・平日デイプラン 7,980円〜(税込8,778円〜)",
    "closed": "コーチ定休日：火・水曜日",
    "parking": null,
    "bays": null,
@@ -4757,7 +4757,7 @@
    "open": true,
    "official": "https://www.stepgolf.co.jp/store/yoga_top",
    "source_url": "https://www.stepgolf.co.jp/store/yoga_top",
-   "fetched_at": "2026-10-16",
+   "fetched_at": "2026-12-26",
    "field_notes": {
     "closed": "店舗ページの店舗情報「※コーチ定休日：」（レッスンタイム以外はセルフ営業）"
    }
