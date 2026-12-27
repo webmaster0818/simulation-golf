@@ -49,6 +49,8 @@ export type Facility = {
   official: string | null
   source_url: string
   fetched_at: string
+  /** 料金だけを fetched_at より後に公式で確認し直した日。ある施設だけ */
+  fee_checked?: string
   /** 施設の公式サイトを人が開いて確認した値（data/official-checks.json）。ある施設だけ */
   official_check?: OfficialCheck
 }

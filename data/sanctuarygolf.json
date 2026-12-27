@@ -19,13 +19,13 @@
    "bays_num": 15,
    "private_room": null,
    "parking": null,
-   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）／レンジ会員［デイ］8,900円（税込9,790円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）／レンジ会員［デイ］8,900円（税込9,790円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees-ikebukuro（料金表画像 ikebukuro_fees.jpg・画像を目で読んで転記・通常価格の列）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/ikebukuro",
    "source_url": "https://www.sanctuarygolf.jp/ikebukuro",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -44,13 +44,14 @@
    "bays_num": 13,
    "private_room": null,
    "parking": "※駐車場のご用意はございません。近隣に数多くございますコインパーキングをご利用下さい。",
-   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees（料金表画像 part04.jpg・画像を目で読んで転記・通常価格の列。池袋/川崎/川越の料金ページの「その他の店の料金はこちら」の先）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/roppongi",
    "source_url": "https://www.sanctuarygolf.jp/roppongi",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-10-16",
+   "fee_checked": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -69,13 +70,14 @@
    "bays_num": null,
    "private_room": null,
    "parking": "※駐車場のご用意はございません。近隣に数多くございますコインパーキングをご利用下さい。",
-   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees（料金表画像 part04.jpg・画像を目で読んで転記・通常価格の列。池袋/川崎/川越の料金ページの「その他の店の料金はこちら」の先）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/ginza-yurakucho",
    "source_url": "https://www.sanctuarygolf.jp/ginza-yurakucho",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-10-16",
+   "fee_checked": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -94,13 +96,13 @@
    "bays_num": null,
    "private_room": null,
    "parking": null,
-   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）／ナイトレンジ会員 女性7,900円（税込8,690円）・男性9,000円（税込9,900円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）／ナイトレンジ会員 女性7,900円（税込8,690円）・男性9,000円（税込9,900円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees（料金表画像 part04.jpg・画像を目で読んで転記・通常価格の列。池袋/川崎/川越の料金ページの「その他の店の料金はこちら」の先）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/shinjuku",
    "source_url": "https://www.sanctuarygolf.jp/shinjuku",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -119,13 +121,13 @@
    "bays_num": null,
    "private_room": null,
    "parking": null,
-   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 女性19,900円（税込21,890円）・男性24,900円（税込27,390円）／デイタイム会員 女性15,900円（税込17,490円）・男性20,900円（税込22,990円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees（料金表画像 part04.jpg・画像を目で読んで転記・通常価格の列。池袋/川崎/川越の料金ページの「その他の店の料金はこちら」の先）",
    "equipment": "TRACKMAN",
    "open": true,
    "official": "https://www.sanctuarygolf.jp/shinjuku-nishiguchi",
    "source_url": "https://www.sanctuarygolf.jp/shinjuku-nishiguchi",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -144,13 +146,13 @@
    "bays_num": null,
    "private_room": null,
    "parking": "大型市営駐車場あり",
-   "monthly_fee": "フルタイム会員 女性15,900円（税込17,490円）・男性18,900円（税込20,790円）／デイタイム会員 女性11,900円（税込13,090円）・男性14,900円（税込16,390円）（入会金は公式の川越店の料金ページで10,000円（税込11,000円）、レンジ＆スクールの料金表〔川越〕で20,000円（税込22,000円）と表記が分かれています）",
+   "monthly_fee": "フルタイム会員 女性15,900円（税込17,490円）・男性18,900円（税込20,790円）／デイタイム会員 女性11,900円（税込13,090円）・男性14,900円（税込16,390円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://range.sanctuarygolf.jp/fees/（「川越」タブの料金表画像 kawagoe_pricetable-1024x882.png・画像を目で読んで転記。https://www.sanctuarygolf.jp/fees-kawagoe のフルタイムと同額）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/kawagoe",
    "source_url": "https://www.sanctuarygolf.jp/kawagoe",
-   "fetched_at": "2026-12-08"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -169,13 +171,13 @@
    "bays_num": 11,
    "private_room": null,
    "parking": null,
-   "monthly_fee": "フルタイム会員 17,900円（税込19,690円）／デイタイム会員 13,900円（税込15,290円）／レンジ会員 フルタイム10,900円（税込11,990円）・デイタイム8,400円（税込9,240円）・ナイトタイム7,900円（税込8,690円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 17,900円（税込19,690円）／デイタイム会員 13,900円（税込15,290円）／レンジ会員 フルタイム10,900円（税込11,990円）・デイタイム8,400円（税込9,240円）・ナイトタイム7,900円（税込8,690円）（入会金20,000円（税込22,000円）別途）",
    "monthly_fee_source": "https://www.sanctuarygolf.jp/fees-kawasaki（料金表画像 pricetable_kawasaki.jpg・画像を目で読んで転記・通常価格の列）",
    "equipment": null,
    "open": true,
    "official": "https://www.sanctuarygolf.jp/kawasaki",
    "source_url": "https://www.sanctuarygolf.jp/kawasaki",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -194,13 +196,13 @@
    "bays_num": 9,
    "private_room": null,
    "parking": "屋根付き無料地下駐車場20台完備！※うち専用3台",
-   "monthly_fee": "フルタイム会員 男性18,900円（税込20,790円）・女性15,900円（税込17,490円）・キッズ9,800円（税込10,780円）／デイタイム会員 男性14,900円（税込16,390円）・女性11,900円（税込13,090円）／レンジ会員 9,900円（税込10,890円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 男性18,900円（税込20,790円）・女性15,900円（税込17,490円）・キッズ9,800円（税込10,780円）／デイタイム会員 男性14,900円（税込16,390円）・女性11,900円（税込13,090円）／レンジ会員 9,900円（税込10,890円）（入会金は公式の料金表で10,000円（税込11,000円）、同じ料金ページのキャンペーン表の定価で税込22,000円と表記が分かれています）",
    "monthly_fee_source": "https://range.sanctuarygolf.jp/fees/（「葛西」タブの料金表画像 img1-1-1024x999.jpg・画像を目で読んで転記）",
    "equipment": null,
    "open": true,
    "official": "https://range.sanctuarygolf.jp/locations/kasai/",
    "source_url": "https://range.sanctuarygolf.jp/locations/kasai/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",
@@ -219,13 +221,13 @@
    "bays_num": 8,
    "private_room": null,
    "parking": "※駐車場のご用意はございません。 近隣のコインパーキングをご利用ください。",
-   "monthly_fee": "フルタイム会員 男性21,900円（税込24,090円）・女性17,900円（税込19,690円）・キッズ10,800円（税込11,880円）／デイタイム会員 男性17,900円（税込19,690円）・女性13,900円（税込15,290円）／レンジ会員 11,900円（税込13,090円）（入会金10,000円（税込11,000円）別途）",
+   "monthly_fee": "フルタイム会員 男性21,900円（税込24,090円）・女性17,900円（税込19,690円）・キッズ10,800円（税込11,880円）／デイタイム会員 男性17,900円（税込19,690円）・女性13,900円（税込15,290円）／レンジ会員 11,900円（税込13,090円）（入会金は公式の料金表で10,000円（税込11,000円）、同じ料金ページのキャンペーン表の定価で税込22,000円と表記が分かれています）",
    "monthly_fee_source": "https://range.sanctuarygolf.jp/fees/（「戸越銀座」タブの料金表画像 pricetable-1024x999.jpg・画像を目で読んで転記）",
    "equipment": "ゴルフランドシミュレーター",
    "open": true,
    "official": "https://range.sanctuarygolf.jp/locations/togoshi-ginza/",
    "source_url": "https://range.sanctuarygolf.jp/locations/togoshi-ginza/",
-   "fetched_at": "2026-10-16"
+   "fetched_at": "2026-12-27"
   },
   {
    "brand": "サンクチュアリゴルフ",

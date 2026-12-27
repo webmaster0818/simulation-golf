@@ -240,7 +240,9 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
                      （/price/ でデイはコメントアウト・レンジ会員なし）＝共通注記が当たらないので外す */
                   v={f.brand_slug === 'zengolf' && f.slug !== 'zengolf-eifukucho'
                     ? `${f.monthly_fee}（レッスン会員・全日の料金。レンジ会員などほかの会員区分は公式サイトの料金表をご確認ください）`
-                    : f.monthly_fee}
+                    : f.fee_checked
+                      ? `${f.monthly_fee}（料金は${asOf(f.fee_checked)}）`
+                      : f.monthly_fee}
                 />
                 {f.usage_fee && <Row k="弾道計測の利用料" v={f.usage_fee} />}
               </>

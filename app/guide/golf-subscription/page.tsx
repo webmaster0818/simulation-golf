@@ -101,7 +101,7 @@ function Table({ list }: { list: Row[] }) {
                   ? <span className="source">全店舗の公式の料金ページを集計（{asOf(r.answerChecked)}）</span>
                   : r.fixed
                   ? <span className="source">各店舗の公式の料金表を集計した値</span>
-                  : <span className="source">例：<Link href={`/facility/${r.example.slug}/`}>{r.example.name}</Link>（{asOf(r.example.fetched_at)}）</span>}
+                  : <span className="source">例：<Link href={`/facility/${r.example.slug}/`}>{r.example.name}</Link>（{asOf(r.example.fee_checked ?? r.example.fetched_at)}）</span>}
               </td>
               <td className="num">{r.modeN ? `${r.modeN}／${r.withFee}` : '—'}</td>
               <td className="num">{r.h24}</td>
