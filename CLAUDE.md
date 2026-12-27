@@ -1427,7 +1427,7 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 変わった18頁だけ反映・sitemap lastmod 18行。precheck ✅（out・deploy）。計測 href 230→230
 
 ## 2026-12-27 12時 成長ルーチン（①）
-- 施設42頁を公式の店舗頁と照合（ステップゴルフ10・DOOR TO GOLF 5・SMART GOLF 14 は料金がすべて一致）。食い違いのあった16頁だけ `data/official-checks.json` で訂正（マイゴル越谷は facilities.json と mygol.json の月会費）。連動して変わった一覧7頁も反映＝計23頁
+- 施設42頁を公式の店舗頁と照合（ステップゴルフ10・DOOR TO GOLF 5・SMART GOLF 14 は料金がすべて一致）。食い違い・公式だけの案内があった15頁だけ `data/official-checks.json` で訂正（マイゴル越谷は facilities.json と mygol.json の月会費）。連動して変わった一覧8頁も反映＝計23頁
 - **ZEN GOLF センター北**: 土日祝 7:00〜18:00 → 公式 7:00〜21:00。🚨 公式は12/27 時点で全店の電話番号が 050-5445-6622 に統一されており、掲載60店のうち多くが旧番号のまま。レッスン時間・定休日の差も約10店（未対応・判断待ち）
 - **SMART GOLF** 鶴舞駅前大須通（12/14 GRAND OPEN）・日暮里中央通り（12/9 PRE OPEN・12/23 グランドオープン予定）は `open: false` のまま notice で案内（1/6 以降に切り替え判断）
 - **オハヨーゴルフガーデン**: 公式URL kabayagg.com → ohayogg.com（10/1 に事業名称変更）。営業時間を追加。公式の駐車場 160台、加藤農園の駐車場（店舗情報 12台・トップ 14台で食い違い）は「駐車場あり」の件数が動くため未反映
