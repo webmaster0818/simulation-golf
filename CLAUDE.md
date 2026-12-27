@@ -1419,3 +1419,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - マイゴル横浜藤が丘は公式「12月12日（土）OPEN！！」→ notice（open=false のまま）。GOLFTEC 残り8店に年末年始の休業。ラハ武蔵新城・SWING24/7 青葉台に公式だけにある項目
 - `/area/tokyo/katsushika/` に掲載4店の料金表、`/guide/indoor-golf/` に料金の例（FEES）を追加。YGS は JS 描画なので Chrome の --dump-dom で読む
 - 🔁 外す日: ラハ武蔵新城のキャンペーン＝1/1 以降／SELA・GOLFTEC の年末年始＝1/7 以降
+
+## 2026-12-27 朝ルーチン（既定案：365ゴルフクラブひこね を公式リンクなしで残す）
+- **ひこね**: GDO の一覧（12/27・200）には掲載が残り、公式（365golfclub.net）は「長浜市に２店舗の練習場を運営」＝ひこねの記載なし → `official: null` のまま残し、notice と description を official-checks に。打席数 62（GDO）を facilities.json・toptracer.json に追加。駐車場 60台は GDO 練習場ガイドの値で、件数（547）が動くため入れていない
+- 公式リンクの無い GDO 由来5施設（ひこね・グリーン・ヒル神畑・ライズゴルフレンジ・スカイゴルフ・曽我川）は、リード文「すべて公式サイトに掲載」が事実と違ったので page.tsx の `gdoOnly` で「GDO の練習場一覧に掲載されている内容」「出典に記載なし」に分けた（ほかの施設頁の出力は不変）
+- **あざい店・ながはま店**を公式（トップ・/blank-3・/blank-2。料金表は画像・2022.8.27〜の表示・税込/税別の表記なし）で照合し早見表を追加。あざいの個室打席は早見表だけ（private_room は件数が動くため変えていない）。ながはまの距離は公式の写真説明 180Y と GDO 200Y が食い違う＝quick_note に明記
+- 変わった18頁だけ反映・sitemap lastmod 18行。precheck ✅（out・deploy）。計測 href 230→230

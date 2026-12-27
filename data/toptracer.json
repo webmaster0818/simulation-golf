@@ -30,14 +30,14 @@
    "tel": "0749‐23‐0753",
    "distance": "200ヤード",
    "ttr_fee": "無料",
-   "ttr_bays": null,
+   "ttr_bays": "62",
    "official": null,
    "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/365golfclub-hikone.html",
-   "fetched_at": "2026-10-15",
+   "fetched_at": "2026-12-27",
    "pref": "滋賀県",
    "city": "彦根市",
    "ttr_free": true,
-   "ttr_bays_num": null,
+   "ttr_bays_num": 62,
    "distance_yard": 200
   },
   {

@@ -40,11 +40,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 const jpDate = (d: string) => { const [y, m, day] = d.split('-'); return `${y}年${Number(m)}月${Number(day)}日` }
 
 /** 値が無いときは推測せず、無いと書く */
-function Row({ k, v }: { k: string; v: string | null | undefined }) {
+function Row({ k, v, none = '公式サイトに記載なし' }: { k: string; v: string | null | undefined; none?: string }) {
   return (
     <div>
       <dt>{k}</dt>
-      {v ? <dd>{v}</dd> : <dd className="none">公式サイトに記載なし</dd>}
+      {v ? <dd>{v}</dd> : <dd className="none">{none}</dd>}
     </div>
   )
 }
@@ -92,6 +92,9 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
     : null
 
   // 構造化データ。住所が取れているものだけ出す（不完全なデータを機械に渡さない）。
+  // 2026-12-27 公式サイトを確認できていない GDO 由来の練習場（5施設）。「すべて公式サイトの内容」とは書けないので文を分ける
+  const gdoOnly = !f.official && f.source_url.startsWith('https://www.golfdigest.co.jp/')
+  const none = gdoOnly ? '出典に記載なし' : undefined
   const ld = [facilityLd(f), breadcrumb(facilityCrumbs(f))]
 
   return (
@@ -120,7 +123,12 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
           {f.brand ?? 'Driving range with ball tracing'}
         </div>
         <h1>{f.name}</h1>
-        <p className="lead">
+        {gdoOnly
+          ? <p className="lead">
+              {f.pref}{city && city !== f.pref ? city : ''}にある弾道計測を導入した練習場です。
+              以下の情報は、GDO（ゴルフダイジェスト・オンライン）の練習場一覧に掲載されている内容です（{asOf(f.fetched_at)}）。
+            </p>
+          : <p className="lead">
           {f.pref}
           {city && city !== f.pref ? city : ''}{f.ended ? 'にあった' : 'にある'}
           {f.segment === 'indoor'
@@ -129,7 +137,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
               ? 'インドアゴルフスクール'
               : '弾道計測を導入した練習場'}です。
           以下の情報は、すべて公式サイトに掲載されている内容です（{asOf(f.fetched_at)}）。
-        </p>
+        </p>}
         {f.brand_slug && f.brand && <div className="g-brand-hero-shot"><BrandShot slug={f.brand_slug} name={f.brand} /></div>}
       </section>
 
@@ -208,12 +216,12 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
             v={`出典の表記は「${f.address_as_published}」です。浜松市は2024年1月に行政区を再編したため、市の町字名対応表にもとづき現在の区名で掲載しています（郵便番号・町名・番地に変更はありません）。`}
           />
         )}
-        <Row k="アクセス" v={f.access} />
-        <Row k="電話番号" v={f.tel} />
-        <Row k="営業時間" v={f.hours} />
-        <Row k="定休日" v={f.closed} />
-        <Row k="打席・個室" v={f.bays} />
-        <Row k="駐車場" v={f.parking} />
+        <Row k="アクセス" v={f.access} none={none} />
+        <Row k="電話番号" v={f.tel} none={none} />
+        <Row k="営業時間" v={f.hours} none={none} />
+        <Row k="定休日" v={f.closed} none={none} />
+        <Row k="打席・個室" v={f.bays} none={none} />
+        <Row k="駐車場" v={f.parking} none={none} />
         {/* 都度払いの屋内施設（盛岡のゴルフィン等）は月会費が無く利用料だけ。
             月会費欄だけ見て「料金を公開していません」と出していた（2026-10-03）。両方の欄を出す */}
         {f.segment === 'indoor'
@@ -236,7 +244,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
                 />
                 {f.usage_fee && <Row k="弾道計測の利用料" v={f.usage_fee} />}
               </>
-            : <Row k="弾道計測の利用料" v={f.usage_fee} />}
+            : <Row k="弾道計測の利用料" v={f.usage_fee} none={none} />}
         {f.segment !== 'range' && f.equipment && (
           <Row k="計測機器" v={f.equipment} />
         )}

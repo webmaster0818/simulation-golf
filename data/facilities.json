@@ -4416,8 +4416,8 @@
    "hours": null,
    "open_24h": null,
    "closed": null,
-   "bays": null,
-   "bays_num": null,
+   "bays": "62",
+   "bays_num": 62,
    "private_room": null,
    "parking": null,
    "monthly_fee": null,
@@ -4427,7 +4427,7 @@
    "open": true,
    "official": null,
    "source_url": "https://www.golfdigest.co.jp/ttr/rangelist/detail/365golfclub-hikone.html",
-   "fetched_at": "2026-10-15"
+   "fetched_at": "2026-12-27"
   },
   {
    "segment": "range",
