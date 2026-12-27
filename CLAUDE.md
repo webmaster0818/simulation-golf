@@ -1446,3 +1446,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - `/area/tokyo/taito/` に掲載10施設の料金比較（`lib/page-official-tables.ts`）と固有の title・h1（`CITY_HEAD`）。役割＝エリア頁は区内の料金比較、ステップゴルフ御徒町店の頁は店の料金と時間。相互にリンク
 - ⚠️ stepgolf.co.jp の店舗頁は、テキスト化で style/script を削ると営業時間が落ちる店がある（日暮里）。生の HTML で「コーチ定休日」を探す
 - 変わった21頁だけ反映・件数の変更なし・計測 href 160→160
+
+### 2026-12-27 16時 その2（表示があるのに早見表の無い施設9頁）
+- 早見表・description を新設（`data/official-checks.json`）: GOLF NEXT 24 住道、SMART GOLF 宇都宮陽東・中野・三田、IGC 野々市、MIRA 甲府荒川、JIN-golf 品川、DOOR TO GOLF 舎人、チキンゴルフ 天美。既存の料金はすべて公式と一致。ステップゴルフ木更津請西・北久里浜は早見表あり・一致で変更なし
+- ⚠️ jin-golf.com/plan/ は HTML コメントの中に古い料金（12回 211,200円ほか・10周年割引）が残る。表示中の料金は画像 plan260113.jpg だけ
+- 🔁 外す日: MIRA 甲府荒川の年末年始の notice＝1/4 以降／JIN-golf のキャンペーン＝2/1 以降／GOLF NEXT 24 住道のキャンペーン（入会金の行と description）＝3/1 以降
