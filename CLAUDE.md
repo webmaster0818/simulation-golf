@@ -1451,3 +1451,8 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 早見表・description を新設（`data/official-checks.json`）: GOLF NEXT 24 住道、SMART GOLF 宇都宮陽東・中野・三田、IGC 野々市、MIRA 甲府荒川、JIN-golf 品川、DOOR TO GOLF 舎人、チキンゴルフ 天美。既存の料金はすべて公式と一致。ステップゴルフ木更津請西・北久里浜は早見表あり・一致で変更なし
 - ⚠️ jin-golf.com/plan/ は HTML コメントの中に古い料金（12回 211,200円ほか・10周年割引）が残る。表示中の料金は画像 plan260113.jpg だけ
 - 🔁 外す日: MIRA 甲府荒川の年末年始の notice＝1/4 以降／JIN-golf のキャンペーン＝2/1 以降／GOLF NEXT 24 住道のキャンペーン（入会金の行と description）＝3/1 以降
+
+### 2026-12-28 0:00 受け皿強化（/brand/sanctuarygolf/）✅本番反映済み
+- `lib/page-official-tables.ts` に「申し込む前に確かめたいこと」「通う回数ごとの1回あたりの料金」「店舗別のキャンペーン価格（全23店）」を追加。公式の料金表・キャンペーン画像は range＝12/7 更新・www（/assets/fee2026/）＝12/8 更新
+- ⚠️ キャンペーンは期間の記載なし。月が替わったら画像の Last-Modified を見て、動いていたら読み直す。PayPay の表示は店舗の画像ごとに違う（店舗別には書かない）
+- 24時間営業16店舗の数だけ 12/8 の確認のまま
