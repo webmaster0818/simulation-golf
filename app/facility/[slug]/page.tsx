@@ -221,7 +221,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
         <Row k="営業時間" v={f.hours} none={none} />
         <Row k="定休日" v={f.closed} none={none} />
         <Row k="打席・個室" v={f.bays} none={none} />
-        <Row k="駐車場" v={f.parking} none={none} />
+        <Row k="駐車場" v={f.official_check?.parking_display ?? f.parking} none={none} />
         {/* 都度払いの屋内施設（盛岡のゴルフィン等）は月会費が無く利用料だけ。
             月会費欄だけ見て「料金を公開していません」と出していた（2026-10-03）。両方の欄を出す */}
         {f.segment === 'indoor'

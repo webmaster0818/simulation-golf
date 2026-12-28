@@ -893,7 +893,7 @@ export const BRAND_FACTS: Record<string, BrandFact> = {
   'lounge-range': {
     alt: 'ラウンジレンジ',
     officialCount: {
-      text: '公式サイトの表示は81店舗です（2026年12月25日確認）。2026年12月13日オープンの甲府店は、料金の掲載を確認できていないため件数に含めていません',
+      text: '公式サイトの表示は81店舗です（2026年12月25日確認）。2026年12月13日オープンの甲府店は開業直後のため、当サイトの件数にはまだ含めていません（料金は甲府店のページに掲載）',
       url: 'https://lounge-range.com/',
     },
     trial: {

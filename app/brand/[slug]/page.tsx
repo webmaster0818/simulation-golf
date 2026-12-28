@@ -177,7 +177,7 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
             <div>
               <dt>店舗数</dt>
               <dd>
-                当サイトの掲載は営業中の{b.count}店舗（{b.prefs.length}都道府県）{soon.length > 0 ? `・開業準備中${soon.length}店舗` : ''}です。
+                当サイトの掲載は営業中の{b.count}店舗（{b.prefs.length}都道府県）{soon.length > 0 ? `・開業準備中${soon.some((f) => f.official_check?.opened) ? '（開業直後を含む）' : ''}${soon.length}店舗` : ''}です。
                 {fact.officialCount && (
                   <>
                     {' '}{fact.officialCount.text}（
@@ -340,13 +340,17 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
       )}
       {soon.length > 0 && (
         <>
-          <h2>開業準備中の店舗（{soon.length}件）</h2>
-          <p>公式サイトで開業が告知されている店舗です。上記の掲載件数には含めていません。</p>
+          <h2>開業準備中{soon.some((f) => f.official_check?.opened) ? '・開業直後' : ''}の店舗（{soon.length}件）</h2>
+          <p>
+            公式サイトで開業が告知されている店舗です。
+            {soon.some((f) => f.official_check?.opened) ? '開業日を添えた店舗は、公式サイトでオープンが案内されています。いずれも上記の掲載件数にはまだ含めていません。' : '上記の掲載件数には含めていません。'}
+          </p>
           <ul className="chips">
             {soon.map((f) => (
               <li key={f.slug}>
                 <Link href={`/facility/${f.slug}/`}>{f.name}</Link>
                 {f.pref && <span className="sub">　{f.pref}</span>}
+                {f.official_check?.opened && <span className="sub">　{f.official_check.opened}</span>}
               </li>
             ))}
           </ul>

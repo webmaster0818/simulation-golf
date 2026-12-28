@@ -194,14 +194,17 @@ export default async function AreaPage({ params }: { params: Promise<Params> }) 
 
       {soon.length > 0 && (
         <>
-          <h2>{pref}で開業準備中の施設（{soon.length}件）</h2>
+          <h2>{pref}で開業準備中{soon.some((f) => f.official_check?.opened) ? '・開業直後' : ''}の施設（{soon.length}件）</h2>
           <p>
-            公式サイトで開業が告知されている施設です。営業開始前のため、上記の掲載件数には含めていません。
+            {soon.some((f) => f.official_check?.opened)
+              ? '公式サイトで開業が告知されている施設です。開業日を添えた施設は、公式サイトでオープンが案内されています。いずれも上記の掲載件数にはまだ含めていません。'
+              : '公式サイトで開業が告知されている施設です。営業開始前のため、上記の掲載件数には含めていません。'}
           </p>
           <ul className="chips">
             {soon.map((f) => (
               <li key={f.slug}>
                 <Link href={`/facility/${f.slug}/`}>{f.name}</Link>
+                {f.official_check?.opened && <span className="sub">　{f.official_check.opened}</span>}
               </li>
             ))}
           </ul>
