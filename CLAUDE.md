@@ -1476,3 +1476,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - official-checks に表示専用の項目を2つ追加。`parking_display`＝基本情報の駐車場の表示だけ（parking は null のまま＝絞り込みと /data/ の件数は不変。6施設）。`opened`＝open:false のまま営業を始めた店の開業日（エリア・ブランド頁の「開業準備中」の節に添える。9店）
 - 三ノ輪のコーチ料金3名→4名、南船橋駅前の店舗数165→170・打席853→876、甲府と千種今池に早見表、日暮里中央・千種今池の notice（店舗ページは 12/28 もプレオープンの表示）
 - 🔁 open を true にしたら `opened` と notice を外す（1/6 以降に判断）。日暮里中央・千種今池のキャンペーン＝1/11。LITE筑後店（12/1 オープン予定）は robots 拒否で未確認。brand/smartgolf の店舗数は公式トップの234に訂正
+
+### 2026-12-28 16:00 遅れ挽回ルーチン
+- 早見表を新設: 施設19頁（official-checks.json）とエリア9頁（page-official-tables.ts：福井・青森・栃木・徳島・広島・町田・藤沢・横浜都筑・渋谷）。値は全て 12/28 に公式で確認。渋谷は掲載22件のうち料金を確認できた9店だけを載せている
+- 🚨 `official_check.values` に `monthly_fee` を使えるようにした。出典の文「◯◯は、施設の公式サイトで…」のラベル一覧（app/facility/[slug]/page.tsx）にも項目を足すこと。足し忘れると「。は、」と主語が抜ける
+- SWING24/7 宇都宮店の月会費 税込11,000円は公式の画像から。/data/・/guide/golf-subscription/・/brand/swing247/ の件数が +1 で連動。brand/smartgolf の公式店舗数は 234→238
+- 見送り: トップトレーサーレンジ 泉北（公式503）・東京ジャンボ（料金が静的HTMLに無い）、インザゴルフ（robots 拒否）

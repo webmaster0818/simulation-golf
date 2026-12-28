@@ -58,7 +58,7 @@ export type Facility = {
 export type OfficialCheck = {
   checked: string
   url: string
-  values?: Partial<Pick<Facility, 'tel' | 'hours' | 'closed' | 'bays' | 'bays_num' | 'access' | 'parking' | 'usage_fee'>>
+  values?: Partial<Pick<Facility, 'tel' | 'hours' | 'closed' | 'bays' | 'bays_num' | 'access' | 'parking' | 'usage_fee' | 'monthly_fee'>>
   corrections?: string[]
   /** 2026-12-23 公式サイトのURLが出典（GDO 一覧）の記載から変わった施設。「公式サイトを見る」のリンク先を差し替える */
   official?: string
