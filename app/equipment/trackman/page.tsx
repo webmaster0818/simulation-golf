@@ -5,6 +5,7 @@ import {
   SITE, OPEN_FACILITIES, PREF_SLUG,
 } from '../../../lib/data'
 import FacilityCard from '../../../components/FacilityCard'
+import OfficialTables from '../../../components/OfficialTables'
 import { JsonLd, breadcrumb, itemListLd } from '../../../lib/seo'
 
 // ⚠️ 判定は equipment の文字列にトラックマンが含まれるかで見る。
@@ -65,6 +66,8 @@ export default function Trackman() {
         <div><div className="v">{range.length}</div><div className="k">練習場併設</div></div>
         <div><div className="v">{list.length}</div><div className="k">都道府県</div></div>
       </div>
+
+      <OfficialTables pageKey="equipment/trackman" />
 
       <div className="verdict">
         <span className="tag">掲載範囲について</span>

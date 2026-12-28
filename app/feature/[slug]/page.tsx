@@ -5,6 +5,7 @@ import {
   SITE, FEATURES, byFeature, PREF_SLUG, asOf, GENERATED_AT,
 } from '../../../lib/data'
 import FacilityCard from '../../../components/FacilityCard'
+import OfficialTables from '../../../components/OfficialTables'
 import { JsonLd, breadcrumb, itemListLd } from '../../../lib/seo'
 
 type Params = { slug: string }
@@ -54,6 +55,9 @@ export default async function FeaturePage({ params }: { params: Promise<Params> 
         <h1>{ft.label}シミュレーションゴルフ（{fs.length}件）</h1>
         <p className="lead">{ft.note}の一覧です。</p>
       </section>
+
+      {/* 2026-12-28 キーのある条件だけ表が出る（lib/page-official-tables.ts） */}
+      <OfficialTables pageKey={`feature/${slug}`} />
 
       <div className="verdict">
         <span className="tag">判定の基準</span>

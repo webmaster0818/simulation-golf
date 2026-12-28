@@ -1482,3 +1482,6 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - 🚨 `official_check.values` に `monthly_fee` を使えるようにした。出典の文「◯◯は、施設の公式サイトで…」のラベル一覧（app/facility/[slug]/page.tsx）にも項目を足すこと。足し忘れると「。は、」と主語が抜ける
 - SWING24/7 宇都宮店の月会費 税込11,000円は公式の画像から。/data/・/guide/golf-subscription/・/brand/swing247/ の件数が +1 で連動。brand/smartgolf の公式店舗数は 234→238
 - 見送り: トップトレーサーレンジ 泉北（公式503）・東京ジャンボ（料金が静的HTMLに無い）、インザゴルフ（robots 拒否）
+- 2回目: 福岡・千葉・北海道・品川・足立のエリア頁、/equipment/trackman/、/feature/open-24h/・private-room/ に料金表（OFFICIAL_TABLES。feature・trackman の頁にも `<OfficialTables>` を置いた＝キーのある頁だけ出る）。料金を確かめた施設だけを載せ、件数を本文に書いている。ステップゴルフ・スマートゴルフの43店に早見表
+- 🔁 GOLF NEXT 24 DCM新琴似店は 12/25 から新規受付を一時停止（チケット会員を除く）。/area/hokkaido/ の表に書いたので、再開したら外す
+- 表のある /area/tokyo/suginami/・/brand/chickengolf/ は変更なし
