@@ -1494,3 +1494,11 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - /data/ の件数だけ連動（営業時間 1076→1080・定休日 906→908・アクセス 872→874）。変わった6頁と _next の追加分だけ反映・sitemap lastmod 6行・precheck ✅（out・deploy）（deploy `682396a88d`）
 - SMART GOLF 鶴舞駅前大須通店: 公式の店舗ページは 12/29 も「2026年12月14日 GRAND OPEN!」＝開業済み。open:false と notice は変えていない
 - 🔁 外す日: リバレ・末続の年末年始の notice＝1/4 以降／末続のレッスンの行＝2/1 以降／須坂の IC カード休止・早朝100球500円は変わりやすい
+
+### 2026-12-29 12:00 成長ルーチン（施設17頁の早見表・沖縄/岡山/奈良の料金表）
+- 公式と照合し早見表・description を新設（title 不変・`data/official-checks.json`）した17施設と、料金比較表（`lib/page-official-tables.ts`）を新設した /area/okinawa/・/area/okayama/・/area/nara/。/area/mie/ はラハゴルフ24津港町店の期限切れ（11/30まで）を12月のキャンペーンに差し替え。deploy `0c951bc442`・22頁・sitemap lastmod 22行・precheck ✅
+- 値の訂正: サクラメントゴルフの入会金 5,500→11,000円／Indoor Golf 365（那覇）は両打ちがAルーム・右打ちがB・C で、ビジター料金の対応が逆だった／ライズゴルフレンジに営業時間と公式リンクを追加（/data/ の営業時間 1080→1081 だけ連動）
+- ライズゴルフレンジの公式は無料の Wix サイト（kenichi1854.wixsite.com/risegolf）。GDO からのリンクは無く、施設名・住所・電話・33打席の一致で公式と判断した
+- 1/6 以降の判断: Indoor Golf 365 のAルームは TrackMan もある／松江八幡は GTRACK・QuadMAX もある（計測機器の件数が動くため早見表だけに書いた）。曽我川ゴルフランドは公式サイトを確認できず奈良の表に入れていない
+- 🔁 外す日: 1/1＝サクラメントの無料キャンペーンと12月の体験無料・三重ラハの12月キャンペーン／1/4＝Indoor Golf 365 の notice・THE MAC の年始休業／1/5＝Studio18 の notice／1/25＝上町台の1/24体験会／2/1＝紀州の入会金0円・2か月無料
+- ビルドすると、中身の同じ19頁（area の秋田・愛媛など、brand の doortogolf・inthegolf・stepgolf）も差分に出る。React の区切りコメントだけの差なので反映していない
