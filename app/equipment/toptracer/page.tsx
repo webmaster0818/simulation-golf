@@ -5,6 +5,7 @@ import {
   SITE, OPEN_FACILITIES, PREF_SLUG, asOf, GENERATED_AT,
 } from '../../../lib/data'
 import FacilityCard from '../../../components/FacilityCard'
+import OfficialTables from '../../../components/OfficialTables'
 import { JsonLd, breadcrumb, itemListLd } from '../../../lib/seo'
 
 const trace = () => OPEN_FACILITIES.filter((f) => f.equipment === 'トップトレーサー・レンジ')
@@ -60,6 +61,8 @@ export default function Toptracer() {
         <div><div className="v">{list.length}</div><div className="k">都道府県</div></div>
         <div><div className="v">{long.length}</div><div className="k">200ヤード以上</div></div>
       </div>
+
+      <OfficialTables pageKey="equipment/toptracer" />
 
       <div className="verdict">
         <span className="tag">利用料について</span>
