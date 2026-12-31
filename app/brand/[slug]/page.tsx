@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const fMin = fact.answer?.feeMin ?? fr.min
     const fMax = fact.answer?.feeMax ?? fr.max
     return {
-      title: `${label}の${fact.titleWord ?? ''}店舗一覧${oc.count}件｜月会費 税込${yen(fMin)}〜`,
+      title: `${label}の${fact.titleWord ?? ''}店舗一覧${oc.count}件｜${fact.titleFee ?? `月会費 税込${yen(fMin)}〜`}`,
       description:
         `${label}の全${oc.count}店舗の月会費・営業時間・アクセスを公式サイトの掲載どおりに一覧で掲載。` +
         `月会費は店舗・プランにより税込${yen(fMin)}〜${yen(fMax)}。${fact.feeNote ?? ''}${oc.prefs.length}都道府県に展開。` +
@@ -124,7 +124,8 @@ export default async function BrandPage({ params }: { params: Promise<Params> })
       <section className="hero">
         <div className="kicker">{slug}</div>
         <h1>{fact?.titleWord ? <>{label}の{fact.titleWord}店舗一覧（{b.count}件）</> : <>{label}の店舗一覧（{b.count}件）</>}</h1>
-        {fact && (
+        {fact?.leadAnswer?.map((t) => <p className="lead" key={t}>{t}</p>)}
+        {fact && !fact.leadAnswer && (
           <p className="lead">
             {label}の店舗を、公式サイトの店舗ページの掲載どおりに{b.prefs.length}都道府県・{b.count}件掲載しています。
             {fr && <>月会費は店舗・プランにより税込{yen(fact.answer?.feeMin ?? fr.min)}〜{yen(fact.answer?.feeMax ?? fr.max)}です。</>}
