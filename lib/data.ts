@@ -78,6 +78,8 @@ export type OfficialCheck = {
   endedText?: string
   /** 2026-12-28 基本情報の「駐車場」の表示だけに使う公式値（GDO 由来で parking が null の練習場）。parking は動かさない＝絞り込み・/data/ の件数に入れない */
   parking_display?: string
+  /** 2026-12-31 基本情報の「弾道計測の利用料」の表示だけに使う公式値（GDO の「無料」と食い違う練習場）。usage_fee は動かさない＝「計測無料」の件数・一覧は変わらない */
+  usage_fee_display?: string
   /** 2026-12-28 open:false のまま営業を始めた店の開業日（例: 2026年12月9日プレオープン）。エリア・ブランド頁の「開業準備中」の節に添える */
   opened?: string
 }

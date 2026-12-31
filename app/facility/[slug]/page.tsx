@@ -246,7 +246,7 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
                 />
                 {f.usage_fee && <Row k="弾道計測の利用料" v={f.usage_fee} />}
               </>
-            : <Row k="弾道計測の利用料" v={f.usage_fee} none={none} />}
+            : <Row k="弾道計測の利用料" v={f.official_check?.usage_fee_display ?? f.usage_fee} none={none} />}
         {f.segment !== 'range' && f.equipment && (
           <Row k="計測機器" v={f.equipment} />
         )}
