@@ -1579,3 +1579,9 @@ Next.js 15 / 静的書き出し（`output:'export'` `trailingSlash:true`）/ プ
 - まだ料金表の無いページ: 大田区（12/25 に施設データ連動の変更あり＝今回は除外）・埼玉県（公式で確かめた市区が草加・所沢・さいたま市緑区の3つだけ）・滋賀県
 - 🔁 1/4 以降＝横浜市旭区の注記「1月3日までは終日2時間制」を外す
 - 🔁 2/1＝ZEN GOLF の1月キャンペーンの注記（八王子市・柏市・所沢市の表）を外す
+
+## 2027-01-02 0:00 受け皿強化ルーチン（FiT24・ZERO FUSION の冒頭・GOLF NEXT 24 の言い直し）
+- /brand/fit24-indoor-golf/ と /brand/zero-fusion/ に `leadAnswer`（`lib/brand-facts.ts`）を新設し、全表の確認日を 1/2 に。公式（FiT24 は27店の店舗頁とスタッフ対応時間のデータ staff_hour.js を含む）と食い違いなし
+- ZERO FUSION は「月8回」のプランではなく受け放題（1日1コマ・予約3コマまで）。月8回は1回あたりの目安の計算にだけ使っている
+- /brand/golf-next-24/ の入会金の行は「月会費の例：オールタイム会員は…」に言い直し（値は同じ）
+- 🔁 1月末〜2/1＝ZERO FUSION の営業時間の行を「2027年2月〜の時間割」中心に（https://www.zero-fusion.com/schedule.html ）

@@ -6458,7 +6458,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
     groups: [
       {
         name: '店舗ごとの実施プラン（27店）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: 'インドアゴルフ店舗別実施プラン', url: 'https://www.fit24.jp/information/indoorgolf_plan.html' }],
         rows: [
           { k: 'レギュラーのみ（9店）', v: '札幌北42条店・厚別東店・三郷店・川越店・南柏店・柏松ヶ崎店・西東京保谷町店・町田忠生店・調布店' },
@@ -6470,7 +6470,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '入会前の無料試打・見学',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: '24時間セルフ試打のご予約受付中', url: 'https://www.fit24.jp/information/indoorgolf_selftrial.html' },
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
@@ -6484,7 +6484,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'スタッフ対応時間とノースタッフデー（スタッフ対応店舗）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: '各店舗ページ（例：つくば学園店）', url: 'https://www.fit24.jp/shop/indoorgolf_tsukubagakuen.html' },
           { label: '24時間セルフ試打のご予約受付中', url: 'https://www.fit24.jp/information/indoorgolf_selftrial.html' },
@@ -6502,7 +6502,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '打席の予約・入館・キャンセル',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
           { label: 'ご利用ルール・マナー（第11〜13条）', url: 'https://www.fit24.jp/information/fit24_rules.html' },
@@ -6517,7 +6517,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'オプション（月額）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: '南柏店の料金案内', url: 'https://www.fit24.jp/shop/indoorgolf_minamikashiwa.html' },
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
@@ -6531,7 +6531,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '利用前に確かめたい点（公式サイトの記載から）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: 'よくあるご質問', url: 'https://www.fit24.jp/qa/' },
           { label: 'ご利用ルール・マナー', url: 'https://www.fit24.jp/information/fit24_rules.html' },
@@ -6555,7 +6555,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
     groups: [
       {
         name: '無料体験の流れ',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: 'レッスン内容&料金', url: 'https://www.zero-fusion.com/price.html' }],
         rows: [
           { k: '①申し込み', v: '公式サイトの無料体験ボタンから簡単なプロフィールを入力し、予約システムで日時を予約します' },
@@ -6569,7 +6569,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '覚王山校（千種区）',
         slug: 'zero-fusion-kakuozan',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: '覚王山校', url: 'https://www.zero-fusion.com/kakuozan-school.html' }],
         rows: [
           { k: '所在地・車', v: '名古屋市千種区田代本通5-19-1（名古屋高速 四谷インターから車で1分）' },
@@ -6582,7 +6582,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '星ヶ丘校（名東区）',
         slug: 'zero-fusion-hoshigaoka',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: '星ヶ丘校', url: 'https://www.zero-fusion.com/hoshigaoka-school.html' }],
         rows: [
           { k: '所在地・車', v: '名古屋市名東区高針4-1305（名古屋高速 高針インターから車で5分・星ヶ丘から車で約7分）' },
@@ -6595,7 +6595,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       {
         name: '天白校（天白区・ゴルフコンフォート内）',
         slug: 'zero-fusion-tempaku',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: '天白校', url: 'https://www.zero-fusion.com/tenpaku-school.html' }],
         rows: [
           { k: '所在地', v: '名古屋市天白区中砂町549（ゴルフコンフォート内）' },
@@ -6607,7 +6607,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'ラウンドレッスン・イベント（会員限定）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [{ label: 'イベント', url: 'https://www.zero-fusion.com/event.html' }],
         rows: [
           { k: 'アプローチ&バンカーレッスン', v: '芝・バンカーから打てる施設で開催。レッスン代は無料' },
@@ -6619,7 +6619,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '申し込む前に確かめたい点（公式サイトの記載から）',
-        checked: '2026-12-23',
+        checked: '2027-01-02',
         sources: [
           { label: 'レッスン内容&料金', url: 'https://www.zero-fusion.com/price.html' },
           { label: '特定商取引法', url: 'https://www.zero-fusion.com/tokusyo.html' },
