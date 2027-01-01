@@ -7578,4 +7578,377 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       }
     ]
   },
+  // 2027-01-01（12時 成長ルーチンの続き）港区・横浜市旭区。公式を 1/1 に確認
+  'area/kanagawa/yokohama-asahi': {
+    "heading": "横浜市旭区のシミュレーションゴルフの料金比較（公式サイトの金額）",
+    "intro": "横浜市旭区の掲載5施設のうち、2027年1月1日に公式サイトで料金を確認した4施設の金額です。24時間使える定額の会員は、希望ヶ丘駅 徒歩1分の SWING24/7 希望ヶ丘店が1日1回プランで月額11,000円、FiT24 横浜都岡店が税込16,500円。レッスンを受けるなら、ヨコハマインドアゴルフが月2回 7,700円からです。会員にならずに打つなら、横浜旭ファミリーゴルフの打ち放題が平日3時間 1,800円（3階）です。",
+    "groups": [
+      {
+        "name": "自分で練習するプラン（月額・24時間営業）",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "SWING24/7 希望ヶ丘店",
+            "url": "https://swing24-kibogaoka.com/"
+          },
+          {
+            "label": "FiT24 横浜都岡店",
+            "url": "https://www.fit24.jp/shop/indoorgolf_yokohamatsuoka.html"
+          }
+        ],
+        "rows": [
+          {
+            "k": "SWING24/7 希望ヶ丘店（希望ヶ丘駅 徒歩1分）",
+            "v": "月5回 6,600円／夜朝（22:00〜7:00・1日1回）7,700円／昼間（12:00〜17:00・1日1回）8,800円／1日1回 11,000円／1日2回 18,000円。入会金＋事務手数料 5,500円。同伴は1時間 1,100円"
+          },
+          {
+            "k": "FiT24 横浜都岡店（国道16号沿い・都岡町）",
+            "v": "ゴルフ会員 16,500円（家族プラン 13,200円）／ジム&ゴルフ会員 19,800円（家族プラン 16,500円）。税込"
+          }
+        ],
+        "note": "SWING24/7 希望ヶ丘店の月額は、公式サイトの料金表の画像で確認した値で、画像に税込・税抜の記載はありません。入会金＋事務手数料は、無料になるキャンペーンを都度行うと書かれています。"
+      },
+      {
+        "name": "レッスンを受けるプラン",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "ヨコハマインドアゴルフ",
+            "url": "https://www.yokohamaindoorgolf.com/fees"
+          },
+          {
+            "label": "SWING24/7 希望ヶ丘店",
+            "url": "https://swing24-kibogaoka.com/"
+          }
+        ],
+        "rows": [
+          {
+            "k": "ヨコハマインドアゴルフ（若葉台・月額 税込）",
+            "v": "月2会員 7,700円／平日会員（月8回まで）14,300円／休日会員（月6回まで）14,300円／フルタイム会員（月6回まで・曜日を問わない）17,600円。1回60分・最大4名の少人数制。入会金 5,500円・体験 30分 2,000円"
+          },
+          {
+            "k": "SWING24/7 希望ヶ丘店のマンツーマンレッスン（25分）",
+            "v": "1コマ 2,000円／3コマ 5,400円／5コマ 8,000円。月会費とは別"
+          }
+        ],
+        "note": "ヨコハマインドアゴルフは、左打ちの人の体験レッスンと新規入会の受付を止めています（2027年1月1日の公式サイトの案内）。"
+      },
+      {
+        "name": "横浜旭ファミリーゴルフ（上白根町・屋外の練習場・打ち放題）",
+        "slug": "toptracer-yokohamaasahi",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "公式サイト（料金体系）",
+            "url": "https://www.familygolf.jp/yokohama/"
+          }
+        ],
+        "rows": [
+          {
+            "k": "1階",
+            "v": "2,400円（税込）"
+          },
+          {
+            "k": "2階",
+            "v": "2,200円（税込）"
+          },
+          {
+            "k": "3階",
+            "v": "1,800円（税込）"
+          },
+          {
+            "k": "打てる時間",
+            "v": "平日 6:00〜20:00は3時間（17:00までに入場）／平日 18:00〜24:00と土日祝 6:00〜24:00は2時間"
+          }
+        ],
+        "note": "2026年12月26日〜2027年1月3日は、終日2時間制と案内されています。横浜スパークゴルフクラブは、公式サイトを自動で確認できないため、この表に入れていません。"
+      }
+    ]
+  },
+  'area/tokyo/minato': {
+    "heading": "東京都港区のシミュレーションゴルフの料金比較（公式サイトの金額）",
+    "intro": "東京都港区の掲載37施設のうち、2027年1月1日に公式サイトで料金を確認した36施設の金額です。24時間使えて月の回数に制限がない会員は、外苑前駅 徒歩2分の Bull Golf 青山が月額 税込16,500円、SWING24/7 三田店が22,000円、赤坂見附駅 徒歩3分の GOLFERS24 赤坂店が28,500円です。月1回だけなら、GOLFERS24 が4,500円、Lounge Range の六本木・汐留などの店が5,500円。レッスン付きの通い放題は、ステップゴルフプラス東麻布店の平日デイプランが8,778円からです。",
+    "groups": [
+      {
+        "name": "自分で練習するプラン（月額・24時間営業）",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "Bull Golf 青山",
+            "url": "https://bullgolf.jp/flow/"
+          },
+          {
+            "label": "SWING24/7 三田店",
+            "url": "https://swing24-7.jp/studio/mita.php"
+          },
+          {
+            "label": "GOLFERS24 赤坂店",
+            "url": "https://www.golfers24.jp/store/tokyo/akasaka"
+          },
+          {
+            "label": "SMART GOLF PREMIUM 南青山店",
+            "url": "https://sma-gol.com/shop/minamiaoyama/"
+          },
+          {
+            "label": "SMART GOLF PREMIUM 三田芝4丁目交番前",
+            "url": "https://sma-gol.com/shop/mita/"
+          },
+          {
+            "label": "SMART GOLF PREMIUM 西麻布店",
+            "url": "https://sma-gol.com/shop/nishiazabu/"
+          },
+          {
+            "label": "SMART GOLF PREMIUM 白金台店",
+            "url": "https://sma-gol.com/shop/sirokanedai/"
+          },
+          {
+            "label": "HYPERION GOLF STUDIO（料金プラン）",
+            "url": "https://hyperion-golf.com/"
+          }
+        ],
+        "rows": [
+          {
+            "k": "Bull Golf 青山（外苑前駅 徒歩2分）",
+            "v": "平日デイ（10:00〜17:00）11,000円／レギュラー（1日1コマ）税込16,500円／VIP（1日2コマまで）30,000円。1コマ55分。入会金 税込22,000円・練習体験 税込2,200円"
+          },
+          {
+            "k": "SWING24/7 三田店（三田駅 徒歩7分）",
+            "v": "22,000円。入会金 5,500円。税込"
+          },
+          {
+            "k": "GOLFERS24 赤坂店（赤坂見附駅 徒歩3分）",
+            "v": "月1回 4,500円・月2回 9,000円・月3回 12,000円・月4回 16,000円／デイタイム平日（6:40〜17:15）22,000円／レギュラー 28,500円（年割 27,000円）／VIP（1日2コマまで）35,000円。税込"
+          },
+          {
+            "k": "SMART GOLF PREMIUM（南青山店・三田芝4丁目交番前・西麻布店・白金台店）",
+            "v": "プラチナ 33,000円／ルビー（2コマ予約可）44,000円／ダイヤモンド（3コマ予約可）55,000円／ファミリー 42,900円。三田芝4丁目交番前と白金台店は女性限定のレディース 27,500円もある。1コマ60分。税込"
+          },
+          {
+            "k": "HYPERION GOLF STUDIO 赤坂店（赤坂駅 徒歩3分）",
+            "v": "ゴールド 49,500円（回数制限なし・1回90分・同伴3名まで）／ビジター 1回50分 7,700円。入会金 49,500円。税込"
+          }
+        ],
+        "note": "GOLFERS24 の年割は、12か月以内の途中解約ができません。Bull Golf は平日デイと VIP の金額に税込・税抜の記載がありません。SMART GOLF PREMIUM の入会金無料と、HYPERION のゴールドプランの月額・入会金の割引は、公式サイトに終了日が書かれていません。"
+      },
+      {
+        "name": "Lounge Range（15店・月額 税込・1コマ90分）",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "Lounge Range 六本木",
+            "url": "https://lounge-range.com/roppongi/price/"
+          },
+          {
+            "label": "Lounge Range 六本木Ⅱ",
+            "url": "https://lounge-range.com/roppongi2/price/"
+          },
+          {
+            "label": "Lounge Range 六本木 ANNEX",
+            "url": "https://lounge-range.com/roppongi-annex/price/"
+          },
+          {
+            "label": "Lounge Range 外苑前",
+            "url": "https://lounge-range.com/gaienmae/price/"
+          },
+          {
+            "label": "Lounge Range 汐留",
+            "url": "https://lounge-range.com/shiodome/price/"
+          },
+          {
+            "label": "Lounge Range 虎ノ門",
+            "url": "https://lounge-range.com/toranomon/price/"
+          },
+          {
+            "label": "Lounge Range 芝浦",
+            "url": "https://lounge-range.com/shibaura/price/"
+          },
+          {
+            "label": "Lounge Range 広尾",
+            "url": "https://lounge-range.com/hiro-o/price/"
+          },
+          {
+            "label": "Lounge Range 白金高輪",
+            "url": "https://lounge-range.com/shirokane-takanawa/price/"
+          },
+          {
+            "label": "Lounge Range 白金高輪Ⅱ",
+            "url": "https://lounge-range.com/shirokane-takanawa2/price/"
+          },
+          {
+            "label": "Lounge Range 白金高輪Ⅲ",
+            "url": "https://lounge-range.com/shirokane-takanawa3/price/"
+          },
+          {
+            "label": "Lounge Range 三田伊皿子",
+            "url": "https://lounge-range.com/mita-isarago/price/"
+          },
+          {
+            "label": "Lounge Range 赤坂",
+            "url": "https://lounge-range.com/akasaka/price/"
+          },
+          {
+            "label": "Lounge Range 麻布十番",
+            "url": "https://lounge-range.com/azabu-juban/price/"
+          },
+          {
+            "label": "Lounge Range 赤坂見附",
+            "url": "https://lounge-range.com/akasakamitsuke/price/"
+          }
+        ],
+        "rows": [
+          {
+            "k": "六本木・六本木Ⅱ・外苑前・汐留・虎ノ門・芝浦・広尾",
+            "v": "月1回 5,500円〜月5回 27,500円／深夜（0:00〜6:00）・早朝（3:00〜9:00）各19,800円／平日昼 24,200円／平日夜＆土日祝 30,800円／レギュラー 41,800円"
+          },
+          {
+            "k": "六本木 ANNEX",
+            "v": "レギュラー 33,000円。月1〜5回と時間帯のプランは、上の7店と同じ金額"
+          },
+          {
+            "k": "白金高輪・白金高輪Ⅱ・三田伊皿子",
+            "v": "月1回 5,500円〜月5回 27,500円／深夜・早朝 各22,000円／平日昼 26,400円／平日夜＆土日祝 35,200円／レギュラー 41,800円"
+          },
+          {
+            "k": "白金高輪Ⅲ（8:00〜22:00）",
+            "v": "月1回 5,500円〜月5回 27,500円／早朝（8:00〜9:00）22,000円／平日昼 26,400円／平日夜＆土日祝 35,200円／レギュラー 41,800円"
+          },
+          {
+            "k": "赤坂",
+            "v": "月1回 6,600円〜月5回 33,000円／深夜・早朝 各19,800円／平日昼 31,900円／平日夜＆土日祝 40,700円／レギュラー 49,500円"
+          },
+          {
+            "k": "麻布十番（7:00〜23:00）",
+            "v": "月2回 13,200円〜月5回 33,000円／平日 7:00〜14:30 19,800円／レギュラー 49,500円"
+          },
+          {
+            "k": "赤坂見附",
+            "v": "ブロンズ（1日1コマ）66,000円／プラチナ（1日2コマ）99,000円／ダイヤモンド（1日3コマ）132,000円"
+          }
+        ],
+        "note": "入会金は税込11,000円です（赤坂見附は料金ページに入会金の記載がありません）。六本木と六本木Ⅱは、六本木の会員がどちらも使えます。"
+      },
+      {
+        "name": "マイゴルフレンジ（5店・月額 税込・1コマ90分）",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "マイゴルフレンジ赤坂1st店",
+            "url": "https://www.mygol.jp/range/shop/akasaka1.php"
+          },
+          {
+            "label": "マイゴルフレンジ赤坂2nd店",
+            "url": "https://www.mygol.jp/range/shop/akasaka2.php"
+          },
+          {
+            "label": "マイゴルフレンジ六本木店",
+            "url": "https://www.mygol.jp/range/shop/roppongi.php"
+          },
+          {
+            "label": "マイゴルフレンジ白金高輪店",
+            "url": "https://www.mygol.jp/range/shop/shiroganetakanawa.php"
+          },
+          {
+            "label": "マイゴルフレンジランドル高輪ゲートウェイ店",
+            "url": "https://www.mygol.jp/range/shop/randltakanawagateway.php"
+          }
+        ],
+        "rows": [
+          {
+            "k": "5店に共通",
+            "v": "レギュラー（その店舗だけ）39,600円／VIP（全店舗・2コマまで予約）49,500円。登録料 5,500円・入会金 11,000円"
+          },
+          {
+            "k": "赤坂1st店・赤坂2nd店・六本木店",
+            "v": "深夜0時〜6時だけのミッドナイト 16,500円（1日1コマ）"
+          },
+          {
+            "k": "コーチのレッスンを付ける場合",
+            "v": "月2回 ＋11,000円〜／月4回 ＋22,000円〜（1回50分）"
+          }
+        ]
+      },
+      {
+        "name": "レッスン付きのプラン（月額）",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "ステップゴルフプラス東麻布店",
+            "url": "https://www.stepgolf.co.jp/store/higashiazabu_top"
+          },
+          {
+            "label": "STEPGOLF EXtra 赤坂見附",
+            "url": "https://www.stepgolf.co.jp/store/akasakamitsuke_extra"
+          },
+          {
+            "label": "ステップゴルフプレミアム南青山",
+            "url": "https://www.stepgolf.co.jp/store/minamiaoyama_pre"
+          },
+          {
+            "label": "プレミアムゴルフアカデミー赤坂",
+            "url": "https://premiumgolf.jp/price/"
+          },
+          {
+            "label": "HIRO GOLF ACADEMY",
+            "url": "https://hirogolf.jp/price/"
+          }
+        ],
+        "rows": [
+          {
+            "k": "ステップゴルフプラス東麻布店（赤羽橋駅 徒歩3分）",
+            "v": "平日デイ（14:00〜17:00）8,778円〜／平日 13,178円〜／全日 14,278円〜。レッスンなしの全日セルフタイム 9,878円〜。入会初期費用 43,780円（セルフコース 21,780円）。税込"
+          },
+          {
+            "k": "STEPGOLF EXtra 赤坂見附（赤坂見附駅 直結）",
+            "v": "平日デイ（14:00〜17:00）10,978円〜／平日 15,378円〜／全日 16,478円〜。レッスンなしのセルフタイム 15,378円〜。入会初期費用 43,780円。税込"
+          },
+          {
+            "k": "ステップゴルフプレミアム南青山（外苑前駅 徒歩4分）",
+            "v": "デイタイム（10:00〜12:55）15,400円〜／オールタイム（8:00〜21:25）19,800円〜／25分マンツーマンのレッスンプラン 22,000円〜。入会初期費用 11,000円。税込"
+          },
+          {
+            "k": "プレミアムゴルフアカデミー赤坂（赤坂見附駅 徒歩5分）",
+            "v": "毎日レッスン受け放題（1日50分）。デイリー（平日10:00〜16:00）21,780円／マスター（全日）29,040円／ジュニア 12,100円。入会金 11,000円・体験 5,500円（当日入会で無料）。税込"
+          },
+          {
+            "k": "HIRO GOLF ACADEMY（六本木駅 徒歩5分）",
+            "v": "レギュラー（月4回）19,500円／レギュラー plus 25,000円／プレミアム 35,000円／ジュニア（月4回）15,000円。税別"
+          }
+        ],
+        "note": "HIRO GOLF ACADEMY のレギュラー plus とプレミアムは、先着の人数までレッスン受け放題、その後は月4回です。"
+      },
+      {
+        "name": "回数券・都度払いの施設",
+        "checked": "2027-01-01",
+        "sources": [
+          {
+            "label": "ゴルフテック（料金）",
+            "url": "https://golftec.golfdigest.co.jp/price/"
+          },
+          {
+            "label": "AKASAKA GOLF CLUB",
+            "url": "https://akasaka-golf.com/plan"
+          },
+          {
+            "label": "JOINシミュレーションゴルフ 東京・赤坂店",
+            "url": "https://www.joinsimulationgolf.com/price"
+          }
+        ],
+        "rows": [
+          {
+            "k": "ゴルフテック 六本木店（六本木駅 徒歩2分・マンツーマンレッスン）",
+            "v": "初回スイング診断（60分）11,000円／レッスン10回 110,000円・25回 225,500円・40回 347,600円／自主練習 1回 3,300円。入会金・会費なし。税込"
+          },
+          {
+            "k": "AKASAKA GOLF CLUB（赤坂見附駅 徒歩1分）",
+            "v": "1部屋50分 12:00〜18:00 ビジター5,000円・メンバー3,000円／18:00〜23:00 ビジター7,000円・メンバー5,000円（税込）。1人で使う場合は50分 ビジター2,500円・メンバー1,500円（18:00以降はビジター3,000円・メンバー2,000円）。入会金 30,000円"
+          },
+          {
+            "k": "JOINシミュレーションゴルフ 東京・赤坂店（赤坂駅 徒歩5分）",
+            "v": "1時間 2,500円・30分単位 1,250円／1人あたり 9ホール 2,500円・18ホール 5,000円"
+          }
+        ],
+        "note": "AKASAKA GOLF CLUB はワンドリンク制で、VIPルームは2,000円増しです。同店の1人料金と JOIN の料金には、税込・税抜の記載がありません。サンクチュアリゴルフ 六本木店は、料金ページで金額を文字で確認できなかったため、この表に入れていません。"
+      }
+    ]
+  },
 }
