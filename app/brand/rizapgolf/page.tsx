@@ -12,7 +12,12 @@ const R = RIZAP
 const c16 = R.course_fees[0]
 
 // 2026-12-24 受け皿強化：/plan・/faq・/lp/note-01・スタジオ会則・プライムサービス会員規約（2026.4.1）・お知らせ・全19店舗の店舗ページを 12/24 に確認（地域別ページと共用の rizapgolf.json の checked は据え置き）
-const PAGE_CHECKED = '2026-12-24'
+// 2027-01-03 受け皿強化：/plan・/faq・/lp/note-01・公式トップ・スタジオ会則を 1/3 に再確認（食い違いなし）。店舗ページは 1/2、プライムサービス会員規約と第三者サイト4件は 12/24 のまま
+// （PAGE_CHECKED を進めても、その日に開いていない頁の日付が一緒に進まないように分けている）
+const PAGE_CHECKED = '2027-01-03'
+const STORES_CHECKED = '2027-01-02'
+const PRIME_CHECKED = '2026-12-24'
+const THIRD_PARTY_CHECKED = '2026-12-24'
 const KIYAKU_URL = 'https://www.rizap-golf.jp/common/kiyaku_190716.pdf'
 const FAQ_URL = 'https://www.rizap-golf.jp/faq'
 // 公式お知らせ 2026.03.01「プライムサービス会員規約変更のお知らせ」に添付の PDF（2026.4.1 版）
@@ -45,7 +50,7 @@ export default function RizapGolfPage() {
   const faq = [
     {
       q: 'ライザップゴルフの料金はいくらですか。',
-      a: `公式サイトでは、通常コース（BASICプラン）が全16回 税込${yen(c16.inc)}・全24回 税込${yen(R.course_fees[1].inc)}・全32回 税込${yen(R.course_fees[2].inc)}と案内されています。いずれのコースも別途 入会金 税込${yen(R.admission_inc)}がかかります（${checked}確認）。`,
+      a: `公式サイトでは、通常コース（BASICプラン）が全16回 税込${yen(c16.inc)}・全24回 税込${yen(R.course_fees[1].inc)}・全32回 税込${yen(R.course_fees[2].inc)}と案内されています。いずれのコースも別途 入会金 税込${yen(R.admission_inc)}がかかります（16回コースと入会金は${checked}に料金ページで、24回・32回コースは${ymd(STORES_CHECKED)}に店舗ページで確認）。`,
     },
     {
       q: '月額制ですか。',
@@ -69,7 +74,7 @@ export default function RizapGolfPage() {
     },
     {
       q: '30日間の返金保証に手数料はかかりますか。分割払いでも使えますか。',
-      a: 'スタジオ会則（第26条）では、支払い済みの諸費用の全額を返還すると定められており、手数料の定めはありません。分割払いの場合も、公式の料金ページに「金利を含めたレッスンプラン期間の全額が返金対象」と記載されています。ただし、物品と60分3,300円のゴルフ力診断は対象外で、来店して書面で手続きし、利用すると再入会できません。',
+      a: 'スタジオ会則（第26条）では、支払い済みの諸費用の全額を返還すると定められており、手数料の定めはありません。一方、公式の料金ページの説明は「コース代金を全額返金」で、書き方が違います。入会金も戻るかは、契約の前に店舗で確かめてください。分割払いの場合も、料金ページに「金利を含めたレッスンプラン期間の全額が返金対象」と記載されています。ただし、物品と60分3,300円のゴルフ力診断は対象外で、来店して書面で手続きし、利用すると再入会できません。',
     },
     {
       q: '30日を過ぎてからやめるとどうなりますか。',
@@ -113,7 +118,8 @@ export default function RizapGolfPage() {
           相性はこの期間に確かめられます。自主練習は全{R.stores.length}店舗で1日1枠（50分）まで使えますが、予約の入っていない部屋に限られます。
         </p>
         <p className="lead">
-          金額・条件は{checked}に公式サイトの料金ページ・よくある質問・会則・PRIMEプランの会員規約と、全{R.stores.length}店舗の店舗ページで確認したもので、店舗による料金の違いはありませんでした。
+          金額・条件は{checked}に公式サイトの料金ページ・よくある質問・会則で確認しました。
+          全{R.stores.length}店舗の店舗ページ（24回・32回コースの料金を含む）は{ymd(STORES_CHECKED)}に確認し、店舗による料金の違いはありませんでした。PRIMEプランの会員規約は{ymd(PRIME_CHECKED)}の確認です。
         </p>
       </section>
       <AffiliateCta a={affiliateFor('rizapgolf')!} name="ライザップゴルフ" />
@@ -221,13 +227,14 @@ export default function RizapGolfPage() {
         </table>
       </div>
       <p className="source">
-        出典：<a href={PRIME_NEWS_URL} target="_blank" rel="noopener noreferrer">公式のお知らせ（2026年3月1日）に掲載の「RIZAPGOLF プライムサービス会員規約」</a>（{checked}確認）。
+        出典：<a href={PRIME_NEWS_URL} target="_blank" rel="noopener noreferrer">公式のお知らせ（2026年3月1日）に掲載の「RIZAPGOLF プライムサービス会員規約」</a>（{ymd(PRIME_CHECKED)}確認）。
         締切日が営業日でない場合は、その前の営業日が締切です。
       </p>
 
       <h2>料金に含まれるもの（公式サイトの案内）</h2>
       <ul>
         <li>{R.equipment}でのマンツーマンレッスン（1回{R.lesson_minutes}分・専属トレーナーが一貫して担当）</li>
+        <li>レッスンルームの「傾斜」「ラフ」「パッティングスペース」など、コースに近い練習ができる設備（公式「よくある質問」）</li>
         <li>{R.self_practice}。所属店舗以外の店舗でも使えます</li>
         <li>{R.rental}</li>
         <li>レッスン外のオンラインアドバイス（自主練習の動画をLINEで送るとトレーナーが練習メニューを返す）・レッスンのレビュー動画</li>
@@ -247,7 +254,7 @@ export default function RizapGolfPage() {
         診断のあとに強く勧められたという声は、3〜8年前の投稿として紹介されていました。
       </p>
       <p className="source">
-        参照した第三者サイト（{checked}閲覧）：tokyo-indoorgolf.com（4店舗の口コミ・2026年12月16日更新）、jgra.or.jp（新宿南口店・2026年12月7日）、tk-golf.com（2026年版）、楽天GORA（千葉店のクチコミ4件・2023年12月〜2025年7月）。
+        参照した第三者サイト（{ymd(THIRD_PARTY_CHECKED)}閲覧）：tokyo-indoorgolf.com（4店舗の口コミ・2026年12月16日更新）、jgra.or.jp（新宿南口店・2026年12月7日）、tk-golf.com（2026年版）、楽天GORA（千葉店のクチコミ4件・2023年12月〜2025年7月）。
         広告を含むサイトもあります。件数が少ない店舗もあり、全店舗の傾向とは限りません。当サイトは口コミの本文と評価点を掲載していません。
       </p>
       <p>気になる点ごとに、公式サイトと会則に書かれている条件をまとめました。</p>
@@ -258,9 +265,9 @@ export default function RizapGolfPage() {
             <tr><td>料金が高い</td><td>16回 税込{yen(c16.inc)}＋入会金。分割は最大60回（実質年率19.8%）で、総額は一括より{yen(INSTALLMENT_TOTAL - (c16.inc + R.admission_inc))}多くなる例が示されています</td><td>一括と分割の総額、何回コースにするか</td></tr>
             <tr><td>自主練習の予約</td><td>入会中の人が、予約の入っていないレッスンルームを1日1枠（50分）まで。予約は前日か当日。全{R.stores.length}店舗で利用可</td><td>通いたい時間帯に使えるか（混み具合は公式に記載なし）</td></tr>
             <tr><td>担当トレーナーとの相性</td><td>専属トレーナーが一貫して担当し、レッスンは所属店舗で受けます。返金保証の例に「トレーナーと気が合わない・楽しくない」も挙がっています。会則では、トレーナーの病気などやむを得ない事情で担当が変わることがあり、決まった段階で会員に知らせるとされています</td><td>30日以内に相性を判断できる回数を受けられるか（週2回推奨）</td></tr>
-            <tr><td>成果が出るか</td><td>公式の「92%が100切り」は、レッスン前スコア100〜135の体験者13人の2ヶ月の実績（2020年11月）です。公式は個人差があり効果を保証しないとしています。公式トップの「レッスン満足度98.9%」は、2022年6月に来店した入会者のうち任意アンケートに答えた268人の回答です（RIZAP GOLF調べ）</td><td>自分のスコアが対象の範囲か、自主練習の時間を取れるか</td></tr>
+            <tr><td>成果が出るか</td><td>公式の「92%が100切り」は、レッスン前スコア100〜135の体験者13人の2ヶ月の実績（2020年11月・日本臨床試験協会調べ）です。飛距離アッププログラムでは、体験者27人（12〜79歳）のうち、2ヶ月後にドライバーの飛距離が伸びた割合が96.3%とされています（2023年2月・日本臨床試験協会調べ・インドアのシミュレーターで計測）。公式はどちらにも、結果には個人差があり効果を保証しないと書いています。公式トップの「レッスン満足度98.9%」は、2022年6月に来店した入会者のうち任意アンケートに答えた268人の回答です（RIZAP GOLF調べ）</td><td>自分のスコアが対象の範囲か、自主練習の時間を取れるか</td></tr>
             <tr><td>入会の勧誘</td><td>よくある質問に「無理な勧誘は一切いたしません」とあり、体験レッスンだけの参加もできます</td><td>その場で決めない場合は、総額と返金の条件を聞いて持ち帰る</td></tr>
-            <tr><td>通えなくなったとき</td><td>初回利用日から30日間は自己都合でも全額返金（来店・書面）。30日を過ぎると中途解約で、未消化分から10%か20,000円の低いほうを引いて返還。入会金は返還なし</td><td>30日の起算日（初回利用日）と、期限の延長手続き（会則第20条）</td></tr>
+            <tr><td>通えなくなったとき</td><td>初回利用日から30日間は自己都合でも全額返金（来店・書面）。30日を過ぎると中途解約で、未消化分から10%か20,000円の低いほうを引いて返還。入会金は返還なし</td><td>入会金も返金の対象か（料金ページは「コース代金」、会則第26条は「支払い済みの諸費用の全額」）、30日の起算日（初回利用日）、期限の延長手続き（会則第20条）</td></tr>
             <tr><td>予約のキャンセル</td><td>公式サイトに「当社規定料金を請求する場合がございます」とあり、金額は記載なし。会則では無断で3回以上休むと除名の対象になります。PRIMEプランの月額コースは12時間前が締切です</td><td>BASICプランのキャンセルの締切と料金（店舗で確認）</td></tr>
           </tbody>
         </table>
@@ -268,6 +275,7 @@ export default function RizapGolfPage() {
       <p className="source">
         出典：<a href={R.plan_url} target="_blank" rel="noopener noreferrer">公式「プラン・料金」</a>・<a href={FAQ_URL} target="_blank" rel="noopener noreferrer">公式「よくある質問」</a>・<a href={NOTE_URL} target="_blank" rel="noopener noreferrer">公式「体験者の数値統計処理結果の詳細」</a>・<a href={TOP_URL} target="_blank" rel="noopener noreferrer">公式トップページ</a>・<a href={KIYAKU_URL} target="_blank" rel="noopener noreferrer">RIZAP GOLF 会則（2019年7月15日版・公式サイトのフッターから掲載）</a>（いずれも{checked}確認）。
         92%の根拠は、実際のラウンドで計測した体験者13人（レッスン前計測スコア100〜135・2ヶ月）の統計処理結果で、2ヶ月後のスコア変化は−24〜−8（四分位法）と記載されています。
+        飛距離アッププログラムの27人は平均年齢51.8歳で、2ヶ月後の変化は＋6.50〜＋82.50ヤード（四分位法）と記載されています。
       </p>
 
       <h2>向いている人・向いていない人</h2>
@@ -298,7 +306,7 @@ export default function RizapGolfPage() {
       </p>
 
       <h2>店舗一覧（全{R.stores.length}店舗）</h2>
-      <p>{R.official_count.text}（<a href={R.official_count.url} target="_blank" rel="noopener noreferrer">出典</a>）。各店舗の公式の店舗ページで確認した内容です。</p>
+      <p>{R.official_count.text}（<a href={R.official_count.url} target="_blank" rel="noopener noreferrer">出典</a>）。各店舗の公式の店舗ページで{ymd(STORES_CHECKED)}に確認した内容です。</p>
       <div className="tablewrap">
         <table>
           <thead><tr><th>店舗</th><th>所在地</th><th>営業時間</th><th>最寄り駅（公式の記載の1行目）</th></tr></thead>
@@ -320,7 +328,6 @@ export default function RizapGolfPage() {
       <p className="source">
         営業時間は、公式サイトに「従業員の稼働状況により、営業時間が短縮となる場合があります」と記載されています。
         立川店のみ営業時間が異なります（平日祝 10:00～23:00、土日 8:00～19:00）。
-        年末年始の休業や短縮営業は、公式のお知らせにも全{R.stores.length}店舗の店舗ページにも案内がありません（{checked}確認）。年末年始に行く場合は、電話 {R.phone} で確認してください。
       </p>
 
       <h2>地域別のページ</h2>
@@ -338,7 +345,7 @@ export default function RizapGolfPage() {
       </dl>
 
       <p className="source">
-        当サイトは口コミ・評価点を掲載していません。掲載内容は{checked}時点の公式サイトの記載にもとづいています。
+        当サイトは口コミ・評価点を掲載していません。料金・会則などは{checked}、店舗の情報は{ymd(STORES_CHECKED)}、PRIMEプランの会員規約は{ymd(PRIME_CHECKED)}に確認した公式サイトの記載にもとづいています。
         ライザップゴルフの店舗は、当サイトの施設データベース（エリア・条件からの検索）には現在含めていません。
       </p>
     </main>

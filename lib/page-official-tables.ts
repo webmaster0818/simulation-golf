@@ -6083,7 +6083,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
     groups: [
       {
         name: 'レッスンパック（レッスンのみ）',
-        checked: '2026-12-24',
+        checked: '2027-01-03',
         sources: [{ label: 'レッスンプラン＆料金', url: 'https://golftec.golfdigest.co.jp/price/' }, { label: '料金・サービス改定のお知らせ', url: 'https://golftec.golfdigest.co.jp/info/price260507.html' }],
         rows: [
           { k: '5回', v: '57,750円（1回あたり11,550円）・有効期間3か月' },
@@ -6097,7 +6097,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: 'ゲームプラン（レッスン＋自主練習＋クラブフィッティング1回）',
-        checked: '2026-12-24',
+        checked: '2027-01-03',
         sources: [{ label: '料金・サービス改定のお知らせ', url: 'https://golftec.golfdigest.co.jp/info/price260507.html' }, { label: 'サービス利用規約（PDF）', url: 'https://golftec.golfdigest.co.jp/riyokiyaku.pdf' }],
         rows: [
           { k: '10回', v: '143,000円・自主練習は週1回30分' },
@@ -6132,7 +6132,7 @@ export const OFFICIAL_TABLES: Record<string, OfficialTable> = {
       },
       {
         name: '解約・返金・休会',
-        checked: '2026-12-24',
+        checked: '2027-01-03',
         sources: [{ label: 'サービス利用規約（PDF）', url: 'https://golftec.golfdigest.co.jp/riyokiyaku.pdf' }, { label: 'よくあるご質問', url: 'https://golftec.golfdigest.co.jp/faq/' }, { label: '特定商取引法に基づく表示', url: 'https://golftec.golfdigest.co.jp/tokushoho/' }],
         rows: [
           { k: '解約できる期間', v: '契約した日を1日目として30日以内。申し込んだ店舗に申し出ます' },
