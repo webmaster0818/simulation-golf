@@ -216,10 +216,10 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
             v={`出典の表記は「${f.address_as_published}」です。浜松市は2024年1月に行政区を再編したため、市の町字名対応表にもとづき現在の区名で掲載しています（郵便番号・町名・番地に変更はありません）。`}
           />
         )}
-        <Row k="アクセス" v={f.access} none={none} />
+        <Row k="アクセス" v={f.official_check?.display?.access ?? f.access} none={none} />
         <Row k="電話番号" v={f.tel} none={none} />
-        <Row k="営業時間" v={f.hours} none={none} />
-        <Row k="定休日" v={f.closed} none={none} />
+        <Row k="営業時間" v={f.official_check?.display?.hours ?? f.hours} none={none} />
+        <Row k="定休日" v={f.official_check?.display?.closed ?? f.closed} none={none} />
         <Row k="打席・個室" v={f.bays} none={none} />
         <Row k="駐車場" v={f.official_check?.parking_display ?? f.parking} none={none} />
         {/* 都度払いの屋内施設（盛岡のゴルフィン等）は月会費が無く利用料だけ。
@@ -334,6 +334,16 @@ export default async function FacilityPage({ params }: { params: Promise<Params>
               ['tel', '電話番号'], ['hours', '営業時間'], ['closed', '定休日'],
               ['bays', '打席・個室'], ['access', 'アクセス'], ['parking', '駐車場'], ['usage_fee', '料金'], ['monthly_fee', '月会費'],
             ] as const).filter(([k]) => k in (f.official_check?.values ?? {})).map(([, l]) => l).join('・')}
+            は、
+            <a href={f.official_check.url} target="_blank" rel="noopener noreferrer">施設の公式サイト</a>
+            で{jpDate(f.official_check.checked)}に確認した記載です。
+          </>
+        )}
+        {f.official_check?.display && (
+          <>
+            {([
+              ['hours', '営業時間'], ['closed', '定休日'], ['access', 'アクセス'],
+            ] as const).filter(([k]) => k in (f.official_check?.display ?? {})).map(([, l]) => l as string).concat(f.official_check.parking_display ? ['駐車場'] : [], f.official_check.usage_fee_display ? ['弾道計測の利用料'] : []).join('・')}
             は、
             <a href={f.official_check.url} target="_blank" rel="noopener noreferrer">施設の公式サイト</a>
             で{jpDate(f.official_check.checked)}に確認した記載です。
